@@ -2225,6 +2225,51 @@
         "https://castwalker.jp/kanto/newopen/"
       ],
       "note": "NEW OPEN一覧に掲載。オープン日・求人条件未確認"
+    },
+    {
+      "name": "夢見（むーみん）",
+      "site": "review",
+      "area": "堺筋本町",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-11-29",
+      "drafted": "2026-11-29",
+      "page": "review/shop.html?id=yumemi-sakaisuji",
+      "source": [
+        "https://osaka.refle.info/newshop.html"
+      ],
+      "note": "新規掲載一覧（OPEN NEW表記）の公開情報（最寄り駅・営業時間）でカード作成。個別ページ・公式サイトは今回未取得のため、オープン日・住所・女子給は未確認"
+    },
+    {
+      "name": "ジェンティル 大阪店（ジェンティル）",
+      "site": "review",
+      "area": "堺筋本町",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-11-29",
+      "drafted": "2026-11-29",
+      "page": "review/shop.html?id=gentil-osaka",
+      "source": [
+        "https://osaka.refle.info/newshop.html"
+      ],
+      "note": "新規掲載一覧（OPEN NEW表記）の公開情報（最寄り駅・営業時間）でカード作成。個別ページ・公式サイトは今回未取得のため、オープン日・住所・女子給は未確認"
+    },
+    {
+      "name": "dandy lab（ダンディーラボ）",
+      "site": "review",
+      "area": "堺東",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-11-29",
+      "drafted": "2026-11-29",
+      "page": "review/shop.html?id=dandylab-sakai",
+      "source": [
+        "https://osaka.refle.info/newshop.html"
+      ],
+      "note": "新規掲載一覧（OPEN NEW表記）の公開情報（最寄り駅・営業時間）でカード作成。個別ページ・公式サイトは今回未取得のため、オープン日・住所・女子給は未確認"
     }
   ]
 }
