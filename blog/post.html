@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/img/kacho/kacho-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ブログ｜ナイトワーク探すなら課長</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Shippori+Mincho+B1:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<style>
+ .bl{max-width:760px;margin:0 auto;padding:14px 0 30px}
+ .bl-cat{display:inline-block;font-size:.7rem;font-weight:700;color:var(--pink-deep);background:var(--pink-soft);border:1px solid var(--pink-line);border-radius:6px;padding:2px 10px}
+ .bl h1{font-family:var(--serif);font-size:1.45rem;line-height:1.55;margin:10px 0 6px}.bl-date{font-size:.74rem;color:var(--dim);margin:0 0 14px}
+ .bl-body{font-size:.94rem;line-height:1.95}.bl-body h2{font-family:var(--serif);font-size:1.12rem;margin:28px 0 10px;padding:8px 12px;background:#141115;color:var(--gold-lt);border-left:4px solid var(--pink);border-radius:6px}
+ .bl-body p{margin:0 0 14px}.bl-body ul{margin:0 0 14px;padding-left:1.4em}.bl-body li{margin-bottom:6px}.bl-body b{color:var(--pink-deep)}
+</style>
+</head>
+<body>
+<header class="head"><div class="wrap">
+  <a href="/" class="logo kc-logo"><img src="/img/kacho/kacho-96.png" width="38" height="38" alt=""><b>課長</b><small>の口コミ</small></a>
+  <nav><a href="/blog/">ブログ</a><a href="/#search">お店を探す</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="crumb"><a href="/">ナイトワーク探すなら課長</a> › <a href="/blog/">ブログ集</a> › <b id="crumbT"></b></div>
+  <article class="bl" id="bl"><p style="color:var(--dim)">読み込んでいます…</p></article>
+</main>
+<footer>
+  <div class="f-logo">ナイトワーク探すなら課長</div>
+  <p>働いた女性の口コミを、運営が確認したうえで掲載しています。お店の紹介・あっせんは行っていません。18歳未満の方はご覧になれません。</p>
+  <div>© 2026 ナイトワーク探すなら課長</div>
+</footer>
+<script>
+(function(){
+  var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
+  // 管理画面の本文ルール：「## 見出し」「- 箇条書き」「**太字**」、空行で段落
+  var md=function(t){var out=[],ul=null;String(t).split(/\r?\n/).forEach(function(l){var x=l.trim();
+    if(/^-\s+/.test(x)){if(!ul){ul=[];}ul.push("<li>"+inl(x.replace(/^-\s+/,""))+"</li>");return;}
+    if(ul){out.push("<ul>"+ul.join("")+"</ul>");ul=null;}
+    if(!x)return; if(/^##\s+/.test(x)){out.push("<h2>"+inl(x.replace(/^##\s+/,""))+"</h2>");return;} out.push("<p>"+inl(x)+"</p>");});
+    if(ul)out.push("<ul>"+ul.join("")+"</ul>"); return out.join("");};
+  var inl=function(s){return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");};
+  var el=document.getElementById("bl"), s=new URLSearchParams(location.search).get("s")||"";
+  fetch("/api/post/"+encodeURIComponent(s)).then(function(r){return r.json();}).then(function(j){
+    if(!j.ok){el.innerHTML='<p>記事が見つかりませんでした。</p><a class="btn btn-gold" href="/blog/">ブログ集にもどる</a>';return;}
+    var p=j.post; document.title=p.title+"｜ナイトワーク探すなら課長"; document.getElementById("crumbT").textContent=p.title;
+    el.innerHTML='<span class="bl-cat">'+esc(p.cat)+'</span><h1>'+esc(p.title)+'</h1><p class="bl-date">'+esc(String(p.date).replace(/-/g,"."))+'　課長'+(p.status!=="public"?'　<b style="color:#c00">（下書き：管理者だけに表示）</b>':'')+'</p><div class="bl-body">'+md(p.body)+'</div><p style="margin-top:24px"><a href="/blog/" style="color:var(--pink-deep);font-weight:700">ブログ集にもどる</a></p>';
+  }).catch(function(){el.innerHTML='<p>読み込めませんでした。</p>';});
+})();
+</script>
+</body>
+</html>

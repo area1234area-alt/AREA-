@@ -154,3 +154,13 @@ footer .f-sites-h{max-width:none;font-family:var(--en);font-style:italic;font-we
 }
 .hero-ph .kc-line-bn img{height:auto !important;aspect-ratio:auto !important;object-fit:contain !important;max-height:none !important}
 @media (max-width:440px){.kc-logo small{display:none !important}.head nav{gap:4px !important}.head nav a{padding:6px 7px !important;font-size:.7rem !important}}
+/* 共有ボタン・お知らせ */
+.kc-notice{max-width:1100px;margin:10px auto 0;padding:10px 14px;border-radius:10px;background:#2A1546;border:1px solid rgba(255,95,184,.5);color:#FFE08A;font-size:.86rem;line-height:1.6}
+.kc-share{margin:10px 0 4px}
+.kc-share-btn{appearance:none;border:none;cursor:pointer;background:linear-gradient(135deg,#FF5FB8,#FFB347);color:#2a1020;font-weight:700;font-size:.9rem;padding:10px 18px;border-radius:999px}
+.kc-share-btn:disabled{opacity:.6}
+.kc-share-note{margin:6px 0 0;font-size:.74rem;color:var(--dim)}
+.kc-share-out{margin-top:8px;font-size:.82rem}
+.kc-share-out input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-size:.8rem}
+.kc-share-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.kc-share-row a,.kc-share-row button{appearance:none;border:1px solid var(--pink-line);background:#fff;color:var(--pink-deep);font-weight:700;font-size:.78rem;padding:6px 12px;border-radius:999px;cursor:pointer;text-decoration:none}

@@ -1,2 +1,10 @@
+# 課長サイトの公開設定
+# ・サイトのファイルを _site にコピーして公開（netlify フォルダや package.json は公開しない）
+# ・netlify/functions/kacho-api.mjs が、管理画面・共有リンク（12時間で消える）・ブログ記事の保存を担当
 [build]
-  publish = "."
+  command = 'mkdir -p _site && for f in $(ls -A); do case "$f" in _site|node_modules|netlify|.git|.gitignore|package.json|package-lock.json|netlify.toml|README.md) ;; *) cp -R "$f" _site/ ;; esac; done'
+  publish = "_site"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

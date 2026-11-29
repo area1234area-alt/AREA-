@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>課長サイト 管理画面</title>
+<link rel="icon" href="/img/kacho/kacho-96.png">
+<style>
+:root{--bg:#F6F3F8;--card:#fff;--ink:#231B2A;--sub:#6D6475;--line:#E4DCE8;--pk:#E2338C;--pk2:#FFE3F1;--ok:#11875A;--ng:#C62828}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif}
+header{background:linear-gradient(180deg,#1A1238,#2A1546);color:#fff;padding:10px 16px;display:flex;align-items:center;gap:10px}
+header img{width:34px;height:34px;border-radius:50%}header b{font-size:1rem}header .sp{flex:1}
+header button{background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:8px;padding:5px 10px;font-size:.8rem;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:16px}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 14px}
+.tabs button{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-weight:700;font-size:.86rem;cursor:pointer;color:var(--ink)}
+.tabs button[aria-selected="true"]{background:var(--pk);border-color:var(--pk);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
+.card h2{font-size:1.02rem;margin:0 0 10px}
+label{display:block;font-size:.8rem;font-weight:700;color:var(--sub);margin:10px 0 4px}
+input,textarea,select{width:100%;font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:#fff}
+textarea{min-height:90px;resize:vertical}
+.btn{appearance:none;border:none;background:var(--pk);color:#fff;font-weight:700;border-radius:10px;padding:10px 16px;font-size:.9rem;cursor:pointer}
+.btn.sub{background:#fff;color:var(--pk);border:1px solid var(--pk)}.btn.ng{background:#fff;color:var(--ng);border:1px solid var(--ng)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.msg{font-size:.84rem;margin-top:8px;min-height:1.2em}.msg.ok{color:var(--ok)}.msg.ng{color:var(--ng)}
+.hint{font-size:.76rem;color:var(--sub);margin:4px 0 0}
+.list{display:flex;flex-direction:column;gap:6px}
+.item{display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}
+.item .t{min-width:0}.item .t b{display:block;font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.item .t small{color:var(--sub);font-size:.76rem}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;border-radius:6px;padding:0 6px;margin-left:4px}.tag.h{background:#eee;color:#555}.tag.e{background:var(--pk2);color:var(--pk)}.tag.d{background:#FFF3D6;color:#8A5A00}
+.grid2{display:grid;grid-template-columns:1fr;gap:0 12px}@media(min-width:640px){.grid2{grid-template-columns:1fr 1fr}}
+#login{max-width:380px;margin:40px auto}
+[hidden]{display:none!important}.line-fab{display:none!important}
+</style>
+</head>
+<body>
+<header><img src="/img/kacho/kacho-96.png" alt=""><b>課長サイト 管理画面</b><span class="sp"></span><button type="button" id="logout" hidden>ログアウト</button></header>
+<main>
+  <section class="card" id="login">
+    <h2>ログイン</h2>
+    <label for="pw">パスワード</label><input type="password" id="pw" autocomplete="current-password">
+    <div class="row"><button class="btn" id="loginBtn">ログイン</button></div>
+    <p class="msg" id="loginMsg"></p>
+  </section>
+
+  <div id="app" hidden>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="set" aria-selected="true">設定</button>
+      <button role="tab" data-tab="shop">店舗の更新</button>
+      <button role="tab" data-tab="share">共有リンク</button>
+      <button role="tab" data-tab="blog">ブログ</button>
+    </nav>
+
+    <!-- 設定 -->
+    <section data-pane="set">
+      <div class="card">
+        <h2>サイトの設定</h2>
+        <label for="sHours">共有リンクが消えるまでの時間（時間）</label><input type="number" id="sHours" min="1" max="168">
+        <p class="hint">店舗ページの「共有」で作ったリンクが、この時間で自動的に消えます（1〜168時間）。</p>
+        <label for="sLine">相談用LINEのURL</label><input type="url" id="sLine" placeholder="https://lin.ee/...">
+        <p class="hint">トップのバナー、右下のLINEボタン、共有ページのボタンがこのURLになります。</p>
+        <label for="sCom">課長のコメント（トップの吹き出しの1行目）</label><input type="text" id="sCom" maxlength="200" placeholder="空なら今の文のまま">
+        <label for="sNotice">お知らせ（トップの上に出る帯）</label><textarea id="sNotice" maxlength="300" placeholder="空なら出しません"></textarea>
+        <div class="row"><button class="btn" id="saveSet">保存する</button></div>
+        <p class="msg" id="setMsg"></p>
+      </div>
+    </section>
+
+    <!-- 店舗 -->
+    <section data-pane="shop" hidden>
+      <div class="card" id="shopListCard">
+        <h2>店舗の更新</h2>
+        <input type="search" id="shopQ" placeholder="店名・エリアで探す">
+        <div class="row"><button class="btn sub" id="newShop">＋ 新しい店舗を追加</button></div>
+        <div class="list" id="shopList" style="margin-top:10px"></div>
+      </div>
+      <div class="card" id="shopEdit" hidden>
+        <h2 id="shopEditH">店舗の編集</h2>
+        <label for="fId">店舗ID（半角英数字）</label><input id="fId">
+        <div class="grid2" id="fFields"></div>
+        <label><input type="checkbox" id="fHidden" style="width:auto"> サイトに出さない（非表示）</label>
+        <div class="row"><button class="btn" id="saveShop">保存する</button><button class="btn sub" id="backShop">一覧にもどる</button><button class="btn ng" id="resetShop">変更を元にもどす</button></div>
+        <p class="hint">空にした項目は、元の内容（または未設定）にもどります。</p>
+        <p class="msg" id="shopMsg"></p>
+      </div>
+    </section>
+
+    <!-- 共有リンク -->
+    <section data-pane="share" hidden>
+      <div class="card">
+        <h2>今有効な共有リンク</h2>
+        <p class="hint">期限が来たリンクは自動的に消えます。すぐ消したいものは「今すぐ消す」を押してください。</p>
+        <div class="list" id="shareList" style="margin-top:10px"></div>
+      </div>
+    </section>
+
+    <!-- ブログ -->
+    <section data-pane="blog" hidden>
+      <div class="card" id="postListCard">
+        <h2>ブログ記事</h2>
+        <div class="row" style="margin-top:0"><button class="btn sub" id="newPost">＋ 新しい記事を書く</button></div>
+        <div class="list" id="postList" style="margin-top:10px"></div>
+        <p class="hint">最初から入っている6本の記事は、この一覧には出ません（ファイルで管理しています）。</p>
+      </div>
+      <div class="card" id="postEdit" hidden>
+        <h2>記事を書く</h2>
+        <label for="pTitle">タイトル</label><input id="pTitle" maxlength="120">
+        <div class="grid2">
+          <div><label for="pSlug">記事のURL名（半角英数字とハイフン）</label><input id="pSlug" placeholder="mensetsu-kotsu"></div>
+          <div><label for="pCat">カテゴリ</label><input id="pCat" list="cats" placeholder="働き方"><datalist id="cats"><option>働き方</option><option>面接</option><option>お給料</option><option>お店選び</option><option>お仕事内容</option></datalist></div>
+          <div><label for="pDate">日付</label><input type="date" id="pDate"></div>
+          <div><label for="pStatus">公開</label><select id="pStatus"><option value="draft">下書き（サイトに出さない）</option><option value="public">公開する</option></select></div>
+        </div>
+        <label for="pDesc">ひとこと説明（一覧に出る2行）</label><input id="pDesc" maxlength="200">
+        <label for="pBody">本文</label><textarea id="pBody" style="min-height:260px"></textarea>
+        <p class="hint">「## 見出し」で見出し、「- 」で箇条書き、「**太字**」で太字、空行で段落が分かれます。</p>
+        <div class="row"><button class="btn" id="savePost">保存する</button><button class="btn sub" id="backPost">一覧にもどる</button><a class="btn sub" id="viewPost" target="_blank" rel="noopener" hidden>表示を確認</a><button class="btn ng" id="delPost">削除</button></div>
+        <p class="msg" id="postMsg"></p>
+      </div>
+    </section>
+  </div>
+</main>
+<script src="/shops.js"></script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
+  var ST=null, BASE=(window.RV_SHOPS||[]).slice();
+  var FIELDS=[["name","店名"],["kana","読みがな"],["genre","業種"],["style","形態"],["area","エリア（絞り込み用）"],["areaLabel","エリア表示"],["access","最寄り駅"],["hours","営業時間"],["wait","待機"],["pay","お給料"],["paySub","お給料の補足"],["back","バック"],["deduct","引かれるもの"],["other","そのほか"],["line","このお店の相談LINE（任意）"]];
+  var api=function(p,b){return fetch("/api/"+p,b?{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}:{}).then(function(r){return r.json().then(function(j){j._s=r.status;return j;});});};
+  var msg=function(el,t,ok){el.textContent=t;el.className="msg "+(ok?"ok":"ng");};
+
+  function load(){ return api("admin/state").then(function(j){ if(j._s===401){$("login").hidden=false;$("app").hidden=true;$("logout").hidden=true;return;} if(!j.ok){msg($("loginMsg"),j.error||"読み込めませんでした");return;} ST=j; $("login").hidden=true;$("app").hidden=false;$("logout").hidden=false; fillSet(); drawShops(); drawShares(); drawPosts(); }); }
+  $("loginBtn").onclick=function(){ api("admin/login",{password:$("pw").value}).then(function(j){ if(!j.ok){msg($("loginMsg"),j.error);return;} $("pw").value=""; load(); }).catch(function(){msg($("loginMsg"),"通信できませんでした");}); };
+  $("pw").onkeydown=function(e){if(e.key==="Enter")$("loginBtn").click();};
+  $("logout").onclick=function(){api("admin/logout",{}).then(function(){location.reload();});};
+  document.querySelector(".tabs").onclick=function(e){var b=e.target.closest("[data-tab]");if(!b)return;[].forEach.call(document.querySelectorAll("[data-tab]"),function(x){x.setAttribute("aria-selected",x===b);});[].forEach.call(document.querySelectorAll("[data-pane]"),function(p){p.hidden=p.dataset.pane!==b.dataset.tab;}); if(b.dataset.tab==="share") load();};
+
+  // 設定
+  function fillSet(){var s=ST.settings;$("sHours").value=s.shareHours;$("sLine").value=s.line||"";$("sCom").value=s.kachoComment||"";$("sNotice").value=s.notice||"";}
+  $("saveSet").onclick=function(){api("admin/settings",{shareHours:$("sHours").value,line:$("sLine").value,kachoComment:$("sCom").value,notice:$("sNotice").value}).then(function(j){if(!j.ok){msg($("setMsg"),j.error);return;}ST.settings=j.settings;fillSet();msg($("setMsg"),"保存しました。サイトに反映されるまで最大20秒ほどかかります。",true);});};
+
+  // 店舗
+  var cur=null;
+  function merged(){ var ov=ST.shops||{}, out=BASE.map(function(s){var o=ov[s.id]||{};return {id:s.id,base:s,ov:o};}); Object.keys(ov).forEach(function(id){ if(!BASE.some(function(s){return s.id===id;})) out.unshift({id:id,base:{},ov:ov[id],isNew:true}); }); return out; }
+  function drawShops(){ var q=$("shopQ").value.trim(); var L=merged().filter(function(x){var n=(x.ov.name||x.base.name||"")+(x.ov.area||x.base.area||"")+(x.ov.areaLabel||x.base.areaLabel||"");return !q||n.indexOf(q)>-1;});
+    $("shopList").innerHTML=L.slice(0,80).map(function(x){var n=x.ov.name||x.base.name||x.id, h=x.ov.hidden||(x.base.hold&&!x.ov.hidden===false&&x.base.hold), e=Object.keys(x.ov).some(function(k){return FIELDS.some(function(f){return f[0]===k;});});
+      return '<div class="item"><div class="t"><b>'+esc(n)+(x.isNew?'<span class="tag e">追加</span>':'')+(e&&!x.isNew?'<span class="tag e">変更あり</span>':'')+(x.ov.hidden?'<span class="tag h">非表示</span>':(x.base.hold?'<span class="tag h">掲載保留</span>':''))+'</b><small>'+esc((x.ov.areaLabel||x.base.areaLabel||x.ov.area||x.base.area||"")+"・"+(x.ov.genre||x.base.genre||""))+'</small></div><button class="btn sub" data-edit="'+esc(x.id)+'">編集</button></div>';}).join("")+(L.length>80?'<p class="hint">80件まで表示しています。検索で絞り込んでください。</p>':'');}
+  $("shopQ").oninput=drawShops;
+  $("shopList").onclick=function(e){var b=e.target.closest("[data-edit]");if(b)openShop(b.dataset.edit);};
+  $("fFields").innerHTML=FIELDS.map(function(f){var big=/pay|back|deduct|other|paySub/.test(f[0]);return '<div><label for="f_'+f[0]+'">'+f[1]+'</label>'+(big?'<textarea id="f_'+f[0]+'" style="min-height:64px"></textarea>':'<input id="f_'+f[0]+'">')+'</div>';}).join("");
+  function openShop(id){ var x=merged().filter(function(m){return m.id===id;})[0]||{id:"",base:{},ov:{}}; cur=x; $("shopListCard").hidden=true;$("shopEdit").hidden=false; $("shopEditH").textContent=id?"店舗の編集":"新しい店舗を追加"; $("fId").value=x.id;$("fId").disabled=!!id; FIELDS.forEach(function(f){var el=$("f_"+f[0]);el.value=x.ov[f[0]]!=null?x.ov[f[0]]:(x.base[f[0]]||"");}); $("fHidden").checked=!!x.ov.hidden; $("resetShop").hidden=!id||!Object.keys(x.ov).length; msg($("shopMsg"),""); window.scrollTo(0,0);}
+  $("newShop").onclick=function(){openShop("");};
+  $("backShop").onclick=function(){$("shopEdit").hidden=true;$("shopListCard").hidden=false;drawShops();};
+  $("saveShop").onclick=function(){ var id=$("fId").value.trim(); if(!/^[a-z0-9_-]+$/i.test(id)){msg($("shopMsg"),"店舗IDは半角英数字で入れてください");return;}
+    var isNew=!BASE.some(function(s){return s.id===id;}), fields={}; FIELDS.forEach(function(f){var v=$("f_"+f[0]).value.trim(), b=String(cur.base[f[0]]||""); if(isNew||v!==b) fields[f[0]]=v;});
+    if(isNew&&!fields.name){msg($("shopMsg"),"店名を入れてください");return;}
+    api("admin/shop",{id:id,fields:fields,hidden:$("fHidden").checked,isNew:isNew}).then(function(j){if(!j.ok){msg($("shopMsg"),j.error);return;}ST.shops=j.shops;$("fId").disabled=true;msg($("shopMsg"),"保存しました。サイトに反映されるまで最大20秒ほどかかります。",true);});};
+  $("resetShop").onclick=function(){ if(!confirm("この店舗の変更をすべて元にもどしますか？"))return; api("admin/shop",{id:cur.id,reset:true}).then(function(j){if(!j.ok){msg($("shopMsg"),j.error);return;}ST.shops=j.shops;openShop(BASE.some(function(s){return s.id===cur.id;})?cur.id:"");msg($("shopMsg"),"元にもどしました",true);});};
+
+  // 共有リンク
+  function drawShares(){ var L=ST.shares||[]; $("shareList").innerHTML=L.length?L.map(function(s){var left=Math.max(0,s.exp-Date.now()),h=Math.floor(left/3600e3),m=Math.floor(left%3600e3/60e3);return '<div class="item"><div class="t"><b>'+esc(s.shop&&s.shop.name||s.id)+'</b><small>あと'+h+'時間'+m+'分で消えます　<a href="/share.html?t='+esc(s.token)+'" target="_blank" rel="noopener">開く</a></small></div><button class="btn ng" data-rv="'+esc(s.token)+'">今すぐ消す</button></div>';}).join(""):'<p class="hint">今有効な共有リンクはありません。</p>';}
+  $("shareList").onclick=function(e){var b=e.target.closest("[data-rv]");if(!b)return;api("admin/share-revoke",{token:b.dataset.rv}).then(function(j){if(j.ok){ST.shares=j.shares;drawShares();}});};
+
+  // ブログ
+  function drawPosts(){ var L=ST.posts||[]; $("postList").innerHTML=L.length?L.map(function(p){return '<div class="item"><div class="t"><b>'+esc(p.title)+(p.status!=="public"?'<span class="tag d">下書き</span>':'')+'</b><small>'+esc(p.date+"・"+p.cat)+'</small></div><button class="btn sub" data-post="'+esc(p.slug)+'">編集</button></div>';}).join(""):'<p class="hint">まだ記事はありません。</p>';}
+  function openPost(p){ p=p||{}; $("postListCard").hidden=true;$("postEdit").hidden=false; $("pTitle").value=p.title||"";$("pSlug").value=p.slug||"";$("pSlug").disabled=!!p.slug;$("pCat").value=p.cat||"";$("pDate").value=p.date||new Date(Date.now()+9*3600e3).toISOString().slice(0,10);$("pStatus").value=p.status||"draft";$("pDesc").value=p.desc||"";$("pBody").value=p.body||""; $("delPost").hidden=!p.slug; $("viewPost").hidden=!p.slug; if(p.slug)$("viewPost").href="/blog/post.html?s="+encodeURIComponent(p.slug); msg($("postMsg"),""); window.scrollTo(0,0);}
+  $("newPost").onclick=function(){openPost();};
+  $("backPost").onclick=function(){$("postEdit").hidden=true;$("postListCard").hidden=false;drawPosts();};
+  $("postList").onclick=function(e){var b=e.target.closest("[data-post]");if(!b)return;fetch("/api/post/"+encodeURIComponent(b.dataset.post)).then(function(r){return r.json();}).then(function(j){if(j.ok)openPost(j.post);});};
+  $("savePost").onclick=function(){ api("admin/post",{slug:$("pSlug").value.trim(),title:$("pTitle").value,cat:$("pCat").value,date:$("pDate").value,status:$("pStatus").value,desc:$("pDesc").value,body:$("pBody").value}).then(function(j){if(!j.ok){msg($("postMsg"),j.error);return;}ST.posts=j.posts;$("pSlug").disabled=true;$("delPost").hidden=false;$("viewPost").hidden=false;$("viewPost").href="/blog/post.html?s="+encodeURIComponent($("pSlug").value.trim());msg($("postMsg"),$("pStatus").value==="public"?"保存して公開しました。":"下書きとして保存しました。",true);});};
+  $("delPost").onclick=function(){ if(!confirm("この記事を削除しますか？元にもどせません。"))return; api("admin/post",{slug:$("pSlug").value.trim(),delete:true}).then(function(j){if(!j.ok){msg($("postMsg"),j.error);return;}ST.posts=j.posts;$("backPost").click();});};
+
+  load().catch(function(){ $("login").hidden=false; });
+})();
+</script>
+</body>
+</html>

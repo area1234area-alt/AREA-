@@ -1,0 +1,6 @@
+{
+  "name": "kacho-site",
+  "private": true,
+  "description": "課長の口コミサイト（静的ページ＋管理画面・共有リンク用のNetlify Functions）",
+  "dependencies": { "@netlify/blobs": "^8.1.0" }
+}

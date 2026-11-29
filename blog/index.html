@@ -70,6 +70,7 @@
 </footer>
 <script src="../shops.js"></script>
 <script src="../blog-data.js"></script>
+<script src="../live.js"></script>
 <script>
 (function(){
   var L=window.RV_BLOG||[], cur="すべて", el=document.getElementById("bgList"), cats=document.getElementById("bgCats");
@@ -79,7 +80,7 @@
   function draw(){
     cats.innerHTML=names.map(function(n){return '<button type="button" aria-pressed="'+(n===cur)+'">'+esc(n)+'</button>';}).join("");
     el.innerHTML=L.filter(function(p){return cur==="すべて"||p.cat===cur;}).map(function(p){
-      return '<a class="bg-card" href="'+esc(p.slug)+'.html"><div class="bg-meta"><span class="c">'+esc(p.cat)+'</span><time>'+esc(p.date.replace(/-/g,"."))+'</time>'+(isNew(p.date)?'<span class="n">NEW</span>':"")+'</div><b>'+esc(p.title)+'</b><p>'+esc(p.desc)+'</p></a>';
+      return '<a class="bg-card" href="'+esc(p.href||(p.slug+'.html'))+'"><div class="bg-meta"><span class="c">'+esc(p.cat)+'</span><time>'+esc(p.date.replace(/-/g,"."))+'</time>'+(isNew(p.date)?'<span class="n">NEW</span>':"")+'</div><b>'+esc(p.title)+'</b><p>'+esc(p.desc)+'</p></a>';
     }).join("");
   }
   cats.addEventListener("click",function(e){var b=e.target.closest("button"); if(!b) return; cur=b.textContent; draw();});

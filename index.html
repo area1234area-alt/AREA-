@@ -572,6 +572,7 @@
 
 <script src="shops.js"></script>
 <script src="blog-data.js"></script>
+<script src="live.js"></script>
 <script>
 (function(){
   var $ = function(id){ return document.getElementById(id); };
@@ -618,7 +619,7 @@
     var bl = (window.RV_BLOG || []).slice().sort(function(a, b){ return String(b.date).localeCompare(String(a.date)); });
     if (!bl.length) { $("blog").hidden = true; return; }
     $("blogList").innerHTML = bl.slice(0, 6).map(function(x){
-      return '<li><a href="blog/' + encodeURIComponent(x.slug) + '.html"><span class="bl-th">' + (x.img ? '<img src="' + esc(x.img) + '" alt="" loading="lazy">' : esc(x.cat || "COLUMN")) + '</span>' +
+      return '<li><a href="' + esc(x.href || ('blog/' + encodeURIComponent(x.slug) + '.html')) + '"><span class="bl-th">' + (x.img ? '<img src="' + esc(x.img) + '" alt="" loading="lazy">' : esc(x.cat || "COLUMN")) + '</span>' +
         '<span class="bl-tx"><span class="bl-c">' + esc(x.cat || "") + '</span><span class="bl-t">' + esc(x.title) + '</span><span class="bl-d">' + esc(String(x.date).replace(/-/g, ".")) + '</span></span></a></li>';
     }).join("");
   })();
