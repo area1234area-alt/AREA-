@@ -928,7 +928,7 @@ window.RV_GENRES = [
 ];
 
 /* LINEの相談窓口（店舗のLINE担当が決まるまでの仮）。応募の受付ではなく、口コミ・掲載についての相談用 */
-window.RV_LINE = "https://lin.ee/v7GLaD2";
+window.RV_LINE = "https://lin.ee/Q07noog";
 
 /* 広告バナー（トップのヒーロー直下の枠）
    ・広告費をいただいているお店のバナーをここに足す。複数あると5秒ごとに切り替わる
