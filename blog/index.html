@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="../img/kacho/kacho-96.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>課長のブログ集｜ナイトワーク探すなら課長</title>
+<meta name="description" content="課長のブログと、掲載店の店舗コラムをまとめて読めるページです。">
+<link rel="canonical" href="https://yoru-kacho.netlify.app/blog/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Shippori+Mincho+B1:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .bx{max-width:1100px;margin:0 auto;padding:14px 0 30px}
+  .bx-h{display:flex;align-items:baseline;gap:10px;margin:22px 0 4px}
+  .bx-h h1,.bx-h h2{font-family:var(--serif);font-size:1.3rem;letter-spacing:.06em;margin:0}
+  .bx-h small{font-family:var(--en);font-style:italic;color:var(--pink);letter-spacing:.2em}
+  .bx-lead{font-size:.86rem;color:var(--ink-soft);margin:0 0 14px}
+  .bg-cats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+  .bg-cats button{border:1px solid var(--pink-line);background:#fff;color:var(--pink-deep);border-radius:999px;padding:5px 12px;font-size:.78rem;font-weight:700;cursor:pointer}
+  .bg-cats button[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
+  .bg-list{display:grid;grid-template-columns:1fr;gap:10px}
+  @media (min-width:760px){.bg-list{grid-template-columns:1fr 1fr}}
+  .bg-card{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:box-shadow .15s}
+  .bg-card:hover{box-shadow:0 6px 18px rgba(0,0,0,.08)}
+  .bg-meta{display:flex;gap:8px;align-items:center;font-size:.72rem;color:var(--dim);margin-bottom:4px}
+  .bg-meta .c{color:var(--pink-deep);background:var(--pink-soft);border:1px solid var(--pink-line);border-radius:6px;padding:1px 8px;font-weight:700}
+  .bg-meta .n{background:var(--pink);color:#fff;border-radius:4px;padding:0 6px;font-weight:700;font-size:.66rem}
+  .bg-card b{display:block;font-size:.95rem;line-height:1.6;color:var(--ink)}
+  .bg-card p{margin:4px 0 0;font-size:.8rem;color:var(--ink-soft);line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .cl-sec{background:#0B0A0D;border-radius:14px;padding:6px 14px 18px;margin-top:26px}
+  .cl-sec .bx-h h2{color:#F4ECE0}
+  .cl-sec .bx-lead{color:#B7AEA6}
+</style>
+</head>
+<body>
+<div class="beta">掲載内容は順次追加・更新していきます。</div>
+<header class="head"><div class="wrap">
+  <a href="../" class="logo kc-logo"><img src="../img/kacho/kacho-96.png" width="38" height="38" alt=""><b>課長</b><small>の口コミ</small></a>
+  <nav><a href="../#search">お店を探す</a><a href="./" class="pk">ブログ集</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="crumb"><a href="../">ナイトワーク探すなら課長</a> › <b>ブログ集</b></div>
+  <div class="bx">
+    <div class="kc" style="display:flex;gap:10px;align-items:center;margin:6px 0 4px"><img src="../img/kacho/kacho-96.png" width="52" height="52" alt="課長" style="border-radius:50%;flex:0 0 52px"><div class="kc-bub" style="background:#1F1830"><p>働く前に知っといたら得する話、まとめといたで。気になるとこから読んでみ。</p></div></div>
+
+    <section aria-labelledby="bgH">
+      <div class="bx-h"><h1 id="bgH">課長のブログ</h1><small>BLOG</small></div>
+      <p class="bx-lead">働き方・面接・お給料・お店選びなど、夜のお仕事の「知っておきたいこと」をまとめています。</p>
+      <div class="bg-cats" id="bgCats"></div>
+      <div class="bg-list" id="bgList"></div>
+    </section>
+
+    <section class="cl-sec" aria-labelledby="clH">
+      <div class="bx-h"><h2 id="clH">店舗コラム</h2><small>COLUMN</small></div>
+      <p class="bx-lead">掲載店の働き方やお給料のしくみを、お店ごとにまとめたコラムです（Area掲載のコラムを引用しています）。</p>
+      <div id="colBox"><p style="color:#B7AEA6;font-size:.85rem">読み込み中…</p></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="f-logo">ナイトワーク探すなら課長</div>
+  <p>働いた女性の口コミを、運営が確認したうえで掲載しています。お店の紹介・あっせんは行っていません。18歳未満の方はご覧になれません。</p>
+  <div>© 2026 ナイトワーク探すなら課長</div>
+</footer>
+<script src="../shops.js"></script>
+<script src="../blog-data.js"></script>
+<script>
+(function(){
+  var L=window.RV_BLOG||[], cur="すべて", el=document.getElementById("bgList"), cats=document.getElementById("bgCats");
+  var esc=function(s){return String(s||"").replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});};
+  var isNew=function(d){return (Date.now()-new Date(d+"T00:00:00+09:00"))<7*864e5;};
+  var names=["すべて"]; L.forEach(function(p){ if(names.indexOf(p.cat)<0) names.push(p.cat); });
+  function draw(){
+    cats.innerHTML=names.map(function(n){return '<button type="button" aria-pressed="'+(n===cur)+'">'+esc(n)+'</button>';}).join("");
+    el.innerHTML=L.filter(function(p){return cur==="すべて"||p.cat===cur;}).map(function(p){
+      return '<a class="bg-card" href="'+esc(p.slug)+'.html"><div class="bg-meta"><span class="c">'+esc(p.cat)+'</span><time>'+esc(p.date.replace(/-/g,"."))+'</time>'+(isNew(p.date)?'<span class="n">NEW</span>':"")+'</div><b>'+esc(p.title)+'</b><p>'+esc(p.desc)+'</p></a>';
+    }).join("");
+  }
+  cats.addEventListener("click",function(e){var b=e.target.closest("button"); if(!b) return; cur=b.textContent; draw();});
+  draw();
+})();
+</script>
+<script src="https://lambent-lebkuchen-007367.netlify.app/columns.js" onload="areaRenderColumns(document.getElementById('colBox'),{base:'https://lambent-lebkuchen-007367.netlify.app/'})" onerror="document.getElementById('colBox').innerHTML='<p style=&quot;color:#B7AEA6&quot;>コラムを読み込めませんでした。</p>'"></script>
+<script>RV.gate();</script>
+</body>
+</html>
