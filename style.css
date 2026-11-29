@@ -152,3 +152,4 @@ footer .f-sites-h{max-width:none;font-family:var(--en);font-style:italic;font-we
   .hero .hc-l .en,.hero .hc-l .orn{display:none}
   .hero .hc-l h1{font-size:1.1rem !important;margin:2px 0 8px !important;line-height:1.5 !important}
 }
+.hero-ph .kc-line-bn img{height:auto !important;aspect-ratio:auto !important;object-fit:contain !important;max-height:none !important}
