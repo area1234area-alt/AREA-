@@ -141,3 +141,14 @@ footer .f-sites-h{max-width:none;font-family:var(--en);font-style:italic;font-we
 .hero .kc-bub p{display:block !important;font-size:inherit !important;line-height:1.75 !important;max-width:none !important}
 @media (max-width:420px){.kc-logo b{font-size:1.25rem !important}.kc-logo small{font-size:.7rem !important}.head nav a{padding:6px 8px !important}}
 .kc-line-bn{display:block;cursor:pointer}.kc-line-bn:hover img{filter:brightness(1.06)}
+@media (max-width:640px){
+  .kc-intro{gap:8px;margin:0 0 10px;align-items:center}
+  .kc-intro img{width:50px;height:50px;flex:0 0 50px}
+  .kc-bub{padding:8px 12px;font-size:.8rem !important;line-height:1.6}
+  .kc-bub::before{top:50%;margin-top:-7px}
+  .kc-bub b{display:none}
+  .hero .kc-bub p{line-height:1.6 !important}
+  .kc-bub .kc-catch{margin-top:2px !important}
+  .hero .hc-l .en,.hero .hc-l .orn{display:none}
+  .hero .hc-l h1{font-size:1.1rem !important;margin:2px 0 8px !important;line-height:1.5 !important}
+}
