@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="img/kacho/kacho-96.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>口コミ・評判｜ナイトワーク探すなら課長</title>
+<meta name="description" content="実際に働いた女性の口コミだけを掲載。勤務時間・日給・時給換算と、良かった点・気になった点をお店ごとに確認できます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Shippori+Mincho+B1:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .shop-head{padding:10px 0 2px}
+  .shop-tags{display:flex;gap:6px;flex-wrap:wrap}
+  .shop-tags span{font-size:.68rem;letter-spacing:.06em;padding:2px 9px;border:1px solid var(--gold);color:var(--gold-ink);background:#fff}
+  .shop-tags span.pk{border-color:var(--pink-line);background:var(--pink-soft);color:var(--pink-deep)}
+  .shop-head h1{margin:10px 0 0;font-family:var(--serif);font-size:1.7rem;letter-spacing:.04em;line-height:1.45;font-weight:700;background:linear-gradient(90deg,#E0527F,#C9A227);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#E0527F}
+  .shop-head .kana{font-size:.78rem;color:var(--ink-soft);margin:0 0 12px}
+  .shop-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:.86rem;margin-bottom:6px}
+  .shop-meta a.cnt{color:var(--pink-deep);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  .shop-meta .btn{padding:10px 18px;font-size:.84rem}
+
+  .tabs{display:flex;gap:8px;margin:18px 0 0;position:sticky;top:56px;z-index:30;background:var(--bg);padding-top:8px;border-bottom:2px solid #141115}
+  .tabs button{flex:1;border:1px solid var(--line);border-bottom:0;background:#fff;color:var(--ink-soft);padding:12px 6px 11px;font-size:.92rem;font-weight:700;letter-spacing:.08em;border-radius:12px 12px 0 0;cursor:pointer}
+  .tabs button[aria-selected="true"]{background:#141115;color:var(--gold-lt);border-color:#141115}
+  .panel{padding:18px 0 6px}
+
+  .outline{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:.86rem}
+  .outline th,.outline td{border-bottom:1px solid var(--line);padding:12px 12px;text-align:left;vertical-align:top}
+  .outline tr:last-child th,.outline tr:last-child td{border-bottom:0}
+  .outline th{width:32%;background:#F6F1F3;font-weight:700;font-size:.78rem;color:var(--ink);letter-spacing:.04em}
+  .outline td b{font-size:1rem}
+  .outline td small{display:block;color:var(--ink-soft);font-size:.76rem;margin-top:2px}
+  .outline .subh{display:block;margin-top:10px;font-size:.7rem;font-weight:700;color:var(--gold-ink);letter-spacing:.08em}
+  .outline .avg b{color:var(--pink-deep)}
+  @media (max-width:420px){ .outline th{width:30%;padding:11px 9px} .outline td{padding:11px 10px} }
+  .notice{font-size:.72rem;color:var(--dim);margin:10px 0 0}
+
+  .rv-tools{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:.8rem;color:var(--ink-soft)}
+  .rv-tools select{font:inherit;font-size:.8rem;border:1px solid var(--line);background:#fff;padding:6px 8px}
+
+  .cta{margin:26px 0 0;background:#141115;color:#fff;text-align:center;padding:26px 18px;position:relative}
+  .cta::after{content:"";position:absolute;inset:5px;border:1px solid rgba(201,162,39,.35);pointer-events:none}
+  .cta h2{font-family:var(--serif);font-size:1.08rem;letter-spacing:.08em;margin:0 0 6px}
+  .cta p{font-size:.8rem;color:#CFC6BD;margin:0 0 16px}
+  .cta .btn{position:relative;z-index:1}
+
+  .missing{padding:60px 0;text-align:center}
+  .missing p{color:var(--ink-soft);font-size:.9rem}
+  .ext{margin-top:22px;padding-top:18px;border-top:2px dashed var(--line)}
+  .ext-h{font-family:var(--serif);font-size:1rem;letter-spacing:.08em;margin:0 0 4px}
+  .ext-lead{font-size:.74rem;color:var(--dim);margin:0 0 12px}
+  .rv.is-ext{background:#FCFAF6;border-style:dashed}
+  .ext-badge{flex:none;font-size:.64rem;letter-spacing:.06em;padding:2px 8px;background:#EFE9DC;color:#6B5A2A}
+  .rv-label.note{background:#F1F0F6;color:#4A4660;border-color:#DCDAE6}
+  .ext-src{margin-top:10px;font-size:.72rem;color:var(--dim)}
+  .ext-src a{text-decoration:underline;text-underline-offset:3px}
+  .shop-banner{margin:12px 0 4px;border:1px solid var(--gold);outline:1px solid rgba(201,162,39,.3);outline-offset:3px}
+  .shop-banner img{width:100%;height:auto}
+  .gallery{margin:0 0 16px}
+  .gallery h3,.income h3{font-family:var(--serif);font-size:.98rem;letter-spacing:.08em;margin:0 0 8px}
+  .gal{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+  .gal img{flex:0 0 78%;max-width:340px;aspect-ratio:3/2;object-fit:cover;scroll-snap-align:start;border:1px solid var(--line)}
+  .income{margin:16px 0 0;background:#fff;border:1px solid var(--line);padding:14px 14px 10px}
+  .income ol{margin:0;padding-left:1.4em;font-size:.86rem;line-height:1.9}
+  .income p{font-size:.7rem;color:var(--dim);margin:6px 0 0}
+  .olist{margin:0;padding-left:1.1em}
+  .olist li{margin:2px 0}
+  details.acc summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;color:var(--pink-deep);font-size:.8rem;padding:6px 0}
+  details.acc summary::-webkit-details-marker{display:none}
+  details.acc summary::after{content:"＋";font-weight:700;color:var(--gold-ink)}
+  details.acc[open] summary::after{content:"－"}
+  details.income summary{font-family:var(--serif);font-size:.98rem;color:var(--ink);letter-spacing:.06em;padding:2px 0}
+  details.income summary small{margin-left:auto;font-family:var(--body);font-size:.72rem;color:var(--dim);font-weight:500}
+  details.income[open] summary{margin-bottom:8px}
+  details.income ol{margin:0;padding-left:1.4em;font-size:.84rem;line-height:1.8}
+  details.income li{margin-bottom:6px}
+  .jobbox{margin:22px 0 4px;padding:16px 14px;background:#141115;border:1px solid var(--gold);border-radius:12px;color:#F4EFE6}
+  .job-h{display:flex;align-items:center;gap:10px;margin:0 0 6px;font-family:var(--serif);font-size:1.05rem;letter-spacing:.06em}
+  .job-h b{font-size:.72rem;font-family:var(--body);background:var(--pink);color:#fff;padding:2px 10px;border-radius:999px}
+  .job-catch{margin:0 0 12px;font-size:.84rem;color:#F1DA9C}
+  .job-tbl{background:#fff;color:var(--ink)}
+  .job-acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+  .job-acts a{display:flex;align-items:center;justify-content:center;gap:6px;padding:13px 6px;border-radius:8px;font-weight:700;font-size:.9rem;letter-spacing:.06em}
+  .job-acts .tel{background:var(--goldgrad);color:#1A1406}
+  .job-acts .hp{border:1px solid var(--gold);color:var(--gold-lt)}
+  .points{margin:16px 0 0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 14px 12px}
+  .points h3{font-family:var(--serif);font-size:.98rem;letter-spacing:.08em;margin:0 0 4px}
+  .points .pt-lead{font-size:.7rem;color:var(--dim);margin:0 0 10px}
+  .points ul{list-style:none;margin:0;padding:0;font-size:.86rem;line-height:1.8}
+  .points li{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-top:1px dashed var(--line)}
+  .points li:first-child{border-top:0}
+  .points li .rv-label{flex:none;margin:3px 0 0}
+  .menus{margin:16px 0 0}
+  .menus h3{font-family:var(--serif);font-size:.98rem;letter-spacing:.08em;margin:0 0 8px}
+  .menus details.income{margin:8px 0 0;padding:10px 14px}
+  .menu-tbl{width:100%;border-collapse:collapse;font-size:.86rem}
+  .menu-tbl th,.menu-tbl td{padding:7px 4px;border-top:1px dashed var(--line);text-align:left;font-weight:500}
+  .menu-tbl tr:first-child th,.menu-tbl tr:first-child td{border-top:0}
+  .menu-tbl td{text-align:right;font-weight:700;color:var(--pink-deep)}
+  .job-note{margin:12px 0 0;font-size:.7rem;color:#B7AEA6;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="beta">掲載内容は順次追加・更新していきます。</div>
+<header class="head"><div class="wrap">
+  <a href="./" class="logo kc-logo"><img src="img/kacho/kacho-96.png" width="38" height="38" alt=""><b>課長</b><small>の口コミ</small></a>
+  <nav><a href="./#search">お店を探す</a><a href="#" class="pk" data-write>口コミを書く</a></nav>
+</div></header>
+
+<main class="wrap" id="main">
+  <div class="crumb" id="crumb"></div>
+
+  <section class="shop-head" id="shopHead">
+    <div class="shop-banner" id="banner" hidden></div>
+    <div class="shop-tags" id="tags"></div>
+    <h1 id="shopName"></h1>
+    <p class="kana" id="kana"></p>
+    <div class="shop-meta">
+      <a href="#" class="cnt" id="cntLink">口コミ数（<span id="cnt">0</span>）</a>
+      <a href="#" class="btn btn-pink" data-write>口コミを書く</a>
+    </div>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" id="t-outline" aria-controls="p-outline" aria-selected="true">店舗概要</button>
+    <button type="button" role="tab" id="t-reviews" aria-controls="p-reviews" aria-selected="false">口コミ（<span id="cnt2">0</span>）</button>
+  </div>
+
+  <section class="panel" id="p-outline" role="tabpanel" aria-labelledby="t-outline">
+    <div class="gallery" id="gallery" hidden><h3>店内の写真</h3><div class="gal" id="gal"></div></div>
+    <table class="outline"><tbody id="outline"></tbody></table>
+    <section class="points" id="points" hidden><h3>運営メモ</h3><p class="pt-lead">運営がお店や関係者から聞き取った特徴です（口コミではありません）。</p><ul id="pointsList"></ul></section>
+    <section class="menus" id="menus" hidden><h3>女子給の一覧</h3><div id="menuList"></div></section>
+    <details class="income acc" id="income" hidden><summary><span id="incomeTitle">月収例（お店の掲載より）</span><small id="incomeCount"></small></summary><ol id="incomeList"></ol><p>※お店が公開している実績です。働き方によって変わります。</p></details>
+    <section class="jobbox" id="jobBox" hidden>
+      <h3 class="job-h"><span>求人情報</span><b id="jobTitle"></b></h3>
+      <p class="job-catch" id="jobCatch"></p>
+      <table class="outline job-tbl"><tbody id="jobRows"></tbody></table>
+      <div class="job-acts" id="jobActs"></div>
+      <p class="job-note">応募・面接・採用は、お店が直接行います。このサイトはお仕事の紹介・あっせんを行っていません。18歳未満の方、高校生の方は応募できません。</p>
+    </section>
+    <p class="notice" id="notice">※この欄は、お店から確認できた内容と、投稿された口コミをまとめたものです。最新の条件は、お店に直接ご確認ください。</p>
+  </section>
+
+  <section class="panel" id="p-reviews" role="tabpanel" aria-labelledby="t-reviews" hidden>
+    <div class="rv-tools"><span id="rvCount">口コミを読み込んでいます…</span>
+      <select id="sort" aria-label="並び替え"><option value="new">新着順</option><option value="hr">時給換算が高い順</option></select>
+    </div>
+    <div id="rvList"><div class="rv-empty">口コミを読み込んでいます…</div></div>
+    <button type="button" class="btn btn-line more" id="more" hidden>口コミをもっと見る</button>
+    <div class="ext" id="ext" hidden>
+      <h3 class="ext-h">他サイトの口コミ（要約）</h3>
+      <p class="ext-lead">ほかの求人サイトに投稿された、働いた女性の口コミを運営が要約したものです。このサイトに投稿された口コミではありません。くわしくは出典をご覧ください。</p>
+      <div id="extList"></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>あなたの体験を、これから働く人へ</h2>
+    <p>良かったことも、気になったことも。率直な口コミをお待ちしています。</p>
+    <div class="cta-btns"><a href="#" class="btn btn-gold" data-write>このお店の口コミを書く</a><a href="#" class="btn btn-linebtn" data-line hidden>LINEで相談する</a></div>
+    <p class="line-note">口コミや掲載内容についてのご相談・お問い合わせは、LINEでも受け付けています。</p>
+  </section>
+</main>
+
+<footer>
+  <nav class="f-sites" aria-label="運営サイト">
+    <p class="f-sites-h">Our Sites</p>
+    <div class="f-sites-grid">
+      <a href="https://claude.ai/artifact/A3Wtfu5AhBqyPnWY3kkc2F" target="_blank" rel="noopener"><img src="img/site-nightroom.jpg" alt="NIGHT ROOM 関西｜夜に生きるあなたへ、上質な住まいを。" width="800" height="400" loading="lazy"><span>お部屋探しはこちら<i aria-hidden="true">→</i></span></a>
+      <a href="https://hadalog-sample.netlify.app" target="_blank" rel="noopener"><img src="img/site-hadalog.jpg" alt="肌ログ｜コスメのクチコミ・ランキング" width="800" height="400" loading="lazy"><span>コスメの口コミを見る<i aria-hidden="true">→</i></span></a>
+    </div>
+  </nav>
+  <div class="f-logo">ナイトワーク探すなら課長</div>
+  <p>働いた女性の口コミを、運営が確認したうえで掲載しています。お店の紹介・あっせんは行っていません。18歳未満の方はご覧になれません。</p>
+  <div>© 2026 ナイトワーク探すなら課長</div>
+</footer>
+
+<script src="shops.js"></script>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var esc = RV.esc;
+  var id = new URLSearchParams(location.search).get("id") || "";
+  var S = RV.byId(id);
+  if (!S || S.soon) {
+    $("main").innerHTML = '<div class="missing"><p>このお店のページは準備中です。</p><a class="btn btn-dark" href="./">お店一覧にもどる</a></div>';
+    return;
+  }
+  var label = S.areaLabel || S.area;
+  document.title = S.name + "の口コミ・評判｜" + label + "の" + S.genre + "｜ナイトワーク探すなら課長";
+  var md = document.querySelector('meta[name="description"]');
+  if (md) md.setAttribute("content", S.name + "（" + label + "・" + S.genre + "）で実際に働いた女性の口コミ。勤務時間・日給・時給換算、良かった点・気になった点を掲載。");
+
+  // 投稿フォーム（店名を入れた状態で開く）
+  var write = RV_API + "?shop=" + encodeURIComponent(S.name) + "&area=" + encodeURIComponent(label);
+  [].forEach.call(document.querySelectorAll("[data-write]"), function(a){ a.href = write; a.target = "_blank"; a.rel = "noopener"; });
+
+  var info = S.pref || ((S.areaLabel || "").indexOf("・") > 0 && /^(鳥取|愛媛|島根|香川|徳島|高知|岡山|広島|山口|兵庫|京都|奈良|和歌山|滋賀)/.test(S.areaLabel) ? "" : (window.AREA_DIR_PREF || "大阪"));
+  $("crumb").innerHTML = '<a href="./">ナイトワーク探すなら課長</a> › ' + (info ? esc(info) + ' › ' : '') + '<a href="./?area=' + encodeURIComponent(S.area) + '#shops">' + esc(label) + '</a> › <a href="./?genre=' + encodeURIComponent(S.genre) + '#shops">' + esc(S.genre) + '</a> › <b>' + esc(S.name) + '</b>';
+  $("tags").innerHTML = '<span class="pk">' + esc(S.genre) + '</span>' + (S.style ? '<span>' + esc(S.style) + '</span>' : '') + '<span>' + esc(label) + '</span>';
+  $("shopName").textContent = S.name;
+  $("kana").textContent = S.kana ? "（" + S.kana + "）" : "";
+
+  // 店舗概要の表
+  function otherHtml(t){
+    if (!t) return "—";
+    var items = String(t).split("／").map(function(x){ return x.trim(); }).filter(Boolean);
+    var li = function(a){ return a.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join(""); };
+    if (items.length <= 4) return '<ul class="olist">' + li(items) + '</ul>';
+    return '<ul class="olist">' + li(items.slice(0, 4)) + '</ul><details class="acc"><summary>ほか' + (items.length - 4) + '件を見る</summary><ul class="olist">' + li(items.slice(4)) + '</ul></details>';
+  }
+  function row(th, td){ return td ? '<tr><th>' + th + '</th><td>' + td + '</td></tr>' : ''; }
+  function outline(avg){
+    var pay = S.pay ? '<b>' + esc(S.pay) + '</b>' + (S.paySub ? '<small>' + esc(S.paySub) + '</small>' : '') : '';
+    if (S.back) pay += '<span class="subh">指名・オプションのバック</span>' + esc(S.back);
+    $("outline").innerHTML =
+      row("ジャンル", esc(S.genre + (S.style ? "（" + S.style + "）" : ""))) +
+      row("エリア・アクセス", esc(label) + (S.access ? '<small>' + esc(S.access) + '</small>' : '')) +
+      row("営業時間", esc(S.hours || "確認中")) +
+      row("待機形態", esc(S.wait || "確認中")) +
+      row("女子給", pay || "お店に確認中") +
+      row("口コミでの稼ぎ目安", avg) +
+      row("引かれ物", esc(S.deduct || "お店に確認中")) +
+      row("その他", otherHtml(S.other));
+  }
+  outline('<span style="color:var(--dim)">口コミを読み込んでいます…</span>');
+  if (S.checked) {
+    var d = S.checked.split("-");
+    $("notice").textContent = "※この欄は、求人情報などの公開情報と投稿された口コミをまとめたものです（" + d[0] + "年" + Number(d[1]) + "月" + Number(d[2]) + "日時点）。「確認中」の項目は順次追加します。最新の条件は、お店に直接ご確認ください。";
+  }
+  // 出典（求人サイトのまとめ記事を要約したお店）
+  if (S.src && S.src.url) {
+    var sd = String(S.src.date || "").split("-");
+    $("notice").innerHTML = "※女子給・待遇は、求人サイトのまとめ記事に載っていたお店の掲載内容を、運営が要約したものです（記事の更新：" + (sd[0] ? esc(sd[0]) + "年" + (sd[1] ? Number(sd[1]) + "月" : "") : "不明") + "）。「日給〇万円以上」などはお店の宣伝としての表記で、収入を保証するものではありません。最新の条件は、お店に直接ご確認ください。<br>出典：<a href=\"" + esc(S.src.url) + "\" target=\"_blank\" rel=\"noopener nofollow\" style=\"text-decoration:underline\">" + esc(S.src.site) + "</a>";
+  }
+
+  // タブ
+  function tab(which){
+    ["outline","reviews"].forEach(function(k){
+      var on = k === which;
+      $("t-" + k).setAttribute("aria-selected", String(on));
+      $("p-" + k).hidden = !on;
+    });
+  }
+  $("t-outline").onclick = function(){ tab("outline"); };
+  $("t-reviews").onclick = function(){ tab("reviews"); };
+  $("cntLink").onclick = function(e){ e.preventDefault(); tab("reviews"); $("t-reviews").scrollIntoView({ behavior: "smooth", block: "start" }); };
+  if (location.hash === "#reviews") tab("reviews");
+
+  // 口コミ1件
+  function card(r){
+    var h = RV.hoursOf(r), y = RV.dailyOf(r);
+    var earn = (h && y)
+      ? '<div class="earn"><div><small>勤務時間</small><b>' + (Math.round(h * 10) / 10) + '<span>時間</span></b></div><i>→</i>' +
+        '<div><small>日給</small><b>' + RV.man(y).replace("万円", "") + '<span>万円</span></b></div><i>＝</i>' +
+        '<div class="hr"><small>時給換算</small><b>' + RV.perHour(y, h).toLocaleString("ja-JP") + '<span>円</span></b></div></div>'
+      : '<div class="earn-none">勤務時間・日給の記入なし</div>';
+    var body = '';
+    if (r.good) body += '<p><span class="rv-label">良かった点</span>' + esc(r.good) + '</p>';
+    if (r.bad)  body += '<p><span class="rv-label bad">気になった点</span>' + esc(r.bad) + '</p>';
+    var who = [r.age, RV.period(r.period) ? "働いた時期：" + RV.period(r.period) : ""].filter(Boolean).join("・") || "匿名";
+    return '<article class="rv"><div class="rv-top"><div><div class="rv-meta">' + esc(who) + '</div></div>' +
+      (r.style ? '<span class="rv-genre">' + esc(r.style) + '</span>' : '') + '</div>' +
+      earn + '<div class="rv-body">' + body + '</div></article>';
+  }
+
+  var list = [], shown = 0, STEP = 10;
+  function render(reset){
+    if (reset) shown = STEP;
+    var rows = list.slice();
+    if ($("sort").value === "hr") rows.sort(function(a, b){
+      var ha = RV.hoursOf(a), ya = RV.dailyOf(a), hb = RV.hoursOf(b), yb = RV.dailyOf(b);
+      return (hb && yb ? yb / hb : -1) - (ha && ya ? ya / ha : -1);
+    });
+    $("rvList").innerHTML = rows.length ? rows.slice(0, shown).map(card).join("")
+      : '<div class="rv-empty">このサイトに投稿された口コミは、まだありません。<br>働いたことがある方は、ぜひ最初の口コミを。</div>';
+    $("more").hidden = rows.length <= shown;
+    $("rvCount").textContent = rows.length ? "運営が確認した口コミ " + rows.length + "件" : "口コミ 0件";
+  }
+  $("sort").onchange = function(){ render(true); };
+  $("more").onclick = function(){ shown += STEP; render(); };
+
+
+
+
+  // 求人情報（応募はお店に直接）
+  if (S.job) {
+    var J = S.job;
+    $("jobTitle").textContent = J.title || "";
+    $("jobCatch").textContent = J.catchCopy || ""; if (!J.catchCopy) $("jobCatch").hidden = true;
+    $("jobRows").innerHTML = (J.rows || []).map(function(r){ return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>'; }).join("");
+    $("jobActs").innerHTML = (J.tel ? '<a class="tel" href="tel:' + esc(J.tel.replace(/[^0-9+]/g, "")) + '">📞 お店に電話する</a>' : '') +
+      (J.hp ? '<a class="hp" href="' + esc(J.hp) + '" target="_blank" rel="noopener nofollow">お店のHPを見る ›</a>' : '');
+    $("jobBox").hidden = false;
+  }
+  // 女子給の一覧（コースごと・アコーディオン）
+  if (S.menus && S.menus.length) {
+    $("menuList").innerHTML = S.menus.map(function(m, i){
+      return '<details class="income acc"' + (i === 0 ? ' open' : '') + '><summary><span>' + esc(m.title) + '</span><small>' + (m.rows || []).length + '項目</small></summary>' +
+        '<table class="menu-tbl"><tbody>' + (m.rows || []).map(function(r){ return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>'; }).join("") + '</tbody></table></details>';
+    }).join("");
+    $("menus").hidden = false;
+  }
+  // 運営メモ（良い点・気になる点）
+  if (S.points && ((S.points.good || []).length || (S.points.bad || []).length)) {
+    $("pointsList").innerHTML = (S.points.good || []).map(function(t){ return '<li><span class="rv-label">良い点</span><span>' + esc(t) + '</span></li>'; }).join("") +
+      (S.points.bad || []).map(function(t){ return '<li><span class="rv-label bad">気になる点</span><span>' + esc(t) + '</span></li>'; }).join("");
+    $("points").hidden = false;
+  }
+  // お店の画像・月収例
+  if (S.banner) { $("banner").innerHTML = '<img src="' + esc(S.banner) + '" alt="' + esc(S.name) + 'のメイン画像">'; $("banner").hidden = false; }
+  if (S.photos && S.photos.length) { $("gal").innerHTML = S.photos.map(function(u, i){ return '<img src="' + esc(u) + '" alt="' + esc(S.name) + 'の店内' + (i + 1) + '" loading="lazy">'; }).join(""); $("gallery").hidden = false; }
+  if (S.income && S.income.length) {
+    $("incomeList").innerHTML = S.income.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join("");
+    if (S.incomeTitle) $("incomeTitle").textContent = S.incomeTitle;
+    $("incomeCount").textContent = S.income.length + "件";
+    $("income").hidden = false;
+  }
+  // 他サイトの口コミ（要約）
+  if (S.ext && S.ext.length) {
+    $("ext").hidden = false;
+    $("extList").innerHTML = S.ext.map(function(x){
+      var d = String(x.checked || "").split("-");
+      var body = (x.good ? '<p><span class="rv-label">良かった点</span>' + esc(x.good) + '</p>' : '') +
+                 (x.bad ? '<p><span class="rv-label bad">気になった点</span>' + esc(x.bad) + '</p>' : '') +
+                 (x.note ? '<p><span class="rv-label note">そのほか</span>' + esc(x.note) + '</p>' : '');
+      var h = Number(x.hours) || 0, y = Number(x.daily) || 0;
+      var earn = (h && y) ? '<div class="earn"><div><small>勤務時間</small><b>' + h + '<span>時間</span></b></div><i>→</i>' +
+        '<div><small>' + esc(x.payLabel || "日給") + '</small><b>' + RV.man(y).replace("万円", "") + '<span>万円</span></b></div><i>＝</i>' +
+        '<div class="hr"><small>時給換算</small><b>' + RV.perHour(y, h).toLocaleString("ja-JP") + '<span>円</span></b></div></div>' : '';
+      var meta = [x.when, x.kind || "働いた女性の口コミ（要約）"].filter(Boolean).join("・");
+      return '<article class="rv is-ext"><div class="rv-top"><div class="rv-meta">' + esc(meta) + '</div><span class="ext-badge">他サイト</span></div>' +
+        earn + (x.extra ? '<div class="rv-who" style="margin-top:4px">' + esc(x.extra) + '</div>' : '') +
+        '<div class="rv-body">' + body + '</div>' +
+        '<div class="ext-src">出典：<a href="' + esc(x.url) + '" target="_blank" rel="noopener nofollow">' + esc(x.site) + '</a>' + (d.length === 3 ? '（' + d[0] + '年' + Number(d[1]) + '月' + Number(d[2]) + '日に確認）' : '') + '</div></article>';
+    }).join("");
+  }
+  RV.load().then(function(rows){
+    list = rows.filter(function(r){ return RV.shopOf(r) === S; });
+    $("cnt").textContent = $("cnt2").textContent = list.length;
+    // 口コミでの稼ぎ目安（勤務時間と日給の両方が入っている口コミの平均）
+    var ok = list.filter(function(r){ return RV.hoursOf(r) && RV.dailyOf(r); });
+    var avg;
+    if (ok.length) {
+      var hs = 0, ys = 0; ok.forEach(function(r){ hs += RV.hoursOf(r); ys += RV.dailyOf(r); });
+      var h = hs / ok.length, y = ys / ok.length;
+      avg = '<span class="avg"><b>日給 約' + RV.man(y) + '</b>（時給換算 約' + RV.perHour(y, h).toLocaleString("ja-JP") + '円）</span><small>平均 ' + (Math.round(h * 10) / 10) + '時間勤務／口コミ ' + ok.length + '件の平均</small>';
+    } else {
+      avg = '<span style="color:var(--dim)">勤務時間・日給が入った口コミが集まると、ここに平均を表示します</span>';
+    }
+    outline(avg);
+    render(true);
+  });
+  RV.gate();
+})();
+</script>
+</body>
+</html>
