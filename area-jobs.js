@@ -9,9 +9,13 @@
   if (!J || !J.length || !list) return;
   var AREA = "https://lambent-lebkuchen-007367.netlify.app/";
 
-  // 課長サイトのジャンルに「キャバクラ・飲み屋」を足す
+  // 課長サイトのジャンルに飲み屋の職種を足す（風俗・メンエスのジャンルの後ろに並ぶ）
+  // Areaの職種 → 課長のジャンル（昼キャバはキャバクラに、スナック・ガールズバーはまとめて1つに）
+  var TYPE_MAP = { "キャバクラ": "キャバクラ", "昼キャバ": "キャバクラ", "ラウンジ": "ラウンジ", "クラブ": "クラブ",
+    "ミニクラブ": "ミニクラブ", "コンカフェ": "コンカフェ", "スナック": "ガールズバー・スナック", "ガールズバー": "ガールズバー・スナック" };
+  var NOMI = ["キャバクラ", "ラウンジ", "クラブ", "ミニクラブ", "コンカフェ", "ガールズバー・スナック"];
   window.RV_GENRES = window.RV_GENRES || [];
-  if (!RV_GENRES.some(function (g) { return g.key === "飲み屋"; })) RV_GENRES.unshift({ key: "飲み屋", label: "キャバクラ・飲み屋" });
+  NOMI.forEach(function (k) { if (!RV_GENRES.some(function (g) { return g.key === k; })) RV_GENRES.push({ key: k, label: k }); });
 
   // Areaの地域名 → 課長サイトのエリア
   var AREA_MAP = { "北新地": "梅田", "天満": "梅田", "心斎橋": "難波", "本町": "難波", "十三": "新大阪",
@@ -35,7 +39,7 @@
     rows.push(["応募", "お店に直接（面接・採用・条件の相談はお店が行います）"]);
     list.push({
       id: id, name: j.name, kana: [j.kana, group].filter(Boolean).join("｜"),
-      genre: "飲み屋", style: j.type || "飲み屋",
+      genre: TYPE_MAP[j.type] || "キャバクラ", style: j.type && TYPE_MAP[j.type] !== j.type ? j.type : "",
       area: AREA_MAP[j.area] || j.area, areaLabel: j.area, pref: pref || undefined,
       access: j.station || j.address || "", hours: j.hours || "", wait: "お店に確認",
       pay: j.pay || "", paySub: j.payDetail || "",
