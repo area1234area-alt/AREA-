@@ -181,6 +181,8 @@
 </footer>
 
 <script src="shops.js"></script>
+<script src="group.js"></script>
+<script src="nomi-jobs.js"></script>
 <script src="area-jobs.js"></script>
 <script src="live.js"></script>
 <script>
@@ -296,7 +298,7 @@
     $("jobTitle").textContent = J.title || "";
     $("jobCatch").textContent = J.catchCopy || ""; if (!J.catchCopy) $("jobCatch").hidden = true;
     $("jobRows").innerHTML = (J.rows || []).map(function(r){ return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>'; }).join("");
-    $("jobActs").innerHTML = (J.tel ? '<a class="tel" href="tel:' + esc(J.tel.replace(/[^0-9+]/g, "")) + '">📞 お店に電話する</a>' : '') +
+    $("jobActs").innerHTML = (S.jobUrl ? '<a class="hp" href="' + esc(S.jobUrl) + '">求人ページを見る ›</a>' : '') + (J.tel ? '<a class="tel" href="tel:' + esc(J.tel.replace(/[^0-9+]/g, "")) + '">📞 お店に電話する</a>' : '') +
       (J.hp ? '<a class="hp" href="' + esc(J.hp) + '" target="_blank" rel="noopener nofollow">お店のHPを見る ›</a>' : '');
     $("jobBox").hidden = false;
   }
