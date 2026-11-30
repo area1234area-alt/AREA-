@@ -49,7 +49,7 @@ textarea{min-height:90px;resize:vertical}
     <nav class="tabs" role="tablist">
       <button role="tab" data-tab="set" aria-selected="true">設定</button>
       <button role="tab" data-tab="shop">店舗の更新</button>
-      <button role="tab" data-tab="story">ストーリー</button>
+      <button role="tab" data-tab="apply">取材申込<span id="apN"></span></button>
       <button role="tab" data-tab="share">共有リンク</button>
       <button role="tab" data-tab="blog">ブログ</button>
     </nav>
@@ -88,22 +88,13 @@ textarea{min-height:90px;resize:vertical}
       </div>
     </section>
 
-    <!-- ストーリー -->
-    <section data-pane="story" hidden>
+    <!-- 取材申込 -->
+    <section data-pane="apply" hidden>
       <div class="card">
-        <h2>ストーリーを追加</h2>
-        <p class="hint">ブログ集のいちばん上に、お店のPR動画が丸いアイコンで並びます。期限が来ると自動的に消えます。動画は YouTube（ショート・限定公開でOK）にアップして、そのURLを貼ってください（サイトの通信量を使わないため）。</p>
-        <label for="stShop">お店</label><input id="stShop" list="stShops" placeholder="店名を入れると候補が出ます" autocomplete="off"><datalist id="stShops"></datalist>
-        <label for="stVideo">動画のURL</label><input id="stVideo" placeholder="https://youtube.com/shorts/...">
-        <label for="stCap">ひとこと（任意）</label><input id="stCap" maxlength="120" placeholder="例）今月は体験入店の保証あり！">
-        <label>表示する期間</label>
-        <div style="display:flex;gap:16px;margin:4px 0 12px"><label style="display:flex;gap:6px;align-items:center;margin:0;width:auto;white-space:nowrap"><input type="radio" name="stH" value="24" checked style="width:auto;margin:0"> 24時間</label><label style="display:flex;gap:6px;align-items:center;margin:0;width:auto;white-space:nowrap"><input type="radio" name="stH" value="168" style="width:auto;margin:0"> 1週間</label></div>
-        <button type="button" class="btn" id="stAdd">ストーリーを出す</button>
-        <p class="msg" id="stMsg"></p>
-      </div>
-      <div class="card">
-        <h2>今出ているストーリー</h2>
-        <div class="list" id="stList"></div>
+        <h2>お店からの取材・インタビューのお申し込み</h2>
+        <p class="hint">ブログ集の「取材を申し込む」から届いたものです。連絡したら状態を変えておくと、だれが対応したか分かりやすくなります。</p>
+        <div class="row" style="margin-top:8px"><select id="apF" style="width:auto"><option value="">すべて</option><option>新着</option><option>連絡済み</option><option>取材決定</option><option>見送り</option></select></div>
+        <div class="list" id="apList" style="margin-top:10px"></div>
       </div>
     </section>
 
@@ -155,33 +146,42 @@ textarea{min-height:90px;resize:vertical}
   var api=function(p,b){return fetch("/api/"+p,b?{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}:{}).then(function(r){return r.json().then(function(j){j._s=r.status;return j;});});};
   var msg=function(el,t,ok){el.textContent=t;el.className="msg "+(ok?"ok":"ng");};
 
-  function load(){ return api("admin/state").then(function(j){ if(j._s===401){$("login").hidden=false;$("app").hidden=true;$("logout").hidden=true;return;} if(!j.ok){msg($("loginMsg"),j.error||"読み込めませんでした");return;} ST=j; $("login").hidden=true;$("app").hidden=false;$("logout").hidden=false; fillSet(); drawShops(); drawShares(); drawPosts(); stShops(); fillStories(); }); }
+  function load(){ return api("admin/state").then(function(j){ if(j._s===401){$("login").hidden=false;$("app").hidden=true;$("logout").hidden=true;return;} if(!j.ok){msg($("loginMsg"),j.error||"読み込めませんでした");return;} ST=j; $("login").hidden=true;$("app").hidden=false;$("logout").hidden=false; fillSet(); drawShops(); drawShares(); drawPosts(); fillApplies(); }); }
   $("loginBtn").onclick=function(){ api("admin/login",{password:$("pw").value}).then(function(j){ if(!j.ok){msg($("loginMsg"),j.error);return;} $("pw").value=""; load(); }).catch(function(){msg($("loginMsg"),"通信できませんでした");}); };
   $("pw").onkeydown=function(e){if(e.key==="Enter")$("loginBtn").click();};
   $("logout").onclick=function(){api("admin/logout",{}).then(function(){location.reload();});};
-  document.querySelector(".tabs").onclick=function(e){var b=e.target.closest("[data-tab]");if(!b)return;[].forEach.call(document.querySelectorAll("[data-tab]"),function(x){x.setAttribute("aria-selected",x===b);});[].forEach.call(document.querySelectorAll("[data-pane]"),function(p){p.hidden=p.dataset.pane!==b.dataset.tab;}); if(b.dataset.tab==="share") load();};
+  document.querySelector(".tabs").onclick=function(e){var b=e.target.closest("[data-tab]");if(!b)return;[].forEach.call(document.querySelectorAll("[data-tab]"),function(x){x.setAttribute("aria-selected",x===b);});[].forEach.call(document.querySelectorAll("[data-pane]"),function(p){p.hidden=p.dataset.pane!==b.dataset.tab;}); if(b.dataset.tab==="share"||b.dataset.tab==="apply") load();};
 
 
-  // ストーリー
-  var nameToShop={};
-  function stShops(){ var opts=BASE.filter(function(s){return s.name&&!s.soon;}).map(function(s){ var k=s.name+"（"+(s.areaLabel||s.area||"")+"）"; nameToShop[k]=s; return '<option value="'+esc(k)+'">'; }); $("stShops").innerHTML=opts.join(""); }
-  function left(ms){ var h=Math.floor(ms/3600e3), m=Math.floor(ms%3600e3/60e3); return h>=24 ? Math.floor(h/24)+"日"+(h%24)+"時間" : h+"時間"+m+"分"; }
-  function fillStories(){
-    var L=ST.stories||[];
-    $("stList").innerHTML = L.length ? L.map(function(s){ var v=s.video||{}; var u=v.kind==="yt"?"https://youtu.be/"+v.id:v.src;
-      return '<div class="row" style="justify-content:space-between;border-top:1px solid var(--line);padding-top:10px"><div><b>'+esc(s.name)+'</b><br><small style="color:#777">'+(s.hours===168?"1週間":"24時間")+'・あと'+left(s.exp-Date.now())+'で消えます'+(s.caption?'　「'+esc(s.caption)+'」':'')+'　<a href="'+esc(u)+'" target="_blank" rel="noopener">動画</a></small></div><button type="button" class="btn ng" data-stdel="'+esc(s.id)+'">消す</button></div>'; }).join("") : '<p class="hint">今出ているストーリーはありません。</p>';
+  // 取材申込
+  function fillApplies(){
+    var A=ST.applies||[], f=$("apF").value, nNew=A.filter(function(x){return x.status==="新着";}).length;
+    $("apN").innerHTML = nNew ? ' <span class="tag e">'+nNew+'</span>' : '';
+    var L=A.filter(function(x){return !f||x.status===f;});
+    var d=function(t){var x=new Date(t+9*3600e3);return x.toISOString().slice(0,16).replace("T"," ");};
+    var row=function(k,v){return v?'<div><small style="color:var(--sub)">'+k+'</small>　'+esc(v)+'</div>':'';};
+    $("apList").innerHTML = L.length ? L.map(function(x){
+      var tel=x.tel?'<a href="tel:'+esc(x.tel.replace(/[^0-9+]/g,""))+'">'+esc(x.tel)+'</a>':'';
+      return '<div class="card" style="margin:0;padding:12px 14px">'+
+        '<div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><b>'+esc(x.shop)+'<span class="tag '+(x.status==="新着"?"e":x.status==="見送り"?"h":"d")+'">'+esc(x.status)+'</span></b><small style="color:var(--sub);white-space:nowrap">'+d(x.created)+'</small></div>'+
+        '<div style="font-size:.86rem;margin-top:6px;line-height:1.8">'+row("エリア・業種",x.area+"・"+x.genre)+row("ご担当",x.person+(x.role?"（"+x.role+"）":""))+
+        (tel?'<div><small style="color:var(--sub)">電話</small>　'+tel+'</div>':'')+row("LINE ID",x.lineId)+(x.mail?'<div><small style="color:var(--sub)">メール</small>　<a href="mailto:'+esc(x.mail)+'">'+esc(x.mail)+'</a></div>':'')+
+        row("希望する記事",(x.kinds||[]).join("・"))+row("希望時期",x.when)+row("写真",x.photo)+
+        '<div style="white-space:pre-wrap;background:#FAF7FB;border-radius:8px;padding:8px 10px;margin-top:6px">'+esc(x.message)+'</div></div>'+
+        '<label>メモ（運営だけが見られます）</label><input data-apmemo="'+esc(x.id)+'" value="'+esc(x.memo||"")+'" maxlength="500" placeholder="例）12/3 電話済み。来週水曜に取材">'+
+        '<div class="row"><select data-apst="'+esc(x.id)+'" style="width:auto">'+["新着","連絡済み","取材決定","見送り"].map(function(o){return '<option'+(o===x.status?' selected':'')+'>'+o+'</option>';}).join("")+'</select>'+
+        '<button type="button" class="btn sub" data-apsave="'+esc(x.id)+'">保存</button><span class="sp" style="flex:1"></span><button type="button" class="btn ng" data-apdel="'+esc(x.id)+'">削除</button></div></div>';
+    }).join("") : '<p class="hint">'+(f?"この状態のお申し込みはありません。":"まだお申し込みはありません。")+'</p>';
   }
-  var toRoot=function(u){ u=String(u||""); return !u||/^https?:/.test(u)||u.charAt(0)==="/" ? u : "/"+u.replace(/^(\.\.\/)+/,""); };
-  $("stAdd").onclick=function(){
-    var s=nameToShop[$("stShop").value]; if(!s){ msg($("stMsg"),"お店を候補から選んでください"); return; }
-    var h=document.querySelector('input[name=stH]:checked').value;
-    api("admin/story",{action:"add",shopId:s.id,name:s.name,video:$("stVideo").value,caption:$("stCap").value,hours:Number(h),
-      link: s.jobUrl ? toRoot(s.jobUrl) : "/shop.html?id="+encodeURIComponent(s.id), thumb: toRoot(s.banner||"")})
-    .then(function(j){ if(!j.ok){msg($("stMsg"),j.error);return;} ST.stories=j.stories; fillStories(); $("stVideo").value=""; $("stCap").value=""; msg($("stMsg"),"出しました。ブログ集の上に表示されます",true); })
-    .catch(function(){msg($("stMsg"),"通信できませんでした");});
+  $("apF").onchange=fillApplies;
+  $("apList").onclick=function(e){
+    var s=e.target.closest("[data-apsave]"), dl=e.target.closest("[data-apdel]");
+    if(s){ var id=s.getAttribute("data-apsave"); s.disabled=true;
+      api("admin/apply",{id:id,status:document.querySelector('[data-apst="'+id+'"]').value,memo:document.querySelector('[data-apmemo="'+id+'"]').value})
+      .then(function(j){ s.disabled=false; if(j.ok){ST.applies=j.applies;fillApplies();} else alert(j.error); }); }
+    if(dl){ if(!confirm("このお申し込みを削除しますか？（元に戻せません）")) return;
+      api("admin/apply",{id:dl.getAttribute("data-apdel"),delete:true}).then(function(j){ if(j.ok){ST.applies=j.applies;fillApplies();} }); }
   };
-  $("stList").onclick=function(e){ var b=e.target.closest("[data-stdel]"); if(!b) return; if(!confirm("このストーリーを今すぐ消しますか？")) return;
-    api("admin/story",{action:"delete",id:b.getAttribute("data-stdel")}).then(function(j){ if(j.ok){ST.stories=j.stories;fillStories();} }); };
   // 設定
   function fillSet(){var s=ST.settings;$("sHours").value=s.shareHours;$("sLine").value=s.line||"";$("sCom").value=s.kachoComment||"";$("sNotice").value=s.notice||"";}
   $("saveSet").onclick=function(){api("admin/settings",{shareHours:$("sHours").value,line:$("sLine").value,kachoComment:$("sCom").value,notice:$("sNotice").value}).then(function(j){if(!j.ok){msg($("setMsg"),j.error);return;}ST.settings=j.settings;fillSet();msg($("setMsg"),"保存しました。サイトに反映されるまで最大20秒ほどかかります。",true);});};

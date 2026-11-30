@@ -3,7 +3,7 @@
 //         POST /api/share           … 店舗の共有リンクを作る（設定の時間で自動的に消える。初期値12時間）
 //         GET  /api/share/:token    … 共有リンクの中身（期限切れなら 410）
 //         GET  /api/post/:slug      … 管理画面で書いたブログ記事の本文
-//         GET  /api/stories         … 今出ているストーリー（店舗のPR動画。24時間か1週間で自動的に消える）
+//         POST /api/apply           … 店舗からの取材・インタビューのお申し込み（管理画面の「取材申込」で見る）
 //         GET  /api/blog/stats      … ブログの閲覧数・♡の数・直近7日の閲覧数（急上昇ランキング用）
 //         POST /api/blog/view | /api/blog/like … 閲覧・♡を1つ数える（♡は {on:false} で取り消し）
 //  管理:  POST /api/admin/login     … パスワード（Netlifyの環境変数 ADMIN_PASSWORD）でログイン
@@ -47,14 +47,15 @@ const listShares = async () => {
   return out.sort((a, b) => b.created - a.created);
 };
 const postIndex = async () => (await getJ("posts/index", [])).filter(Boolean);
-// ストーリー（店舗のPR動画）：期限が過ぎたものは読むときに外す
-const liveStories = async () => (await getJ("stories", [])).filter((s) => s && s.exp > Date.now());
-const videoOf = (u) => {
-  u = String(u || "").trim();
-  const y = u.match(/^https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:shorts\/|watch\?(?:.*&)?v=|embed\/|live\/)|youtu\.be\/)([\w-]{11})/);
-  if (y) return { kind: "yt", id: y[1] };
-  if (/^https:\/\/[^\s"'<>]+\.(?:mp4|webm|mov)(?:\?[^\s"'<>]*)?$/i.test(u)) return { kind: "mp4", src: u };
-  return null;
+// 取材・インタビューのお申し込み（1件ずつ apply/ に保存）
+const KINDS = ["お店の紹介記事", "オーナー・店長インタビュー", "キャストインタビュー", "求人の特集記事"];
+const GENRES = ["キャバクラ", "ラウンジ", "クラブ", "ミニクラブ", "コンカフェ", "ガールズバー・スナック", "その他"];
+const STATUS = ["新着", "連絡済み", "取材決定", "見送り"];
+const listApplies = async () => {
+  const { blobs } = await store().list({ prefix: "apply/" });
+  const out = [];
+  for (const b of blobs) { const v = await store().get(b.key, { type: "json" }); if (v) out.push({ id: b.key.slice(6), ...v }); }
+  return out.sort((a, b) => b.created - a.created);
 };
 
 export default async (req) => {
@@ -63,10 +64,27 @@ export default async (req) => {
   let body = {};
   if (req.method === "POST") { try { body = await req.json(); } catch {} }
 
-  if (p === "stories" && req.method === "GET") {
-    return json({ ok: true, stories: await liveStories() }, 200, { "cache-control": "public, max-age=0, must-revalidate", "netlify-cdn-cache-control": "public, max-age=30" });
+  if (p === "apply" && req.method === "POST") {
+    if (body.website) return json({ ok: true });   // ロボット対策（見えない欄に入力があれば保存しない）
+    const f = { shop: S(body.shop, 60).trim(), area: S(body.area, 40).trim(), genre: GENRES.includes(body.genre) ? body.genre : "その他",
+      person: S(body.person, 40).trim(), role: S(body.role, 20).trim(), tel: S(body.tel, 20).trim(), lineId: S(body.lineId, 40).trim(), mail: S(body.mail, 100).trim(),
+      kinds: (Array.isArray(body.kinds) ? body.kinds : []).filter((k) => KINDS.includes(k)),
+      message: S(body.message, 2000).trim(), when: S(body.when, 30).trim(), photo: S(body.photo, 30).trim() };
+    if (!f.shop || !f.area || !f.person || !f.message) return err("必須の項目を入れてください");
+    if (!f.tel && !f.lineId && !f.mail) return err("電話番号・LINE ID・メールのどれか1つを入れてください");
+    if (f.mail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.mail)) return err("メールアドレスの形が正しくありません");
+    if (f.tel && !/^[0-9０-９\-－ ()（）+]{10,20}$/.test(f.tel)) return err("電話番号の形が正しくありません");
+    if (!f.kinds.length) return err("希望する記事を1つ以上選んでください");
+    // 同じ端末から1日に5件まで
+    const ip = req.headers.get("x-nf-client-connection-ip") || req.headers.get("x-forwarded-for") || "";
+    const rk = "apply-rl/" + crypto.createHash("sha256").update("kc" + ip).digest("hex").slice(0, 20) + "/" + new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    const n = Number(await store().get(rk)) || 0;
+    if (n >= 5) return err("本日の受付数の上限に達しました。時間をおいてお試しください", 429);
+    await store().set(rk, String(n + 1));
+    const now = Date.now();
+    await setJ("apply/" + now.toString(36) + "-" + crypto.randomBytes(3).toString("hex"), { ...f, status: "新着", memo: "", created: now });
+    return json({ ok: true });
   }
-  // ---------- ブログの閲覧数・♡ ----------
   if (p === "blog/stats" && req.method === "GET") {
     const all = await getJ("blogstats", {}), out = {}, since = Date.now() - 7 * 864e5;
     for (const [k, v] of Object.entries(all)) {
@@ -137,8 +155,8 @@ export default async (req) => {
     if (!isAdmin(req)) return err("ログインしてください", 401);
     const a = p.slice(6);
     if (a === "state" && req.method === "GET") {
-      const [settings, shops, shares, posts, stories] = await Promise.all([getJ("settings", {}), getJ("shops", {}), listShares(), postIndex(), liveStories()]);
-      return json({ ok: true, settings: { ...DEF, ...settings }, shops, shares, posts, stories });
+      const [settings, shops, shares, posts, applies] = await Promise.all([getJ("settings", {}), getJ("shops", {}), listShares(), postIndex(), listApplies()]);
+      return json({ ok: true, settings: { ...DEF, ...settings }, shops, shares, posts, applies });
     }
     if (req.method !== "POST") return err("not found", 404);
     if (a === "settings") {
@@ -163,19 +181,13 @@ export default async (req) => {
       }
       await setJ("shops", all); return json({ ok: true, shops: all });
     }
-    if (a === "story") {
-      let list = await liveStories();
-      if (body.action === "delete") { list = list.filter((s) => s.id !== S(body.id, 40)); await setJ("stories", list); return json({ ok: true, stories: list }); }
-      const v = videoOf(body.video);
-      if (!v) return err("動画のURLは YouTube（ショート・限定公開OK）のURLか、https で始まる .mp4 のURLを入れてください");
-      const name = S(body.name, 60).trim(); if (!name) return err("お店を選んでください");
-      const hours = Number(body.hours) === 168 ? 168 : 24;
-      const now = Date.now();
-      const s = { id: crypto.randomBytes(6).toString("base64url"), shopId: S(body.shopId, 60), name, caption: S(body.caption, 120).trim(),
-        link: /^(\.\.\/|\/)?[\w\-./?=&%]+$/.test(String(body.link || "")) ? S(body.link, 200) : "", thumb: /^(https:\/\/|\.\.\/|\/)?[\w\-./?=&%:]+$/.test(String(body.thumb || "")) ? S(body.thumb, 300) : "",
-        video: v, hours, created: now, exp: now + hours * 3600e3 };
-      if (list.length >= 60) return err("ストーリーが多すぎます。古いものを消してから追加してください");
-      list.unshift(s); await setJ("stories", list); return json({ ok: true, stories: list });
+    if (a === "apply") {
+      const id = S(body.id, 40); if (!/^[a-z0-9-]+$/.test(id)) return err("申込IDが正しくありません");
+      if (body.delete) { await store().delete("apply/" + id); return json({ ok: true, applies: await listApplies() }); }
+      const cur = await getJ("apply/" + id, null); if (!cur) return err("見つかりません", 404);
+      if (STATUS.includes(body.status)) cur.status = body.status;
+      if (body.memo !== undefined) cur.memo = S(body.memo, 500);
+      await setJ("apply/" + id, cur); return json({ ok: true, applies: await listApplies() });
     }
     if (a === "share-revoke") { await store().delete("share/" + S(body.token, 40)); return json({ ok: true, shares: await listShares() }); }
     if (a === "post") {
@@ -195,4 +207,4 @@ export default async (req) => {
   return err("not found", 404);
 };
 
-export const config = { path: ["/api/data", "/api/share", "/api/share/*", "/api/post/*", "/api/admin/*", "/api/blog/*", "/api/stories"] };
+export const config = { path: ["/api/data", "/api/share", "/api/share/*", "/api/post/*", "/api/admin/*", "/api/blog/*", "/api/apply"] };

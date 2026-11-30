@@ -48,6 +48,16 @@
   .nb-rank2{margin:26px 0 0}
   @media (min-width:960px){.nb-rank2{display:none}}
 
+  /* 取材のお申し込み（お店向け） */
+  .nb-ask{display:flex;flex-direction:column;gap:12px;margin:16px 0 4px;padding:16px 18px;border-radius:14px;background:linear-gradient(120deg,#1E1626,#3A2140);color:#fff;text-decoration:none}
+  .nb-ask-tx small{display:block;font-size:.72rem;letter-spacing:.08em;color:var(--gold-lt,#F1DA9C);font-weight:700}
+  .nb-ask-tx b{display:block;font-family:var(--serif);font-size:1.18rem;line-height:1.5;margin:4px 0 4px}
+  .nb-ask-tx span{display:block;font-size:.84rem;line-height:1.7;opacity:.86}
+  .nb-ask-btn{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:linear-gradient(90deg,#B8902A,#F1DA9C,#C9A227);color:#1A1406;font-weight:700;font-size:.9rem;white-space:nowrap}
+  .nb-ask-btn i{font-style:normal;font-size:1.2rem;line-height:1}
+  .nb-ask:hover .nb-ask-btn{filter:brightness(1.05)}
+  @media (min-width:720px){.nb-ask{flex-direction:row;align-items:center;justify-content:space-between;gap:20px}.nb-ask-btn{align-self:center}}
+
   /* 課長のひとこと */
   .nb-kc{display:flex;gap:10px;align-items:center;margin:16px 0 4px;padding:12px 14px;background:#FFF6F9;border:1px solid var(--pink-line);border-radius:12px}
   .nb-kc img{width:44px;height:44px;border-radius:50%;flex:none}
@@ -101,7 +111,10 @@
       <section class="nb-rank" id="rank"></section>
     </aside>
     <div id="body" style="min-width:0">
-      <div id="kcStories"></div>
+      <a class="nb-ask" href="./shuzai.html">
+        <span class="nb-ask-tx"><small>掲載店・お店のご担当者さまへ</small><b>お店の取材記事、課長が書きます</b><span>働く前の女の子がいちばん知りたい「お店の中の空気」を、取材して記事にします。オーナー・店長さんやキャストさんのインタビューもOK。</span></span>
+        <span class="nb-ask-btn">取材を申し込む<i aria-hidden="true">›</i></span>
+      </a>
       <div class="nb-kc"><img src="../img/kacho/kacho-96.png" alt="課長"><p>働く前に知っといたら得する話、まとめといたで。気になるとこから読んでみ。</p></div>
       <div id="rows"></div>
       <section class="nb-rank2" id="rank2"></section>
@@ -215,7 +228,6 @@
   document.body.appendChild(s);
 })();
 </script>
-<script src="../stories.js"></script>
 <script>RV.gate();</script>
 </body>
 </html>
