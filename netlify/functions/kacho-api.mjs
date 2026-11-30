@@ -3,6 +3,7 @@
 //         POST /api/share           … 店舗の共有リンクを作る（設定の時間で自動的に消える。初期値12時間）
 //         GET  /api/share/:token    … 共有リンクの中身（期限切れなら 410）
 //         GET  /api/post/:slug      … 管理画面で書いたブログ記事の本文
+//         GET  /api/stories         … 今出ているストーリー（店舗のPR動画。24時間か1週間で自動的に消える）
 //         GET  /api/blog/stats      … ブログの閲覧数・♡の数・直近7日の閲覧数（急上昇ランキング用）
 //         POST /api/blog/view | /api/blog/like … 閲覧・♡を1つ数える（♡は {on:false} で取り消し）
 //  管理:  POST /api/admin/login     … パスワード（Netlifyの環境変数 ADMIN_PASSWORD）でログイン
@@ -46,6 +47,15 @@ const listShares = async () => {
   return out.sort((a, b) => b.created - a.created);
 };
 const postIndex = async () => (await getJ("posts/index", [])).filter(Boolean);
+// ストーリー（店舗のPR動画）：期限が過ぎたものは読むときに外す
+const liveStories = async () => (await getJ("stories", [])).filter((s) => s && s.exp > Date.now());
+const videoOf = (u) => {
+  u = String(u || "").trim();
+  const y = u.match(/^https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:shorts\/|watch\?(?:.*&)?v=|embed\/|live\/)|youtu\.be\/)([\w-]{11})/);
+  if (y) return { kind: "yt", id: y[1] };
+  if (/^https:\/\/[^\s"'<>]+\.(?:mp4|webm|mov)(?:\?[^\s"'<>]*)?$/i.test(u)) return { kind: "mp4", src: u };
+  return null;
+};
 
 export default async (req) => {
   const url = new URL(req.url);
@@ -53,6 +63,9 @@ export default async (req) => {
   let body = {};
   if (req.method === "POST") { try { body = await req.json(); } catch {} }
 
+  if (p === "stories" && req.method === "GET") {
+    return json({ ok: true, stories: await liveStories() }, 200, { "cache-control": "public, max-age=0, must-revalidate", "netlify-cdn-cache-control": "public, max-age=30" });
+  }
   // ---------- ブログの閲覧数・♡ ----------
   if (p === "blog/stats" && req.method === "GET") {
     const all = await getJ("blogstats", {}), out = {}, since = Date.now() - 7 * 864e5;
@@ -124,8 +137,8 @@ export default async (req) => {
     if (!isAdmin(req)) return err("ログインしてください", 401);
     const a = p.slice(6);
     if (a === "state" && req.method === "GET") {
-      const [settings, shops, shares, posts] = await Promise.all([getJ("settings", {}), getJ("shops", {}), listShares(), postIndex()]);
-      return json({ ok: true, settings: { ...DEF, ...settings }, shops, shares, posts });
+      const [settings, shops, shares, posts, stories] = await Promise.all([getJ("settings", {}), getJ("shops", {}), listShares(), postIndex(), liveStories()]);
+      return json({ ok: true, settings: { ...DEF, ...settings }, shops, shares, posts, stories });
     }
     if (req.method !== "POST") return err("not found", 404);
     if (a === "settings") {
@@ -150,6 +163,20 @@ export default async (req) => {
       }
       await setJ("shops", all); return json({ ok: true, shops: all });
     }
+    if (a === "story") {
+      let list = await liveStories();
+      if (body.action === "delete") { list = list.filter((s) => s.id !== S(body.id, 40)); await setJ("stories", list); return json({ ok: true, stories: list }); }
+      const v = videoOf(body.video);
+      if (!v) return err("動画のURLは YouTube（ショート・限定公開OK）のURLか、https で始まる .mp4 のURLを入れてください");
+      const name = S(body.name, 60).trim(); if (!name) return err("お店を選んでください");
+      const hours = Number(body.hours) === 168 ? 168 : 24;
+      const now = Date.now();
+      const s = { id: crypto.randomBytes(6).toString("base64url"), shopId: S(body.shopId, 60), name, caption: S(body.caption, 120).trim(),
+        link: /^(\.\.\/|\/)?[\w\-./?=&%]+$/.test(String(body.link || "")) ? S(body.link, 200) : "", thumb: /^(https:\/\/|\.\.\/|\/)?[\w\-./?=&%:]+$/.test(String(body.thumb || "")) ? S(body.thumb, 300) : "",
+        video: v, hours, created: now, exp: now + hours * 3600e3 };
+      if (list.length >= 60) return err("ストーリーが多すぎます。古いものを消してから追加してください");
+      list.unshift(s); await setJ("stories", list); return json({ ok: true, stories: list });
+    }
     if (a === "share-revoke") { await store().delete("share/" + S(body.token, 40)); return json({ ok: true, shares: await listShares() }); }
     if (a === "post") {
       const idx = await postIndex();
@@ -168,4 +195,4 @@ export default async (req) => {
   return err("not found", 404);
 };
 
-export const config = { path: ["/api/data", "/api/share", "/api/share/*", "/api/post/*", "/api/admin/*", "/api/blog/*"] };
+export const config = { path: ["/api/data", "/api/share", "/api/share/*", "/api/post/*", "/api/admin/*", "/api/blog/*", "/api/stories"] };

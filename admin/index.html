@@ -49,6 +49,7 @@ textarea{min-height:90px;resize:vertical}
     <nav class="tabs" role="tablist">
       <button role="tab" data-tab="set" aria-selected="true">設定</button>
       <button role="tab" data-tab="shop">店舗の更新</button>
+      <button role="tab" data-tab="story">ストーリー</button>
       <button role="tab" data-tab="share">共有リンク</button>
       <button role="tab" data-tab="blog">ブログ</button>
     </nav>
@@ -84,6 +85,25 @@ textarea{min-height:90px;resize:vertical}
         <div class="row"><button class="btn" id="saveShop">保存する</button><button class="btn sub" id="backShop">一覧にもどる</button><button class="btn ng" id="resetShop">変更を元にもどす</button></div>
         <p class="hint">空にした項目は、元の内容（または未設定）にもどります。</p>
         <p class="msg" id="shopMsg"></p>
+      </div>
+    </section>
+
+    <!-- ストーリー -->
+    <section data-pane="story" hidden>
+      <div class="card">
+        <h2>ストーリーを追加</h2>
+        <p class="hint">ブログ集のいちばん上に、お店のPR動画が丸いアイコンで並びます。期限が来ると自動的に消えます。動画は YouTube（ショート・限定公開でOK）にアップして、そのURLを貼ってください（サイトの通信量を使わないため）。</p>
+        <label for="stShop">お店</label><input id="stShop" list="stShops" placeholder="店名を入れると候補が出ます" autocomplete="off"><datalist id="stShops"></datalist>
+        <label for="stVideo">動画のURL</label><input id="stVideo" placeholder="https://youtube.com/shorts/...">
+        <label for="stCap">ひとこと（任意）</label><input id="stCap" maxlength="120" placeholder="例）今月は体験入店の保証あり！">
+        <label>表示する期間</label>
+        <div style="display:flex;gap:16px;margin:4px 0 12px"><label style="display:flex;gap:6px;align-items:center;margin:0;width:auto;white-space:nowrap"><input type="radio" name="stH" value="24" checked style="width:auto;margin:0"> 24時間</label><label style="display:flex;gap:6px;align-items:center;margin:0;width:auto;white-space:nowrap"><input type="radio" name="stH" value="168" style="width:auto;margin:0"> 1週間</label></div>
+        <button type="button" class="btn" id="stAdd">ストーリーを出す</button>
+        <p class="msg" id="stMsg"></p>
+      </div>
+      <div class="card">
+        <h2>今出ているストーリー</h2>
+        <div class="list" id="stList"></div>
       </div>
     </section>
 
@@ -135,12 +155,33 @@ textarea{min-height:90px;resize:vertical}
   var api=function(p,b){return fetch("/api/"+p,b?{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}:{}).then(function(r){return r.json().then(function(j){j._s=r.status;return j;});});};
   var msg=function(el,t,ok){el.textContent=t;el.className="msg "+(ok?"ok":"ng");};
 
-  function load(){ return api("admin/state").then(function(j){ if(j._s===401){$("login").hidden=false;$("app").hidden=true;$("logout").hidden=true;return;} if(!j.ok){msg($("loginMsg"),j.error||"読み込めませんでした");return;} ST=j; $("login").hidden=true;$("app").hidden=false;$("logout").hidden=false; fillSet(); drawShops(); drawShares(); drawPosts(); }); }
+  function load(){ return api("admin/state").then(function(j){ if(j._s===401){$("login").hidden=false;$("app").hidden=true;$("logout").hidden=true;return;} if(!j.ok){msg($("loginMsg"),j.error||"読み込めませんでした");return;} ST=j; $("login").hidden=true;$("app").hidden=false;$("logout").hidden=false; fillSet(); drawShops(); drawShares(); drawPosts(); stShops(); fillStories(); }); }
   $("loginBtn").onclick=function(){ api("admin/login",{password:$("pw").value}).then(function(j){ if(!j.ok){msg($("loginMsg"),j.error);return;} $("pw").value=""; load(); }).catch(function(){msg($("loginMsg"),"通信できませんでした");}); };
   $("pw").onkeydown=function(e){if(e.key==="Enter")$("loginBtn").click();};
   $("logout").onclick=function(){api("admin/logout",{}).then(function(){location.reload();});};
   document.querySelector(".tabs").onclick=function(e){var b=e.target.closest("[data-tab]");if(!b)return;[].forEach.call(document.querySelectorAll("[data-tab]"),function(x){x.setAttribute("aria-selected",x===b);});[].forEach.call(document.querySelectorAll("[data-pane]"),function(p){p.hidden=p.dataset.pane!==b.dataset.tab;}); if(b.dataset.tab==="share") load();};
 
+
+  // ストーリー
+  var nameToShop={};
+  function stShops(){ var opts=BASE.filter(function(s){return s.name&&!s.soon;}).map(function(s){ var k=s.name+"（"+(s.areaLabel||s.area||"")+"）"; nameToShop[k]=s; return '<option value="'+esc(k)+'">'; }); $("stShops").innerHTML=opts.join(""); }
+  function left(ms){ var h=Math.floor(ms/3600e3), m=Math.floor(ms%3600e3/60e3); return h>=24 ? Math.floor(h/24)+"日"+(h%24)+"時間" : h+"時間"+m+"分"; }
+  function fillStories(){
+    var L=ST.stories||[];
+    $("stList").innerHTML = L.length ? L.map(function(s){ var v=s.video||{}; var u=v.kind==="yt"?"https://youtu.be/"+v.id:v.src;
+      return '<div class="row" style="justify-content:space-between;border-top:1px solid var(--line);padding-top:10px"><div><b>'+esc(s.name)+'</b><br><small style="color:#777">'+(s.hours===168?"1週間":"24時間")+'・あと'+left(s.exp-Date.now())+'で消えます'+(s.caption?'　「'+esc(s.caption)+'」':'')+'　<a href="'+esc(u)+'" target="_blank" rel="noopener">動画</a></small></div><button type="button" class="btn ng" data-stdel="'+esc(s.id)+'">消す</button></div>'; }).join("") : '<p class="hint">今出ているストーリーはありません。</p>';
+  }
+  var toRoot=function(u){ u=String(u||""); return !u||/^https?:/.test(u)||u.charAt(0)==="/" ? u : "/"+u.replace(/^(\.\.\/)+/,""); };
+  $("stAdd").onclick=function(){
+    var s=nameToShop[$("stShop").value]; if(!s){ msg($("stMsg"),"お店を候補から選んでください"); return; }
+    var h=document.querySelector('input[name=stH]:checked').value;
+    api("admin/story",{action:"add",shopId:s.id,name:s.name,video:$("stVideo").value,caption:$("stCap").value,hours:Number(h),
+      link: s.jobUrl ? toRoot(s.jobUrl) : "/shop.html?id="+encodeURIComponent(s.id), thumb: toRoot(s.banner||"")})
+    .then(function(j){ if(!j.ok){msg($("stMsg"),j.error);return;} ST.stories=j.stories; fillStories(); $("stVideo").value=""; $("stCap").value=""; msg($("stMsg"),"出しました。ブログ集の上に表示されます",true); })
+    .catch(function(){msg($("stMsg"),"通信できませんでした");});
+  };
+  $("stList").onclick=function(e){ var b=e.target.closest("[data-stdel]"); if(!b) return; if(!confirm("このストーリーを今すぐ消しますか？")) return;
+    api("admin/story",{action:"delete",id:b.getAttribute("data-stdel")}).then(function(j){ if(j.ok){ST.stories=j.stories;fillStories();} }); };
   // 設定
   function fillSet(){var s=ST.settings;$("sHours").value=s.shareHours;$("sLine").value=s.line||"";$("sCom").value=s.kachoComment||"";$("sNotice").value=s.notice||"";}
   $("saveSet").onclick=function(){api("admin/settings",{shareHours:$("sHours").value,line:$("sLine").value,kachoComment:$("sCom").value,notice:$("sNotice").value}).then(function(j){if(!j.ok){msg($("setMsg"),j.error);return;}ST.settings=j.settings;fillSet();msg($("setMsg"),"保存しました。サイトに反映されるまで最大20秒ほどかかります。",true);});};
