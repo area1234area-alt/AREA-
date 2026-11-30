@@ -23,11 +23,36 @@
     var h = document.querySelector('h1');
     return h ? h.textContent.replace(/​/g, '').trim() : document.title;
   }
-  function data() {
-    var url = location.href.split('#')[0];
-    var isJob = !!document.querySelector('.shop-bar');
-    var text = isJob ? shopName() + 'の求人｜課長' : shopName() + '｜課長';
-    return { title: text, text: text, url: url };
+  // 共有するのはこのページのURLではなく、課長の「時間で消える共有リンク」（初期値12時間。管理画面で変更可）
+  var MAP = { "キャバクラ": "キャバクラ", "昼キャバ": "キャバクラ", "ラウンジ": "ラウンジ", "クラブ": "クラブ", "ミニクラブ": "ミニクラブ",
+    "コンカフェ": "コンカフェ", "スナック": "ガールズバー・スナック", "ガールズバー": "ガールズバー・スナック" };
+  function loadJobs() {
+    return new Promise(function (ok) {
+      if (window.KC_JOBS) return ok(window.KC_JOBS);
+      var s = document.createElement('script'); s.src = '/nomi-jobs.js';
+      s.onload = function () { ok(window.KC_JOBS || []); }; s.onerror = function () { ok([]); };
+      document.head.appendChild(s);
+    });
+  }
+  var made = null;
+  function makeLink() {
+    if (made) return made;
+    var file = location.pathname.split('/').pop() || '';
+    made = loadJobs().then(function (J) {
+      var j = J.filter(function (x) { return x && x.url === file; })[0];
+      var shop = j ? { name: j.name, kana: j.kana, genre: MAP[j.type] || 'キャバクラ', style: j.type, areaLabel: j.area, area: j.area,
+        access: j.station || j.address, hours: j.hours, wait: 'お店に確認', pay: j.pay, paySub: j.payDetail, other: (j.features || []).join('／') }
+        : { name: shopName() };
+      return fetch('/api/share', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ id: 'nomi-' + file.replace(/\.html$/, ''), shop: shop }) })
+        .then(function (r) { return r.json(); })
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.error || 'x');
+          var text = shopName() + 'のお店情報です。このリンクは' + r.hours + '時間で消えます。';
+          return { title: shopName(), text: text, url: r.url, hours: r.hours };
+        });
+    }).catch(function (e) { made = null; throw e; });
+    return made;
   }
   function toast(t) {
     var d = document.createElement('div'); d.className = 'ar-share-toast'; d.textContent = t;
@@ -38,23 +63,25 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(ok, fallback); else fallback();
     function fallback() { var i = document.createElement('input'); i.value = u; document.body.appendChild(i); i.select(); try { document.execCommand('copy'); ok(); } catch (e) {} i.remove(); }
   }
-  function menu() {
-    var d = data(), old = document.querySelector('.ar-share-menu'); if (old) { old.remove(); return; }
+  function menu(d) {
+    var old = document.querySelector('.ar-share-menu'); if (old) old.remove();
+    [].forEach.call(document.querySelectorAll('.ar-share-toast'), function (x) { x.remove(); });
     var m = document.createElement('div'); m.className = 'ar-share-menu'; m.setAttribute('role', 'dialog');
     var enc = encodeURIComponent;
-    m.innerHTML = '<p>このお店をシェアする</p><div class="row">'
+    m.innerHTML = '<p>このお店をシェアする<br><small>共有リンクは' + d.hours + '時間で自動的に消えます</small></p><div class="row">'
       + '<a class="line" target="_blank" rel="noopener" href="https://social-plugins.line.me/lineit/share?url=' + enc(d.url) + '">LINEで送る</a>'
       + '<a target="_blank" rel="noopener" href="https://x.com/intent/post?text=' + enc(d.text) + '&url=' + enc(d.url) + '">Xでポスト</a>'
       + '<button type="button" data-copy>リンクをコピー</button></div>'
+      + (navigator.share ? '<button type="button" class="close" data-native>ほかのアプリで送る</button>' : '')
       + '<button type="button" class="close">閉じる</button>';
     m.querySelector('[data-copy]').onclick = function () { copy(d.url); m.remove(); };
-    m.querySelector('.close').onclick = function () { m.remove(); };
+    var nb = m.querySelector('[data-native]'); if (nb) nb.onclick = function () { m.remove(); navigator.share(d).catch(function () {}); };
+    m.querySelector('.close:not([data-native])').onclick = function () { m.remove(); };
     document.body.appendChild(m);
   }
   function share() {
-    var d = data();
-    if (navigator.share) { navigator.share(d).catch(function (e) { if (e && e.name !== 'AbortError') menu(); }); }
-    else menu();
+    toast('共有リンクを作っています…');
+    makeLink().then(menu, function () { toast('リンクを作れませんでした。時間をおいてお試しください'); });
   }
   function init() {
     if (document.querySelector('.ar-share,.ar-share-fab')) return;
