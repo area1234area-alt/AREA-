@@ -3,6 +3,8 @@
 //         POST /api/share           … 店舗の共有リンクを作る（設定の時間で自動的に消える。初期値12時間）
 //         GET  /api/share/:token    … 共有リンクの中身（期限切れなら 410）
 //         GET  /api/post/:slug      … 管理画面で書いたブログ記事の本文
+//         GET  /api/blog/stats      … ブログの閲覧数・♡の数・直近7日の閲覧数（急上昇ランキング用）
+//         POST /api/blog/view | /api/blog/like … 閲覧・♡を1つ数える（♡は {on:false} で取り消し）
 //  管理:  POST /api/admin/login     … パスワード（Netlifyの環境変数 ADMIN_PASSWORD）でログイン
 //         GET  /api/admin/state     … 設定・店舗上書き・共有リンク・記事をまとめて取得
 //         POST /api/admin/settings | /shop | /share-revoke | /post | /logout
@@ -50,6 +52,32 @@ export default async (req) => {
   const p = url.pathname.replace(/^\/api\/?/, "").replace(/\/$/, "");
   let body = {};
   if (req.method === "POST") { try { body = await req.json(); } catch {} }
+
+  // ---------- ブログの閲覧数・♡ ----------
+  if (p === "blog/stats" && req.method === "GET") {
+    const all = await getJ("blogstats", {}), out = {}, since = Date.now() - 7 * 864e5;
+    for (const [k, v] of Object.entries(all)) {
+      let w = 0; for (const [d, n] of Object.entries(v.days || {})) if (new Date(d + "T00:00:00+09:00").getTime() >= since) w += n;
+      out[k] = { v: v.v || 0, l: v.l || 0, w };
+    }
+    return json({ ok: true, stats: out }, 200, { "cache-control": "public, max-age=0, must-revalidate", "netlify-cdn-cache-control": "public, max-age=60" });
+  }
+  if ((p === "blog/view" || p === "blog/like") && req.method === "POST") {
+    const slug = S(body.slug, 80); if (!/^[a-z0-9_:\-]+$/i.test(slug)) return err("記事が見つかりません");
+    const all = await getJ("blogstats", {});
+    if (!all[slug] && Object.keys(all).length > 2000) return err("記事が多すぎます");
+    const s = all[slug] || (all[slug] = { v: 0, l: 0, days: {} });
+    if (p === "blog/view") {
+      s.v = (s.v || 0) + 1;
+      const d = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+      s.days = s.days || {}; s.days[d] = (s.days[d] || 0) + 1;
+      for (const k of Object.keys(s.days)) if (k < new Date(Date.now() - 14 * 864e5 + 9 * 3600e3).toISOString().slice(0, 10)) delete s.days[k];
+    } else {
+      s.l = Math.max(0, (s.l || 0) + (body.on === false ? -1 : 1));
+    }
+    await setJ("blogstats", all);
+    return json({ ok: true, v: s.v, l: s.l });
+  }
 
   // ---------- 公開 ----------
   if (p === "data" && req.method === "GET") {
@@ -140,4 +168,4 @@ export default async (req) => {
   return err("not found", 404);
 };
 
-export const config = { path: ["/api/data", "/api/share", "/api/share/*", "/api/post/*", "/api/admin/*"] };
+export const config = { path: ["/api/data", "/api/share", "/api/share/*", "/api/post/*", "/api/admin/*", "/api/blog/*"] };

@@ -14,26 +14,74 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Shippori+Mincho+B1:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <style>
-  .bx{max-width:1100px;margin:0 auto;padding:14px 0 30px}
-  .bx-h{display:flex;align-items:baseline;gap:10px;margin:22px 0 4px}
-  .bx-h h1,.bx-h h2{font-family:var(--serif);font-size:1.3rem;letter-spacing:.06em;margin:0}
-  .bx-h small{font-family:var(--en);font-style:italic;color:var(--pink);letter-spacing:.2em}
-  .bx-lead{font-size:.86rem;color:var(--ink-soft);margin:0 0 14px}
-  .bg-cats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
-  .bg-cats button{border:1px solid var(--pink-line);background:#fff;color:var(--pink-deep);border-radius:999px;padding:5px 12px;font-size:.78rem;font-weight:700;cursor:pointer}
-  .bg-cats button[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
-  .bg-list{display:grid;grid-template-columns:1fr;gap:10px}
-  @media (min-width:760px){.bg-list{grid-template-columns:1fr 1fr}}
-  .bg-card{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:box-shadow .15s}
-  .bg-card:hover{box-shadow:0 6px 18px rgba(0,0,0,.08)}
-  .bg-meta{display:flex;gap:8px;align-items:center;font-size:.72rem;color:var(--dim);margin-bottom:4px}
-  .bg-meta .c{color:var(--pink-deep);background:var(--pink-soft);border:1px solid var(--pink-line);border-radius:6px;padding:1px 8px;font-weight:700}
-  .bg-meta .n{background:var(--pink);color:#fff;border-radius:4px;padding:0 6px;font-weight:700;font-size:.66rem}
-  .bg-card b{display:block;font-size:.95rem;line-height:1.6;color:var(--ink)}
-  .bg-card p{margin:4px 0 0;font-size:.8rem;color:var(--ink-soft);line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-  .cl-sec{background:#0B0A0D;border-radius:14px;padding:6px 14px 18px;margin-top:26px}
-  .cl-sec .bx-h h2{color:#F4ECE0}
-  .cl-sec .bx-lead{color:#B7AEA6}
+  /* noteと同じ組み立て：左にメニューと急上昇、右に横に流れる記事カードの列 */
+  body{background:#fff}
+  .nb{max-width:1240px;margin:0 auto;padding:0 16px 40px}
+  .nb-search{display:flex;justify-content:center;padding:14px 0 6px}
+  .nb-search label{position:relative;width:100%;max-width:620px}
+  .nb-search input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 16px 12px 44px;border:1px solid #DDD6DA;border-radius:10px;background:#fff;color:var(--ink);outline:none}
+  .nb-search input:focus{border-color:var(--pink)}
+  .nb-search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:#8C8590}
+  .nb-grid{display:grid;grid-template-columns:1fr;gap:0}
+  @media (min-width:960px){.nb-grid{grid-template-columns:220px minmax(0,1fr);gap:32px}}
+
+  /* 左のメニュー */
+  .nb-side{min-width:0}
+  @media (min-width:960px){.nb-side{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 90px);overflow-y:auto;padding-top:10px}}
+  .nb-menu{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid #EEE8EB;padding-bottom:8px}
+  .nb-menu::-webkit-scrollbar{display:none}
+  .nb-menu button{flex:none;border:0;background:none;font:700 15px/1.4 var(--body);color:#6B6570;padding:8px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
+  .nb-menu button[aria-current=true]{color:var(--ink);background:#F4F0F2}
+  @media (min-width:960px){
+    .nb-menu{flex-direction:column;overflow:visible;border-bottom:1px solid #EEE8EB;padding-bottom:14px}
+    .nb-menu button{font-size:17px;padding:9px 12px;text-align:left;width:100%}
+  }
+  .nb-rank{display:none;margin-top:18px}
+  @media (min-width:960px){.nb-rank{display:block}}
+  .nb-rank h2,.nb-rank2 h2{font-size:17px;margin:0 0 8px;padding:0 12px;color:#6B6570}
+  .nb-rank ol,.nb-rank2 ol{list-style:none;margin:0;padding:0}
+  .nb-rank li a,.nb-rank2 li a{display:flex;gap:12px;align-items:baseline;padding:8px 12px;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.5;border-radius:8px}
+  .nb-rank li a:hover,.nb-rank2 li a:hover{background:#F7F3F5}
+  .nb-rank li b,.nb-rank2 li b{flex:none;width:1.2em;color:#8C8590;font-weight:700}
+  .nb-rank li span,.nb-rank2 li span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .nb-rank small,.nb-rank2 small{display:block;padding:4px 12px 0;color:#A39CA6;font-size:11px}
+  .nb-rank2{margin:26px 0 0}
+  @media (min-width:960px){.nb-rank2{display:none}}
+
+  /* 課長のひとこと */
+  .nb-kc{display:flex;gap:10px;align-items:center;margin:16px 0 4px;padding:12px 14px;background:#FFF6F9;border:1px solid var(--pink-line);border-radius:12px}
+  .nb-kc img{width:44px;height:44px;border-radius:50%;flex:none}
+  .nb-kc p{margin:0;font-size:.86rem;line-height:1.7;color:var(--ink)}
+
+  /* 記事の列（横に流れる） */
+  .nb-row{margin-top:26px}
+  .nb-row h2{display:flex;align-items:center;gap:6px;margin:0 0 12px;font-size:1.35rem;letter-spacing:.02em}
+  .nb-row h2 button{all:unset;cursor:pointer;display:flex;align-items:center;gap:6px}
+  .nb-row h2 button::after{content:"›";font-size:1.5rem;color:#8C8590;line-height:1}
+  .nb-row h2 small{font-size:.78rem;font-weight:500;color:#8C8590;margin-left:6px}
+  .nb-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;scrollbar-width:thin}
+  .nb-track .nc{flex:0 0 72%;max-width:288px;scroll-snap-align:start}
+  @media (min-width:600px){.nb-track .nc{flex-basis:260px}}
+  .nb-all{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px 18px;margin-top:18px}
+  .nb-empty{color:#8C8590;font-size:.9rem;padding:24px 0}
+
+  /* 記事カード */
+  .nc{display:flex;flex-direction:column;color:var(--ink);text-decoration:none;min-width:0}
+  .nc-th{position:relative;aspect-ratio:1.91/1;border-radius:10px;overflow:hidden;background:#F2EDF0}
+  .nc-th img{width:100%;height:100%;object-fit:cover;display:block}
+  .nc-gen{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:12px 14px;color:#fff}
+  .nc-gen .cat{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.08em;background:rgba(0,0,0,.28);padding:3px 9px;border-radius:999px}
+  .nc-gen .hook{font-family:var(--serif);font-weight:700;font-size:1.02rem;line-height:1.5;text-shadow:0 1px 6px rgba(0,0,0,.25);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .nc-gen .by{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:700;opacity:.95}
+  .nc-gen .by img{width:20px;height:20px;border-radius:50%;background:#fff}
+  .nc-badge{position:absolute;right:8px;top:8px;background:var(--pink);color:#fff;font-size:10px;font-weight:700;letter-spacing:.08em;padding:2px 7px;border-radius:4px}
+  .nc h3{margin:10px 0 0;font-size:1rem;line-height:1.55;font-weight:700;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .nc:hover h3{text-decoration:underline;text-decoration-thickness:1px}
+  .nc-by{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:.8rem;color:#6B6570}
+  .nc-by img{width:20px;height:20px;border-radius:50%}
+  .nc-by .col{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#141115;color:var(--gold-lt);font-size:10px;font-weight:700}
+  .nc-like{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:.86rem;color:#6B6570}
+  .nc-like svg{width:18px;height:18px}
 </style>
 <script src="/kc-guard.js"></script>
 </head>
@@ -44,23 +92,19 @@
   <nav><a href="../#search">お店を探す</a><a href="./" class="pk">ブログ集</a></nav>
 </div></header>
 
-<main class="wrap">
-  <div class="crumb"><a href="../">ナイトワーク探すなら課長</a> › <b>ブログ集</b></div>
-  <div class="bx">
-    <div class="kc" style="display:flex;gap:10px;align-items:center;margin:6px 0 4px"><img src="../img/kacho/kacho-96.png" width="52" height="52" alt="課長" style="border-radius:50%;flex:0 0 52px"><div class="kc-bub" style="background:#1F1830"><p>働く前に知っといたら得する話、まとめといたで。気になるとこから読んでみ。</p></div></div>
-
-    <section aria-labelledby="bgH">
-      <div class="bx-h"><h1 id="bgH">課長のブログ</h1><small>BLOG</small></div>
-      <p class="bx-lead">働き方・面接・お給料・お店選びなど、夜のお仕事の「知っておきたいこと」をまとめています。</p>
-      <div class="bg-cats" id="bgCats"></div>
-      <div class="bg-list" id="bgList"></div>
-    </section>
-
-    <section class="cl-sec" aria-labelledby="clH">
-      <div class="bx-h"><h2 id="clH">店舗コラム</h2><small>COLUMN</small></div>
-      <p class="bx-lead">掲載店の働き方やお給料のしくみを、お店ごとにまとめたコラムです（Area掲載のコラムを引用しています）。</p>
-      <div id="colBox"><p style="color:#B7AEA6;font-size:.85rem">読み込み中…</p></div>
-    </section>
+<main class="nb">
+  <div class="nb-search"><label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <input type="search" id="q" placeholder="キーワードで記事を探す（例：面接、掛け持ち、梅田）" aria-label="記事を探す"></label></div>
+  <div class="nb-grid">
+    <aside class="nb-side" aria-label="ブログのメニュー">
+      <ul class="nb-menu" id="menu"></ul>
+      <section class="nb-rank" id="rank"></section>
+    </aside>
+    <div id="body" style="min-width:0">
+      <div class="nb-kc"><img src="../img/kacho/kacho-96.png" alt="課長"><p>働く前に知っといたら得する話、まとめといたで。気になるとこから読んでみ。</p></div>
+      <div id="rows"></div>
+      <section class="nb-rank2" id="rank2"></section>
+    </div>
   </div>
 </main>
 
@@ -77,21 +121,99 @@
 <script src="../live.js"></script>
 <script>
 (function(){
-  var L=window.RV_BLOG||[], cur="すべて", el=document.getElementById("bgList"), cats=document.getElementById("bgCats");
-  var esc=function(s){return String(s||"").replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});};
-  var isNew=function(d){return (Date.now()-new Date(d+"T00:00:00+09:00"))<7*864e5;};
-  var names=["すべて"]; L.forEach(function(p){ if(names.indexOf(p.cat)<0) names.push(p.cat); });
-  function draw(){
-    cats.innerHTML=names.map(function(n){return '<button type="button" aria-pressed="'+(n===cur)+'">'+esc(n)+'</button>';}).join("");
-    el.innerHTML=L.filter(function(p){return cur==="すべて"||p.cat===cur;}).map(function(p){
-      return '<a class="bg-card" href="'+esc(p.href||(p.slug+'.html'))+'"><div class="bg-meta"><span class="c">'+esc(p.cat)+'</span><time>'+esc(p.date.replace(/-/g,"."))+'</time>'+(isNew(p.date)?'<span class="n">NEW</span>':"")+'</div><b>'+esc(p.title)+'</b><p>'+esc(p.desc)+'</p></a>';
-    }).join("");
+  var COL_BASE = "https://lambent-lebkuchen-007367.netlify.app/";
+  var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
+  var $=function(id){return document.getElementById(id);};
+  var HEART='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.3-9-8.7C1.6 8.1 3.6 4.6 7 4.6c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.4 3.5 4 6.7C19 15.7 12 20 12 20z"/></svg>';
+  var stats = {}, cols = [], view = "all", q = "";
+  var day = function(d){ return new Date(String(d).slice(0,10)+"T00:00:00+09:00").getTime(); };
+  function ago(d){
+    var n = Math.floor((Date.now() - day(d)) / 864e5);
+    if (isNaN(n)) return ""; if (n <= 0) return "今日"; if (n < 7) return n + "日前"; if (n < 31) return Math.floor(n/7) + "週間前";
+    return String(d).slice(0,10).replace(/-/g, ".");
   }
-  cats.addEventListener("click",function(e){var b=e.target.closest("button"); if(!b) return; cur=b.textContent; draw();});
+  // カテゴリごとのサムネイルの色（記事に画像がないときに使う）
+  var PALETTE = [["#E0527F","#F59AB6"],["#7B5CD6","#B9A4F2"],["#E08A2E","#F5C27B"],["#2E9C8A","#7FD3C1"],["#3D6FD6","#94B4F5"],["#C23A6B","#7B5CD6"],["#8A6A1E","#D9B75A"]];
+  var catColor = {}; function colorOf(c){ if(!catColor[c]) catColor[c] = PALETTE[Object.keys(catColor).length % PALETTE.length]; return catColor[c]; }
+
+  var posts = (window.RV_BLOG || []).map(function(p){ return { kind:"blog", key:p.slug, href:p.href || (p.slug + ".html"), title:p.title, desc:p.desc||"", cat:p.cat||"ブログ", date:p.date, img:p.img ? (/^(https?:|\/|\.\.\/)/.test(p.img) ? p.img : "../" + p.img) : "" }; });
+  posts.sort(function(a,b){ return day(b.date) - day(a.date); });
+  var cats = []; posts.forEach(function(p){ if (cats.indexOf(p.cat) < 0) cats.push(p.cat); });
+
+  function thumb(p){
+    if (p.img) return '<div class="nc-th"><img src="' + esc(p.img) + '" alt="" loading="lazy">' + badge(p) + '</div>';
+    var c = colorOf(p.cat);
+    return '<div class="nc-th"><div class="nc-gen" style="background:linear-gradient(135deg,' + c[0] + ',' + c[1] + ')"><span class="cat">' + esc(p.cat) + '</span>' +
+      '<span class="hook">' + esc(p.title.split(/[。！？?!]/)[0]) + '</span><span class="by"><img src="../img/kacho/kacho-96.png" alt="">課長のブログ</span></div>' + badge(p) + '</div>';
+  }
+  function badge(p){ return (Date.now() - day(p.date)) < 7*864e5 ? '<span class="nc-badge">NEW</span>' : ''; }
+  function card(p){
+    if (p.kind === "col") {
+      return '<a class="nc" href="' + esc(COL_BASE + p.url) + '"><div class="nc-th">' + (p.img ? '<img src="' + esc(COL_BASE + p.img) + '" alt="" loading="lazy">' : '') + badge(p) + '</div>' +
+        '<h3>' + esc(p.title) + '</h3><div class="nc-by"><span class="col">店</span>店舗コラム｜' + esc(p.area) + '<span>' + esc(ago(p.date)) + '</span></div></a>';
+    }
+    var s = stats[p.key] || {};
+    return '<a class="nc" href="' + esc(p.href) + '">' + thumb(p) + '<h3>' + esc(p.title) + '</h3>' +
+      '<div class="nc-by"><img src="../img/kacho/kacho-96.png" alt="">課長<span>' + esc(ago(p.date)) + '</span></div>' +
+      '<div class="nc-like">' + HEART + (s.l || 0) + '</div></a>';
+  }
+  function hot(){ // 急上昇：直近7日の閲覧数 → ♡ → 新しい順
+    return posts.slice().sort(function(a,b){
+      var x = stats[a.key] || {}, y = stats[b.key] || {};
+      return (y.w||0) - (x.w||0) || (y.l||0) - (x.l||0) || day(b.date) - day(a.date);
+    });
+  }
+  var MENU = function(){ return [["all","すべて"],["new","新着"],["hot","急上昇"],["blog","課長のブログ"],["col","店舗コラム"]].concat(cats.map(function(c){ return ["cat:"+c, c]; })); };
+  function listFor(v){
+    if (v === "new" || v === "blog") return posts;
+    if (v === "hot") return hot();
+    if (v === "col") return cols;
+    if (v.indexOf("cat:") === 0) return posts.filter(function(p){ return p.cat === v.slice(4); });
+    return posts;
+  }
+  function label(v){ var m = MENU().filter(function(x){ return x[0] === v; })[0]; return m ? m[1] : ""; }
+  function row(v, title, items, sub){
+    if (!items.length) return "";
+    return '<section class="nb-row"><h2><button type="button" data-go="' + esc(v) + '">' + esc(title) + '</button>' + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</h2>' +
+      '<div class="nb-track">' + items.slice(0, 12).map(card).join("") + '</div></section>';
+  }
+  function rankHtml(){
+    var h = hot().slice(0, 5), any = h.some(function(p){ return (stats[p.key]||{}).w; });
+    return '<h2>急上昇</h2><ol>' + h.map(function(p, i){ return '<li><a href="' + esc(p.href) + '"><b>' + (i+1) + '</b><span>' + esc(p.title) + '</span></a></li>'; }).join("") + '</ol>' +
+      (any ? '<small>直近7日によく読まれている順</small>' : '<small>読まれた数がたまるまでは新しい順です</small>');
+  }
+  function draw(){
+    $("menu").innerHTML = MENU().map(function(m){ return '<li><button type="button" data-go="' + esc(m[0]) + '" aria-current="' + (m[0] === view && !q) + '">' + esc(m[1]) + '</button></li>'; }).join("");
+    $("rank").innerHTML = rankHtml(); $("rank2").innerHTML = rankHtml();
+    var out = "";
+    if (q) {
+      var k = q.toLowerCase(), hit = posts.concat(cols).filter(function(p){ return (p.title + " " + (p.desc||"") + " " + (p.cat||"") + " " + (p.area||"") + " " + (p.shop||"")).toLowerCase().indexOf(k) > -1; });
+      out = '<section class="nb-row"><h2>「' + esc(q) + '」の記事<small>' + hit.length + '件</small></h2>' + (hit.length ? '<div class="nb-all">' + hit.map(card).join("") + '</div>' : '<p class="nb-empty">見つかりませんでした。ほかの言葉で探してみてください。</p>') + '</section>';
+    } else if (view === "all") {
+      out = row("new", "新着", posts) + row("hot", "急上昇", hot(), "直近7日") +
+        cats.map(function(c){ return row("cat:" + c, c, posts.filter(function(p){ return p.cat === c; })); }).join("") +
+        row("col", "店舗コラム", cols, "掲載店のコラム");
+    } else {
+      var L = listFor(view);
+      out = '<section class="nb-row"><h2>' + esc(label(view)) + '<small>' + L.length + '件</small></h2>' + (L.length ? '<div class="nb-all">' + L.map(card).join("") + '</div>' : '<p class="nb-empty">準備中です。</p>') + '</section>';
+    }
+    $("rows").innerHTML = out;
+  }
+  document.addEventListener("click", function(e){
+    var b = e.target.closest("[data-go]"); if (!b) return;
+    view = b.getAttribute("data-go"); q = ""; $("q").value = ""; draw();
+    $("body").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  var tq; $("q").addEventListener("input", function(){ clearTimeout(tq); var v = this.value; tq = setTimeout(function(){ q = v.trim(); draw(); }, 200); });
   draw();
+  fetch("/api/blog/stats").then(function(r){ return r.json(); }).then(function(j){ stats = j.stats || {}; draw(); }).catch(function(){});
+  // 店舗コラム（掲載店のコラムを引用）
+  var s = document.createElement("script"); s.src = COL_BASE + "columns.js";
+  s.onload = function(){ cols = (window.AREA_COLUMNS || []).map(function(c){ return { kind:"col", url:c.url, img:c.img, title:c.title, area:c.area, shop:c.shop, date:c.date, cat:"店舗コラム" }; })
+    .sort(function(a,b){ return day(b.date) - day(a.date); }); draw(); };
+  document.body.appendChild(s);
 })();
 </script>
-<script src="https://lambent-lebkuchen-007367.netlify.app/columns.js" onload="areaRenderColumns(document.getElementById('colBox'),{base:'https://lambent-lebkuchen-007367.netlify.app/'})" onerror="document.getElementById('colBox').innerHTML='<p style=&quot;color:#B7AEA6&quot;>コラムを読み込めませんでした。</p>'"></script>
 <script>RV.gate();</script>
 </body>
 </html>

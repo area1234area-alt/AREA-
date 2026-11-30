@@ -7,7 +7,7 @@
 (function () {
   var d = document, de = d.documentElement;
   var mark = "ナイトワーク探すなら課長";
-  var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200"><text x="0" y="110" transform="rotate(-24 160 100)" font-family="sans-serif" font-size="17" font-weight="700" fill="rgba(255,255,255,.07)" stroke="rgba(0,0,0,.05)" stroke-width=".6">' + mark + '</text></svg>';
+  var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200"><text x="0" y="110" transform="rotate(-24 160 100)" font-family="sans-serif" font-size="17" font-weight="700" fill="rgba(255,255,255,.06)" stroke="rgba(120,100,120,.07)" stroke-width=".5">' + mark + '</text></svg>';
   var css = ""
     + "body::after{content:'';position:fixed;inset:0;z-index:2147483000;pointer-events:none;background:url(\"data:image/svg+xml," + encodeURIComponent(svg) + "\") repeat}"
     + "body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}"
