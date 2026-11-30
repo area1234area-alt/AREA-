@@ -2286,6 +2286,38 @@
         "https://kobe.refle.info/shop/kobekirameki/"
       ],
       "drafted": "2026-11-29"
+    },
+    {
+      "name": "Gals selection 梅田（ギャルズセレクション 梅田）",
+      "site": "review",
+      "area": "梅田",
+      "genre": "メンズエステ",
+      "open": "2026-11-26",
+      "status": "drafted",
+      "found": "2026-11-30",
+      "page": "review/shop.html?id=galsselection-umeda",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kansai",
+        "https://galsselection-umeda.com/"
+      ],
+      "drafted": "2026-11-30",
+      "memo": "既存の堺筋本町店（galsselection）とは別ルームとして作成。公式サイト未取得のため住所・女子給は未確認"
+    },
+    {
+      "name": "CANTIK（チャンティック）",
+      "site": "review",
+      "area": "京都駅",
+      "genre": "メンズエステ",
+      "open": "2026-11-28",
+      "status": "drafted",
+      "found": "2026-11-30",
+      "page": "review/shop.html?id=cantik-kyoto",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kansai",
+        "https://kyoto-cantik.com/"
+      ],
+      "drafted": "2026-11-30",
+      "memo": "公式サイト未取得のため住所・女子給は未確認"
     }
   ]
 }
