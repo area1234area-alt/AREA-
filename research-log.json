@@ -2318,6 +2318,83 @@
       ],
       "drafted": "2026-11-30",
       "memo": "公式サイト未取得のため住所・女子給は未確認"
+    },
+    {
+      "name": "熟セラ",
+      "site": "review",
+      "area": "堺東",
+      "genre": "メンズエステ",
+      "open": "2026-12-01",
+      "status": "drafted",
+      "found": "2026-12-01",
+      "page": "review/shop.html?id=jukuthera-sakai",
+      "source": [
+        "https://osaka.refle.info/newopen.html",
+        "https://osaka.refle.info/G0001/0012/0040/"
+      ],
+      "drafted": "2026-12-01",
+      "memo": "店舗詳細ページ・公式サイト未取得。一覧の掲載情報のみで作成、女子給は未確認"
+    },
+    {
+      "name": "Venus Garden（ビーナスガーデン）",
+      "site": "review",
+      "area": "堺東",
+      "genre": "メンズエステ",
+      "open": "2026-11-16",
+      "status": "drafted",
+      "found": "2026-12-01",
+      "page": "review/shop.html?id=venusgarden-sakai",
+      "source": [
+        "https://osaka.refle.info/newopen.html",
+        "https://osaka.refle.info/G0001/0012/0040/"
+      ],
+      "drafted": "2026-12-01",
+      "memo": "店舗詳細ページ・公式サイト未取得。一覧の掲載情報のみで作成、女子給は未確認"
+    },
+    {
+      "name": "dandy room 新大阪（ダンディールーム）",
+      "site": "review",
+      "area": "新大阪",
+      "genre": "メンズエステ",
+      "open": "2026-11-30",
+      "status": "drafted",
+      "found": "2026-12-01",
+      "page": "review/shop.html?id=dandyroom-shinosaka",
+      "source": [
+        "https://osaka.refle.info/newopen.html"
+      ],
+      "drafted": "2026-12-01",
+      "memo": "店舗詳細ページ・公式サイト未取得。一覧の掲載情報のみで作成、女子給は未確認"
+    },
+    {
+      "name": "LAZO OSAKA（ラソ オオサカ）",
+      "site": "review",
+      "area": "堺筋本町",
+      "genre": "メンズエステ",
+      "open": "2026-11-21",
+      "status": "drafted",
+      "found": "2026-12-01",
+      "page": "review/shop.html?id=lazo-osaka",
+      "source": [
+        "https://osaka.refle.info/newopen.html"
+      ],
+      "drafted": "2026-12-01",
+      "memo": "店舗詳細ページ・公式サイト未取得。一覧の掲載情報のみで作成、女子給は未確認"
+    },
+    {
+      "name": "Lucia Spa（ルシアスパ）",
+      "site": "review",
+      "area": "堺筋本町",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-12-01",
+      "page": "review/shop.html?id=luciaspa-sakaisuji",
+      "source": [
+        "https://osaka.refle.info/newopen.html"
+      ],
+      "drafted": "2026-12-01",
+      "memo": "店舗詳細ページ・公式サイト未取得。一覧の掲載情報のみで作成、女子給は未確認／オープン日の記載なし"
     }
   ]
 }
