@@ -2459,6 +2459,68 @@
       ],
       "drafted": "2026-12-02",
       "memo": "新店一覧の掲載情報（最寄り駅・営業時間・オープン日）のみで作成。住所・女子給は未確認"
+    },
+    {
+      "name": "CHILL LOUNGE 調布ルーム（チルラウンジ）",
+      "site": "review",
+      "area": "調布",
+      "genre": "メンズエステ",
+      "open": "2026-12-01",
+      "status": "drafted",
+      "found": "2026-12-03",
+      "page": "review/shop.html?id=chilllounge-chofu",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://chill-aroma.com/"
+      ],
+      "drafted": "2026-12-03",
+      "memo": "新店一覧の掲載情報（最寄り駅・営業時間・オープン日）のみで作成。住所・女子給は未確認（公式サイトは今回読めず）"
+    },
+    {
+      "name": "Dress Code 多摩センタールーム（ドレスコード）",
+      "site": "review",
+      "area": "多摩センター",
+      "genre": "メンズエステ",
+      "open": "2026-12-01",
+      "status": "drafted",
+      "found": "2026-12-03",
+      "page": "review/shop.html?id=dresscode-tamacenter",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://dresscode-esthe.com/"
+      ],
+      "drafted": "2026-12-03",
+      "memo": "新店一覧の掲載情報（最寄り駅・営業時間・オープン日）のみで作成。住所・女子給は未確認（公式サイトは今回読めず）"
+    },
+    {
+      "name": "新橋 ハーバー",
+      "site": "bar",
+      "area": "新橋",
+      "genre": "キャバクラ",
+      "open": "2026-11-26",
+      "status": "listed",
+      "found": "2026-12-03",
+      "page": null,
+      "source": [
+        "https://www.lounge-baito.com/job/tag/newly-opened-store/",
+        "https://www.lounge-baito.com/job/tokyo/%e9%8a%80%e5%ba%a7/%e6%96%b0%e6%a9%8b-%e3%83%8f%e3%83%bc%e3%83%90%e3%83%bc/"
+      ],
+      "memo": "新店一覧の要約で発見（新橋3丁目・新橋駅烏森口徒歩3分・20時〜・11/26オープン予定）。詳細ページを読めず条件未確認のためリスト化のみ"
+    },
+    {
+      "name": "銀座 らどんな",
+      "site": "bar",
+      "area": "銀座",
+      "genre": "キャバクラ",
+      "open": "2026-11-02",
+      "status": "listed",
+      "found": "2026-12-03",
+      "page": null,
+      "source": [
+        "https://www.lounge-baito.com/job/tag/newly-opened-store/",
+        "https://www.lounge-baito.com/job/tokyo/%e9%8a%80%e5%ba%a7/radonna/"
+      ],
+      "memo": "新店一覧の要約で発見（銀座7丁目・20時〜・11/2オープン）。詳細ページを読めず条件未確認のためリスト化のみ"
     }
   ]
 }
