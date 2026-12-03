@@ -2536,6 +2536,22 @@
       ],
       "drafted": "2026-12-03",
       "memo": "オープン前の紹介記事（11/28付）の情報で作成。住所・営業時間・時給5,000円〜・日払い・バック率・控除・送り・寮・衣装を記載。公式サイト・電話番号は未確認"
+    },
+    {
+      "name": "Mrs.feliciarc（ミセスフェリシアーク）",
+      "site": "review",
+      "area": "堺筋本町",
+      "genre": "メンズエステ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-04",
+      "page": null,
+      "source": [
+        "https://www.ms-guide.jp/sp/newopen.php",
+        "https://www.ms-guide.jp/sp/shop_detail.php?id=mrs-feliciarc-sakaisujihonmachi",
+        "https://feliciarc.net/"
+      ],
+      "memo": "新規オープン一覧に「12月中旬OPEN」とあるが年の表示がなく、同じ一覧の他店は曜日から2023〜2025年の古い情報と判明。公式サイトは今回読めず、オープン年を確認できないためリスト化のみ（堺筋本町駅徒歩5分・11:00〜翌5:00）"
     }
   ]
 }
