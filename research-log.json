@@ -2552,6 +2552,67 @@
         "https://feliciarc.net/"
       ],
       "memo": "新規オープン一覧に「12月中旬OPEN」とあるが年の表示がなく、同じ一覧の他店は曜日から2023〜2025年の古い情報と判明。公式サイトは今回読めず、オープン年を確認できないためリスト化のみ（堺筋本町駅徒歩5分・11:00〜翌5:00）"
+    },
+    {
+      "name": "LUNE LUNA（ルネルナ）",
+      "site": "review",
+      "area": "和歌山・紀和",
+      "genre": "メンズエステ",
+      "open": "2026-12-03",
+      "status": "listed",
+      "found": "2026-12-04",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kansai",
+        "https://lune-luna.com/"
+      ],
+      "memo": "12/3オープン（JR紀和駅・10:00〜翌2:00）。和歌山県で、REVIEWの対象エリア（大阪・京都・兵庫・東京）外のためリスト化のみ"
+    },
+    {
+      "name": "六本木 ベネチアンクラブ",
+      "site": "bar",
+      "area": "六本木",
+      "genre": "キャバクラ",
+      "open": "不明（2027年3月／2026年7月の記載が矛盾）",
+      "status": "listed",
+      "found": "2026-12-04",
+      "page": null,
+      "source": [
+        "https://www.lounge-baito.com/job/tag/newly-opened-store/",
+        "https://www.lounge-baito.com/job/tokyo/%e5%85%ad%e6%9c%ac%e6%9c%a8/venetian/"
+      ],
+      "memo": "新店一覧の要約で発見（六本木5-16-1・20時〜）。オープン時期の記載が食い違い、詳細未確認のためリスト化のみ"
+    },
+    {
+      "name": "Type U（タイプユー）",
+      "site": "review",
+      "area": "五反田",
+      "genre": "メンズエステ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-04",
+      "page": null,
+      "source": [
+        "https://www.ms-guide.jp/news/?vm=pc",
+        "https://www.ms-guide.jp/shop/detail.php?id=type-u-gotanda"
+      ],
+      "memo": "11/25に新規掲載。新規オープンかどうか・営業時間等は未確認のためリスト化のみ"
+    },
+    {
+      "name": "あまざけ 別邸／本店",
+      "site": "review",
+      "area": "府中・東小金井",
+      "genre": "メンズエステ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-04",
+      "page": null,
+      "source": [
+        "https://www.ms-guide.jp/news/?vm=pc",
+        "https://www.ms-guide.jp/shop/detail.php?id=amazake-fuchu",
+        "https://www.ms-guide.jp/shop/detail.php?id=amazake-higashikoganei"
+      ],
+      "memo": "11/25に新規掲載。新規オープンかどうか・営業時間等は未確認のためリスト化のみ"
     }
   ]
 }
