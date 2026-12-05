@@ -2613,6 +2613,95 @@
         "https://www.ms-guide.jp/shop/detail.php?id=amazake-higashikoganei"
       ],
       "memo": "11/25に新規掲載。新規オープンかどうか・営業時間等は未確認のためリスト化のみ"
+    },
+    {
+      "name": "上野 Lounge Silk（ラウンジシルク）",
+      "site": "jobs",
+      "area": "上野",
+      "genre": "ラウンジ",
+      "open": "2026-10-09",
+      "status": "listed",
+      "found": "2026-12-06",
+      "page": null,
+      "source": [
+        "https://www.lounge-baito.com/job/tokyo/%e4%b8%8a%e9%87%8e/lounge-silk/"
+      ],
+      "memo": "一覧の要約で「2026年10月9日オープン」とあるが、詳細ページを取得できず原文未確認のためリスト化のみ"
+    },
+    {
+      "name": "LAPIN（ラパン）",
+      "site": "review",
+      "area": "難波",
+      "genre": "メンズエステ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-06",
+      "page": null,
+      "source": [
+        "https://osaka.refle.info/newshop.html",
+        "https://osaka.refle.info/shop/lapin/"
+      ],
+      "memo": "新規掲載。オープン日・営業時間は未確認のためリスト化のみ"
+    },
+    {
+      "name": "Collection（コレクション）",
+      "site": "review",
+      "area": "堺筋本町",
+      "genre": "メンズエステ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-06",
+      "page": null,
+      "source": [
+        "https://osaka.refle.info/newshop.html",
+        "https://osaka.refle.info/shop/collection-esthe/"
+      ],
+      "memo": "新規掲載。オープン日・営業時間は未確認のためリスト化のみ"
+    },
+    {
+      "name": "道頓堀の熟マダム",
+      "site": "review",
+      "area": "大阪（出張）",
+      "genre": "出張マッサージ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-06",
+      "page": null,
+      "source": [
+        "https://osaka.refle.info/newshop.html",
+        "https://osaka.refle.info/shop/madamofdotonbori-d/"
+      ],
+      "memo": "新規掲載。オープン日は未確認のためリスト化のみ"
+    },
+    {
+      "name": "THE PINK COMPLETION（ザピンクコンプリーション）",
+      "site": "review",
+      "area": "大阪（出張）",
+      "genre": "出張マッサージ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-06",
+      "page": null,
+      "source": [
+        "https://osaka.refle.info/newshop.html",
+        "https://osaka.refle.info/shop/pinkcomp-d/"
+      ],
+      "memo": "新規掲載。オープン日は未確認のためリスト化のみ"
+    },
+    {
+      "name": "Grand Luxe（グランリュクス）",
+      "site": "review",
+      "area": "大阪（出張）",
+      "genre": "出張マッサージ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-06",
+      "page": null,
+      "source": [
+        "https://osaka.refle.info/newshop.html",
+        "https://osaka.refle.info/shop/grandluxe-d/"
+      ],
+      "memo": "新規掲載。オープン日は未確認のためリスト化のみ"
     }
   ]
 }
