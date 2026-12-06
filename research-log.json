@@ -2702,6 +2702,65 @@
         "https://osaka.refle.info/shop/grandluxe-d/"
       ],
       "memo": "新規掲載。オープン日は未確認のためリスト化のみ"
+    },
+    {
+      "name": "GIRLS BAR Lotus（ロータス）",
+      "site": "bar",
+      "area": "錦糸町",
+      "genre": "ガールズバー",
+      "open": "2026-11-27",
+      "status": "listed",
+      "found": "2026-12-06",
+      "page": null,
+      "source": [
+        "https://www.caba2.net/tokyo/_list",
+        "https://www.caba2.net/tokyo/kinshichou-kameido/kinshichou/lotus"
+      ],
+      "memo": "東京の店舗一覧の要約で発見（11/27グランドオープン・20:00〜LAST）。詳細ページを読めず住所・給与など未確認のためリスト化のみ"
+    },
+    {
+      "name": "Loki（ロキ）",
+      "site": "bar",
+      "area": "歌舞伎町",
+      "genre": "キャバクラ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-06",
+      "page": null,
+      "source": [
+        "https://www.caba2.net/tokyo/_list",
+        "https://www.caba2.net/tokyo/shinjuku/kabukicho/loki"
+      ],
+      "memo": "一覧の要約に「オープニング限定」の表記（21:00〜LAST）。オープン日・詳細未確認のためリスト化のみ"
+    },
+    {
+      "name": "bisser 上野（ビゼ）",
+      "site": "bar",
+      "area": "上野",
+      "genre": "キャバクラ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-06",
+      "page": null,
+      "source": [
+        "https://www.caba2.net/tokyo/_list",
+        "https://www.caba2.net/tokyo/ueno/ueno/bisser"
+      ],
+      "memo": "一覧の要約に「上野でOPEN」の表記（19:00〜翌1:00）。オープン日・詳細未確認のためリスト化のみ"
+    },
+    {
+      "name": "六本木 ランス東京（CLUB REIMS TOKYO）",
+      "site": "bar",
+      "area": "六本木",
+      "genre": "キャバクラ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-06",
+      "page": null,
+      "source": [
+        "https://www.lounge-baito.com/job/tag/newly-opened-store/"
+      ],
+      "memo": "新店一覧の要約で発見（六本木5-1-7・20:00〜LAST）。オープン時期の記載がなく詳細ページURLも不明のためリスト化のみ"
     }
   ]
 }
