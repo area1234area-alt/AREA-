@@ -2761,6 +2761,69 @@
         "https://www.lounge-baito.com/job/tag/newly-opened-store/"
       ],
       "memo": "新店一覧の要約で発見（六本木5-1-7・20:00〜LAST）。オープン時期の記載がなく詳細ページURLも不明のためリスト化のみ"
+    },
+    {
+      "name": "推し型スナック ハチミツ",
+      "site": "bar",
+      "area": "池袋",
+      "genre": "スナック",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-07",
+      "page": null,
+      "source": [
+        "https://www.caba2.net/tokyo/_list",
+        "https://www.caba2.net/tokyo/ikebukuro/ikebukuro-sta-west/hachimitsu"
+      ],
+      "memo": "一覧に「GRAND OPEN」「新規オープン」の表記（西池袋1-38-6・16:00〜0:00）。オープン日・給与が未確認のためリスト化のみ"
+    },
+    {
+      "name": "中野NAMEX SPA",
+      "site": "review",
+      "area": "中野",
+      "genre": "メンズエステ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-07",
+      "page": null,
+      "source": [
+        "https://www.ms-guide.jp/sp/newopen.php",
+        "https://www.ms-guide.jp/sp/shop_detail.php?id=namex-spa-nakano",
+        "https://namexspa.com/"
+      ],
+      "memo": "新規オープン一覧に「12/15(月) OPEN」とあるが年の表示がなく、曜日が2026年と合わない（古い情報の可能性）。リスト化のみ"
+    },
+    {
+      "name": "SKR7",
+      "site": "review",
+      "area": "池袋",
+      "genre": "リフレ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-07",
+      "page": null,
+      "source": [
+        "https://www.ms-guide.jp/sp/newopen.php",
+        "https://www.ms-guide.jp/sp/shop_detail.php?id=skr7-ikebukuro",
+        "https://skr7-refle.com/"
+      ],
+      "memo": "「12/1(金) OPEN」とあるが曜日が2026年と合わず、古い情報の可能性。リスト化のみ"
+    },
+    {
+      "name": "Aroma celebrity（アロマセレブリティ）",
+      "site": "review",
+      "area": "大塚",
+      "genre": "メンズエステ",
+      "open": null,
+      "status": "listed",
+      "found": "2026-12-07",
+      "page": null,
+      "source": [
+        "https://www.ms-guide.jp/sp/newopen.php",
+        "https://www.ms-guide.jp/sp/shop_detail.php?id=aroma-celebrity-otsuka",
+        "https://aroma-celebrity.crayonsite.com/"
+      ],
+      "memo": "「1月月内 OPEN」とあるが年の表示がなく、同じ一覧に古い情報が混在しているため確定できずリスト化のみ"
     }
   ]
 }
