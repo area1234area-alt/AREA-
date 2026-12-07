@@ -2824,6 +2824,22 @@
         "https://aroma-celebrity.crayonsite.com/"
       ],
       "memo": "「1月月内 OPEN」とあるが年の表示がなく、同じ一覧に古い情報が混在しているため確定できずリスト化のみ"
+    },
+    {
+      "name": "ヌルヌルパニック 荻窪ルーム（ぬるぬるぱにっく）",
+      "site": "review",
+      "area": "荻窪",
+      "genre": "メンズエステ",
+      "open": "2026-12-03",
+      "status": "drafted",
+      "found": "2026-12-07",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://nurupani.com/",
+        "https://nurupani.com/access"
+      ],
+      "page": "review/shop.html?id=nurupani-ogikubo",
+      "drafted": "2026-12-07"
     }
   ]
 }
