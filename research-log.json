@@ -2872,6 +2872,49 @@
       "page": "review/shop.html?id=shinagawa-otona",
       "drafted": "2026-12-08",
       "note": "公式サイトは今回未取得。営業時間・最寄り駅は一覧ページの記載による"
+    },
+    {
+      "name": "六本木 新・TERRACE（テラス）",
+      "site": "jobs",
+      "area": "六本木",
+      "genre": "会員制ラウンジ",
+      "open": "2026-11下旬（予定）",
+      "status": "drafted",
+      "found": "2026-12-09",
+      "source": [
+        "https://note.com/gomachan_0327/n/ndf71a7b70ea3"
+      ],
+      "page": "roppongi-c02.html",
+      "drafted": "2026-12-09",
+      "note": "出典はオープン前（2026-10-09）の紹介記事1件のみ。実際にオープン済みか・公式サイト/SNS・電話番号は未確認"
+    },
+    {
+      "name": "Martini（マティーニ）",
+      "site": "review",
+      "area": "大阪（出張）",
+      "genre": "メンズエステ（出張）",
+      "open": "2026-12-10",
+      "status": "drafted",
+      "found": "2026-12-09",
+      "source": [
+        "https://osaka.refle.info/newopen.html"
+      ],
+      "page": "review/shop.html?id=martini-osaka",
+      "drafted": "2026-12-09",
+      "note": "店舗詳細ページ・公式サイトは今回取得できず。営業時間・出張範囲は新店一覧ページの記載による"
+    },
+    {
+      "name": "Mellow's 御厨（メロウズ）",
+      "site": "review",
+      "area": "御厨（所在地未確認）",
+      "genre": "メンズエステ",
+      "open": "2026-12-15（予定）",
+      "status": "listed",
+      "found": "2026-12-09",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&pref=13"
+      ],
+      "note": "新店一覧のまとめ欄に名前とオープン予定日のみ。所在地（東大阪市の御厨か等）・業態が確認できないため未作成"
     }
   ]
 }
