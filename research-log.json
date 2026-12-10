@@ -2964,6 +2964,53 @@
       ],
       "drafted": "2026-12-10",
       "official": "https://another-love.net/"
+    },
+    {
+      "name": "Quartz（クォーツ）",
+      "site": "review",
+      "area": "赤羽",
+      "genre": "メンズエステ",
+      "open": "2026-12-10",
+      "address": "東京都北区赤羽1丁目59",
+      "status": "drafted",
+      "found": "2026-12-11",
+      "page": "review/shop.html?id=quartz-akabane",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&pref=13",
+        "https://quartz-akabane.com/"
+      ],
+      "drafted": "2026-12-11",
+      "official": "https://quartz-akabane.com/"
+    },
+    {
+      "name": "極上マダム 三鷹店",
+      "site": "review",
+      "area": "三鷹",
+      "genre": "メンズエステ",
+      "open": "2026-12-15",
+      "address": "",
+      "status": "listed",
+      "found": "2026-12-11",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&pref=13"
+      ],
+      "note": "12/15オープン予定。公式ページが読めず詳細未確認"
+    },
+    {
+      "name": "甘サド美少女エステ",
+      "site": "review",
+      "area": "秋葉原",
+      "genre": "メンズエステ",
+      "open": "2026-12-10",
+      "address": "",
+      "status": "listed",
+      "found": "2026-12-11",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&pref=13"
+      ],
+      "note": "店名に「美少女」を含み18歳未満を想起させるおそれがあるため作成保留。掲載するかはユーザー判断"
     }
   ]
 }
