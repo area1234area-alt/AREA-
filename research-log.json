@@ -2276,7 +2276,7 @@
       "site": "review",
       "area": "神戸・三宮",
       "genre": "メンズエステ",
-      "open": "2026-12-03（予定）",
+      "open": "2026-12-10",
       "address": "神戸市中央区北長狭通2丁目（詳細は予約時に案内）",
       "status": "drafted",
       "found": "2026-11-29",
@@ -2285,7 +2285,8 @@
         "https://kobe.refle.info/newopen.html",
         "https://kobe.refle.info/shop/kobekirameki/"
       ],
-      "drafted": "2026-11-29"
+      "drafted": "2026-11-29",
+      "note": "12/10 オープン日が12/3→12/10に変更（リフナビ神戸の新店一覧）"
     },
     {
       "name": "Gals selection 梅田（ギャルズセレクション 梅田）",
@@ -2946,6 +2947,23 @@
       "page": "review/shop.html?id=aromadam-sangenjaya",
       "drafted": "2026-12-09",
       "note": "新店一覧（東京）の記載による。公式サイト aromadam-esthe.com は今回取得できず、住所・女子給は未確認"
+    },
+    {
+      "name": "Another Love（アナザーラブ）",
+      "site": "review",
+      "area": "西宮",
+      "genre": "メンズエステ",
+      "open": "2026-12-01",
+      "address": "兵庫県西宮市馬場町（詳細は予約時に案内）",
+      "status": "drafted",
+      "found": "2026-12-10",
+      "page": "review/shop.html?id=anotherlove-nishinomiya",
+      "source": [
+        "https://kobe.refle.info/newopen.html",
+        "https://kobe.refle.info/shop/anotherlove/"
+      ],
+      "drafted": "2026-12-10",
+      "official": "https://another-love.net/"
     }
   ]
 }
