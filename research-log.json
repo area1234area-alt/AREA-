@@ -3011,6 +3011,86 @@
         "https://mens-mg.com/newshop.php?p=1&pref=13"
       ],
       "note": "店名に「美少女」を含み18歳未満を想起させるおそれがあるため作成保留。掲載するかはユーザー判断"
+    },
+    {
+      "name": "White Strawberry（ホワイトストロベリー）",
+      "site": "review",
+      "area": "姫路",
+      "genre": "メンズエステ",
+      "open": "2026-12",
+      "address": "兵庫県姫路市南畝町（JR姫路駅 徒歩5分）",
+      "status": "drafted",
+      "found": "2026-12-13",
+      "page": "review/shop.html?id=whitestrawberry-himeji",
+      "source": [
+        "https://kobe.refle.info/newshop.html",
+        "https://kobe.refle.info/shop/white-strawberry/",
+        "https://white-strawberry.com/"
+      ],
+      "note": "「新規オープン」の告知あり（12/12〜）。オープン日の明記なし"
+    },
+    {
+      "name": "Starlight.Mrs 兵庫（スターライトミセス）",
+      "site": "review",
+      "area": "尼崎",
+      "genre": "メンズエステ",
+      "open": "",
+      "address": "兵庫県尼崎市東難波町5丁目（阪神尼崎駅 徒歩5分）",
+      "status": "listed",
+      "found": "2026-12-13",
+      "page": null,
+      "source": [
+        "https://kobe.refle.info/newshop.html",
+        "https://kobe.refle.info/shop/starlight-mrs"
+      ],
+      "note": "新規掲載ページにOPEN NEW表示。オープン日の明記なし。大阪（堺筋本町）店の兵庫店とみられる"
+    },
+    {
+      "name": "こもれび",
+      "site": "review",
+      "area": "西宮",
+      "genre": "メンズエステ",
+      "open": "",
+      "address": "兵庫県西宮市本町（阪神西宮駅 徒歩5分）",
+      "status": "listed",
+      "found": "2026-12-13",
+      "page": null,
+      "source": [
+        "https://kobe.refle.info/newshop.html",
+        "https://kobe.refle.info/shop/komorebi-esthe"
+      ],
+      "note": "新規掲載ページにOPEN NEW表示。在籍31名でオープン日の明記なし（既存店の新規掲載の可能性）"
+    },
+    {
+      "name": "AO（アオ）",
+      "site": "review",
+      "area": "姫路",
+      "genre": "メンズエステ",
+      "open": "",
+      "address": "兵庫県姫路市古二階町（JR姫路駅北口 徒歩10分）",
+      "status": "listed",
+      "found": "2026-12-13",
+      "page": null,
+      "source": [
+        "https://kobe.refle.info/newshop.html",
+        "https://kobe.refle.info/shop/ao-himeji"
+      ],
+      "note": "新規掲載ページにOPEN NEW表示。在籍27名でオープン日の明記なし（既存店の新規掲載の可能性）"
+    },
+    {
+      "name": "六本木 コエダ（KOEDA）",
+      "site": "jobs",
+      "area": "六本木",
+      "genre": "ラウンジ",
+      "open": "",
+      "address": "東京都港区六本木4-10-6 Ax六本木5F",
+      "status": "listed",
+      "found": "2026-12-13",
+      "page": null,
+      "source": [
+        "https://www.lounge-baito.com/job/tag/newly-opened-store/"
+      ],
+      "note": "「新店舗オープン」表記のみでオープン日不明"
     }
   ]
 }
