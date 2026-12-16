@@ -1642,14 +1642,18 @@
       "site": "review",
       "area": "神戸・三宮",
       "genre": "メンズエステ",
-      "open": "",
-      "status": "listed",
+      "open": "2026-12-04",
+      "status": "drafted",
       "found": "2026-11-21",
       "source": [
         "https://menesth.jp/26/area132/",
-        "https://menesth.jp/26/shop/51654/"
+        "https://menesth.jp/26/shop/51654/",
+        "https://mens-mg.com/newshop.php?p=3"
       ],
-      "note": "一覧にオープン記念表記あり。オープン日・詳細を確認できず作成見送り（listedのまま）"
+      "note": "12/17にオープン日・最寄り駅・営業時間を一覧ページで確認しカード作成。公式サイトは今回未取得",
+      "page": "review/shop.html?id=mermaidspa-sannomiya",
+      "drafted": "2026-12-17",
+      "official": "https://mermaid-spa.com/"
     },
     {
       "name": "CHARMIA（シャルミア）",
@@ -2589,15 +2593,18 @@
       "site": "review",
       "area": "五反田",
       "genre": "メンズエステ",
-      "open": null,
-      "status": "listed",
+      "open": "2026-12-16",
+      "status": "drafted",
       "found": "2026-12-04",
-      "page": null,
+      "page": "review/shop.html?id=typeu-gotanda",
       "source": [
         "https://www.ms-guide.jp/news/?vm=pc",
-        "https://www.ms-guide.jp/shop/detail.php?id=type-u-gotanda"
+        "https://www.ms-guide.jp/shop/detail.php?id=type-u-gotanda",
+        "https://mens-mg.com/newshop.php?p=1&region=kanto"
       ],
-      "memo": "11/25に新規掲載。新規オープンかどうか・営業時間等は未確認のためリスト化のみ"
+      "drafted": "2026-12-17",
+      "official": "https://type-u-esthe.com/",
+      "note": "12/17にオープン日・最寄り駅・営業時間を一覧ページで確認しカード作成。公式サイトは今回未取得"
     },
     {
       "name": "あまざけ 別邸／本店",
@@ -2907,7 +2914,7 @@
     {
       "name": "Mellow's 御厨（メロウズ）",
       "site": "review",
-      "area": "御厨（所在地未確認）",
+      "area": "静岡県・御厨駅",
       "genre": "メンズエステ",
       "open": "2026-12-15（予定）",
       "status": "listed",
@@ -2915,7 +2922,7 @@
       "source": [
         "https://mens-mg.com/newshop.php?p=1&pref=13"
       ],
-      "note": "新店一覧のまとめ欄に名前とオープン予定日のみ。所在地（東大阪市の御厨か等）・業態が確認できないため未作成"
+      "note": "御厨駅は静岡県のため対象エリア外。作成しない（12/17確認）"
     },
     {
       "name": "NEW CASTLE（ニューキャッスル）",
@@ -2989,13 +2996,16 @@
       "genre": "メンズエステ",
       "open": "2026-12-15",
       "address": "",
-      "status": "listed",
+      "status": "drafted",
       "found": "2026-12-11",
-      "page": null,
+      "page": "review/shop.html?id=gokujoumadam-mitaka",
       "source": [
-        "https://mens-mg.com/newshop.php?p=1&pref=13"
+        "https://mens-mg.com/newshop.php?p=1&pref=13",
+        "https://mens-mg.com/newshop.php?p=1&region=kanto"
       ],
-      "note": "12/15オープン予定。公式ページが読めず詳細未確認"
+      "note": "12/17にオープン日・最寄り駅・営業時間を一覧ページで確認しカード作成。公式サイトは今回未取得",
+      "drafted": "2026-12-17",
+      "official": "https://gokujou-madam.jp/salon-prototype/guest/"
     },
     {
       "name": "甘サド美少女エステ",
@@ -3091,6 +3101,242 @@
         "https://www.lounge-baito.com/job/tag/newly-opened-store/"
       ],
       "note": "「新店舗オープン」表記のみでオープン日不明"
+    },
+    {
+      "name": "甘蜜スパ",
+      "site": "review",
+      "area": "初台",
+      "genre": "メンズエステ",
+      "open": "2026-12-14",
+      "status": "drafted",
+      "found": "2026-12-17",
+      "page": "review/shop.html?id=kanmitsuspa-hatsudai",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto",
+        "https://eslove.jp/shop/39719"
+      ],
+      "drafted": "2026-12-17",
+      "official": "https://kanmitsu-spa.com/",
+      "note": "店名の読みは未確認。公式サイトは今回未取得"
+    },
+    {
+      "name": "花霞",
+      "site": "review",
+      "area": "赤坂（出張）",
+      "genre": "メンズエステ",
+      "open": "2026-12-11",
+      "status": "drafted",
+      "found": "2026-12-17",
+      "page": "review/shop.html?id=hanagasumi-akasaka",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto"
+      ],
+      "drafted": "2026-12-17",
+      "official": "https://hanagasumi.org/",
+      "note": "店名の読み・出張対応エリアは未確認。公式サイトは今回未取得"
+    },
+    {
+      "name": "AROMA ELUNE 北千住ルーム（アロマエルネ）",
+      "site": "review",
+      "area": "北千住",
+      "genre": "メンズエステ",
+      "open": "2026-12-20",
+      "status": "drafted",
+      "found": "2026-12-17",
+      "page": "review/shop.html?id=aromaelune-kitasenju",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto",
+        "https://eslove.jp/shop/39680"
+      ],
+      "drafted": "2026-12-17",
+      "official": "https://aroma-elune.com/",
+      "note": "給与は北千住（日給7万円〜可能）と馬喰町（日給3.5万円〜）で掲載内容が大きく異なるため、カードには金額を載せていない。公式サイトは今回未取得"
+    },
+    {
+      "name": "AROMA ELUNE 馬喰町ルーム（アロマエルネ）",
+      "site": "review",
+      "area": "馬喰町（日本橋）",
+      "genre": "メンズエステ",
+      "open": "2026-12-20",
+      "status": "drafted",
+      "found": "2026-12-17",
+      "page": "review/shop.html?id=aromaelune-bakurocho",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto",
+        "https://eslove.jp/shop/39681"
+      ],
+      "drafted": "2026-12-17",
+      "official": "https://aroma-elune.com/",
+      "note": "給与は北千住（日給7万円〜可能）と馬喰町（日給3.5万円〜）で掲載内容が大きく異なるため、カードには金額を載せていない。公式サイトは今回未取得"
+    },
+    {
+      "name": "ミセスコレクション 池袋ルーム",
+      "site": "review",
+      "area": "池袋",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-12-17",
+      "page": "review/shop.html?id=mrscollection-ikebukuro",
+      "source": [
+        "https://eslove.jp/kanto/tokyo/shoplist/newshop/",
+        "https://eslove.jp/shop/39682"
+      ],
+      "drafted": "2026-12-17",
+      "note": "2026-12-15新規掲載。「池袋エリアにnewオープン」の告知あり、オープン日の明記なし。既存店（練馬）の新ルーム"
+    },
+    {
+      "name": "Club33",
+      "site": "review",
+      "area": "池袋",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-12-17",
+      "page": "review/shop.html?id=club33-ikebukuro",
+      "source": [
+        "https://eslove.jp/kanto/tokyo/shoplist/newshop/",
+        "https://eslove.jp/shop/39675"
+      ],
+      "drafted": "2026-12-17",
+      "note": "2026-12-10にオープン告知、12/15新規掲載。オープン日の明記なし"
+    },
+    {
+      "name": "ミリスパ",
+      "site": "review",
+      "area": "吉祥寺",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-12-17",
+      "page": "review/shop.html?id=milispa-kichijoji",
+      "source": [
+        "https://eslove.jp/kanto/tokyo/shoplist/newshop/",
+        "https://eslove.jp/shop/39693"
+      ],
+      "drafted": "2026-12-17",
+      "note": "2026-12-15新規掲載。「新店オープン」表記・オープン記念割あり、オープン日の明記なし"
+    },
+    {
+      "name": "DTスパ",
+      "site": "review",
+      "area": "大塚",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-12-17",
+      "page": "review/shop.html?id=dtspa-otsuka",
+      "source": [
+        "https://eslove.jp/kanto/tokyo/shoplist/newshop/",
+        "https://eslove.jp/shop/39622"
+      ],
+      "drafted": "2026-12-17",
+      "note": "2026-12-04新規掲載。「新店オープン」表記あり、オープン日の明記なし"
+    },
+    {
+      "name": "VENUS TOKYO（ヴィーナストーキョー）",
+      "site": "bar",
+      "area": "恵比寿",
+      "genre": "キャバクラ",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-17",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/z_g1/tg_21/",
+        "https://www.pokepara-tainew.jp/tokyo/m5/a10009/shop25107/"
+      ],
+      "note": "ニューオープン一覧に掲載。オープン日の記載なし"
+    },
+    {
+      "name": "SeaQ（シーク）",
+      "site": "bar",
+      "area": "町田",
+      "genre": "キャバクラ",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-17",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/z_g1/tg_21/",
+        "https://www.pokepara-tainew.jp/tokyo/m109/a10134/shop25109/"
+      ],
+      "note": "ニューオープン一覧に掲載。オープン日の記載なし"
+    },
+    {
+      "name": "壱松（イチマツ）",
+      "site": "bar",
+      "area": "門前仲町",
+      "genre": "キャバクラ",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-17",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/z_g1/tg_21/",
+        "https://www.pokepara-tainew.jp/tokyo/m15/a10051/shop24731/"
+      ],
+      "note": "ニューオープン一覧に掲載。オープン日の記載なし"
+    },
+    {
+      "name": "CLUB Luck（ラック）",
+      "site": "bar",
+      "area": "田町",
+      "genre": "キャバクラ",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-17",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/z_g1/tg_21/",
+        "https://www.pokepara-tainew.jp/tokyo/m16/a10057/shop24729/"
+      ],
+      "note": "ニューオープン一覧に掲載。オープン日の記載なし"
+    },
+    {
+      "name": "Mrs.Opal（ミセスオパール）",
+      "site": "review",
+      "area": "堺筋本町",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-17",
+      "page": null,
+      "source": [
+        "https://osaka.refle.info/G0001/",
+        "https://osaka.refle.info/shop/mrsopal/"
+      ],
+      "note": "一覧にグランドオープン記念割引の表記。オープン日未確認（詳細ページ取得できず）"
+    },
+    {
+      "name": "ALYO（アルヨ）",
+      "site": "review",
+      "area": "大阪（詳細未確認）",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-17",
+      "page": null,
+      "source": [
+        "https://osaka.refle.info/G0001/",
+        "https://osaka.refle.info/shop/alyo/"
+      ],
+      "note": "一覧に新規誕生の告知表記。所在地・オープン日未確認（詳細ページ取得できず）"
+    },
+    {
+      "name": "メンズエステの会",
+      "site": "review",
+      "area": "堺筋本町",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-17",
+      "page": null,
+      "source": [
+        "https://osaka.refle.info/G0001/",
+        "https://osaka.refle.info/shop/mens-esutenokai/"
+      ],
+      "note": "一覧にオープンキャンペーン表記。オープン日未確認（詳細ページ取得できず）"
     }
   ]
 }
