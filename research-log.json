@@ -1361,14 +1361,17 @@
       "site": "bar",
       "area": "練馬",
       "genre": "キャバクラ",
-      "open": "12月（予定・日付不明）",
+      "open": "2026-12",
       "address": "東京都練馬区豊玉北5-22-10 コンフォートX 2F",
-      "status": "listed",
+      "status": "drafted",
       "found": "2026-11-15",
+      "page": "nerima-c01.html",
       "source": [
-        "https://www.caba2.net/s/12316"
+        "https://www.caba2.net/s/12316",
+        "https://lounge-tapioca.com/200250/"
       ],
-      "memo": "対象エリア外（練馬）のためリスト化のみ"
+      "drafted": "2026-12-18",
+      "note": "2026年12月オープンを確認し、求人条件も取れたため作成。エリア一覧に「練馬」を追加"
     },
     {
       "name": "NOT A LOUNGE 12（ノット ア ラウンジ トゥエルブ）",
@@ -3045,7 +3048,7 @@
         "https://kobe.refle.info/shop/white-strawberry/",
         "https://white-strawberry.com/"
       ],
-      "note": "「新規オープン」の告知あり（12/12〜）。オープン日の明記なし"
+      "note": "「新規オープン」の告知あり（12/12〜）。オープン日の明記なし。12/18確認：新店一覧ページではオープン日が「7/1」と表示されており、12月オープンかは要確認"
     },
     {
       "name": "Starlight.Mrs 兵庫（スターライトミセス）",
@@ -3490,6 +3493,307 @@
         "https://www.pokepara-tainew.jp/tokyo/m4/a10000/tg_19/"
       ],
       "note": "2026年10月リニューアルオープンのため新店としては作成見送り"
+    },
+    {
+      "name": "Chene（シェーナ）",
+      "site": "bar",
+      "area": "神戸・三宮",
+      "genre": "ラウンジ",
+      "open": "2026-11",
+      "address": "兵庫県神戸市中央区中山手通1丁目16-15 古林ビル3F",
+      "status": "drafted",
+      "found": "2026-12-18",
+      "page": "sannomiya-l02.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/hyogo/m321/a371/shop25047/",
+        "https://www.pokepara-tainew.jp/hyogo/tg_60/"
+      ],
+      "drafted": "2026-12-18",
+      "note": "オープン日は「2026年11月」のみで日付の記載なし"
+    },
+    {
+      "name": "American Concept BAR Betty's Diner（ベティーズダイナー）",
+      "site": "bar",
+      "area": "神戸・三宮",
+      "genre": "ガールズバー",
+      "open": "2026-11上旬",
+      "address": "兵庫県神戸市中央区下山手通2-11-1 KSMビル1F",
+      "status": "drafted",
+      "found": "2026-12-18",
+      "page": "sannomiya-g01.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/hyogo/m321/a371/shop24876/",
+        "https://www.pokepara-tainew.jp/hyogo/tg_60/"
+      ],
+      "drafted": "2026-12-18"
+    },
+    {
+      "name": "ジャージメイド みるてぃジッパー",
+      "site": "bar",
+      "area": "神戸・三宮",
+      "genre": "ガールズバー",
+      "open": "2026-11下旬",
+      "address": "兵庫県神戸市中央区北長狭通1-5-12 TAKAI B.L.D 3F",
+      "status": "drafted",
+      "found": "2026-12-18",
+      "page": "sannomiya-g02.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/hyogo/m321/a371/shop25062/",
+        "https://www.pokepara-tainew.jp/hyogo/tg_60/"
+      ],
+      "drafted": "2026-12-18"
+    },
+    {
+      "name": "Kuu（クー）",
+      "site": "bar",
+      "area": "神戸・三宮",
+      "genre": "ガールズバー",
+      "open": "2026-11-01",
+      "address": "兵庫県神戸市中央区中山手通1丁目4-12 ダイヤモンドビルB1階",
+      "status": "drafted",
+      "found": "2026-12-18",
+      "page": "sannomiya-g03.html",
+      "source": [
+        "https://girlsmeee.com/kansai/sannomiya/232432",
+        "https://girlsmeee.com/kansai/hyogo/sannomiya"
+      ],
+      "drafted": "2026-12-18",
+      "note": "出典に「2026年11月1日に新しくOPEN」とある一方、同じページの特徴タグは「営業年数5年以上」。新店かどうかは店への確認が必要"
+    },
+    {
+      "name": "Lounge GEM（ジェム）",
+      "site": "bar",
+      "area": "西田辺",
+      "genre": "ラウンジ",
+      "open": "2026-12",
+      "address": "大阪府大阪市阿倍野区阪南町5-17-27 ルミナス西田辺7F",
+      "status": "drafted",
+      "found": "2026-12-18",
+      "page": "abeno-l01.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/m300/a343/shop25144/",
+        "https://www.pokepara-tainew.jp/osaka/g24/tg_60/"
+      ],
+      "drafted": "2026-12-18",
+      "note": "オープン日は「2026年12月」のみで日付の記載なし。エリア一覧に「天王寺・阿倍野」を追加"
+    },
+    {
+      "name": "りゅーる｜Lueur",
+      "site": "bar",
+      "area": "難波（宗右衛門町）",
+      "genre": "コンカフェ",
+      "open": "2026-12-01",
+      "address": "大阪府大阪市中央区宗右衛門町（番地不明）",
+      "status": "drafted",
+      "found": "2026-12-18",
+      "page": "namba-cf01.html",
+      "source": [
+        "https://baito.concafe-ranking.jp/osaka/soemoncho",
+        "https://baito.concafe-ranking.jp/detail/5068"
+      ],
+      "drafted": "2026-12-18",
+      "note": "一覧ページの記載をもとに作成。「12/1 NEW OPEN」に年の記載なし（2026年と判断）。番地・電話番号・待遇は未確認"
+    },
+    {
+      "name": "miniscafe 道頓堀店（ミニスカフェ）",
+      "site": "bar",
+      "area": "難波（道頓堀）",
+      "genre": "ガールズバー",
+      "open": "",
+      "address": "大阪府大阪市中央区道頓堀（番地不明）",
+      "status": "drafted",
+      "found": "2026-12-18",
+      "page": "namba-g03.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/g25/",
+        "https://www.pokepara-tainew.jp/osaka/m300/a311/"
+      ],
+      "drafted": "2026-12-18",
+      "note": "一覧ページに「道頓堀にNEW OPEN」「グランドオープンにつき」の表記。オープン日・番地・待遇は未確認。求人の電話番号が、学校をテーマにした別店（3年2組 心斎橋学園）と同じ"
+    },
+    {
+      "name": "FELINA Luxe（フェリナリュクス）",
+      "site": "bar",
+      "area": "ミナミ（東心斎橋）",
+      "genre": "スナック",
+      "open": "2026-11-11",
+      "address": "大阪府大阪市中央区東心斎橋（番地不明）",
+      "status": "drafted",
+      "found": "2026-12-18",
+      "page": "minami-s02.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/m300/a311/",
+        "https://www.pokepara-tainew.jp/osaka/ac2/"
+      ],
+      "drafted": "2026-12-18",
+      "note": "一覧ページの要約から確認した内容のみで作成（詳細ページは読めず）。番地・電話番号・営業時間・待遇は未確認。掲載前に店への確認が必要"
+    },
+    {
+      "name": "校則違反 三宮店",
+      "site": "bar",
+      "area": "神戸・三宮",
+      "genre": "コンカフェ",
+      "open": "2026-12-11",
+      "address": "兵庫県神戸市中央区下山手通2丁目11-1 KSMビル702",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://girlsmeee.com/kansai/sannomiya/775418"
+      ],
+      "note": "梅田店と同じく店名に「校則」を含み、18歳未満を想起させるおそれがあるため作成保留。掲載するかはユーザー判断"
+    },
+    {
+      "name": "BLEU CIEL（ブルーシエル）",
+      "site": "bar",
+      "area": "庄内（豊中）",
+      "genre": "ガールズバー",
+      "open": "2026-11中旬",
+      "address": "",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/g25/"
+      ],
+      "note": "衣装がセーラー服との記載があり、18歳未満を想起させるおそれがあるため作成保留。掲載するかはユーザー判断"
+    },
+    {
+      "name": "ZERO SIGNAL（ゼロシグナル）",
+      "site": "bar",
+      "area": "歌舞伎町",
+      "genre": "コンカフェ",
+      "open": "",
+      "address": "",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/m4/a10000/g6/"
+      ],
+      "note": "コンセプト名に幼さを連想させる表現があるため作成保留。オープン日も未確認"
+    },
+    {
+      "name": "MY IDOL（マイアイドル）",
+      "site": "bar",
+      "area": "宗右衛門町",
+      "genre": "コンカフェ",
+      "open": "11月（年の記載なし）",
+      "address": "",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/g213/",
+        "https://www.pokepara-tainew.jp/osaka/m300/a311/"
+      ],
+      "note": "一覧の要約でのみ確認。時給1,300円〜。オープン年・番地・電話番号を確認できず作成見送り"
+    },
+    {
+      "name": "Garden（ガーデン）",
+      "site": "bar",
+      "area": "梅田（堂山町）",
+      "genre": "ガールズバー",
+      "open": "2025-11（別の出典では「11/6オープン」年なし）",
+      "address": "大阪府大阪市北区曽根崎2-5-22 日宝パティオ曽根崎7F",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://town-night.jp/osaka/a_728/shop/012749/",
+        "https://www.pokepara-tainew.jp/osaka/m300/a301/g25/"
+      ],
+      "note": "2025年11月オープンの記載があり新店ではない可能性が高いため作成見送り"
+    },
+    {
+      "name": "CHARM CAT CLUB（チャームキャットクラブ）",
+      "site": "bar",
+      "area": "神戸・三宮",
+      "genre": "ガールズバー",
+      "open": "",
+      "address": "兵庫県神戸市中央区北長狭通1丁目5-8 コースト35ビル8階",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://girlsmeee.com/kansai/sannomiya/147927"
+      ],
+      "note": "「新店舗」の表記はあるがオープン日の記載なし。2025年の写真が使われており作成見送り"
+    },
+    {
+      "name": "響 〜HIBIKI〜",
+      "site": "bar",
+      "area": "歌舞伎町",
+      "genre": "ガールズバー",
+      "open": "2026-10",
+      "address": "東京都新宿区歌舞伎町1-9-10 K'sビル3F",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://www.caba2.net/tokyo/shinjuku/kabukicho/_list"
+      ],
+      "note": "2026年10月オープンの記載あり。詳細ページを読めず求人条件が不明のため、次回に再確認"
+    },
+    {
+      "name": "池袋転生〜お酒飲んだら本気出す〜",
+      "site": "bar",
+      "area": "池袋",
+      "genre": "コンカフェ",
+      "open": "",
+      "address": "",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/"
+      ],
+      "note": "「グランドオープン記念」の表記あり。オープン日・住所を確認できず作成見送り"
+    },
+    {
+      "name": "魔法喫茶☆MYMUSE（マイミューズ）",
+      "site": "bar",
+      "area": "歌舞伎町",
+      "genre": "コンカフェ",
+      "open": "",
+      "address": "",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/m4/a10000/g6/"
+      ],
+      "note": "「オープニングメンバー1期生」の表記はあるが、在籍4ヶ月のキャストがおり直近の新店か不明。作成見送り"
+    },
+    {
+      "name": "ろぜきゃす",
+      "site": "bar",
+      "area": "池袋",
+      "genre": "コンカフェ",
+      "open": "",
+      "address": "東京都豊島区東池袋1-15-5 東洋興業第二ビル3F",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://www.caba2.net/tokyo/ikebukuro/_list"
+      ],
+      "note": "「NEW OPEN」の表示のみでオープン日の記載なし"
+    },
+    {
+      "name": "Girls Bar HONEY HUNT（ハニーハント）",
+      "site": "bar",
+      "area": "上野",
+      "genre": "ガールズバー",
+      "open": "",
+      "address": "東京都台東区上野2-11-8 ウィステリア91 3F 7号",
+      "status": "listed",
+      "found": "2026-12-18",
+      "page": null,
+      "source": [
+        "https://www.caba2.net/s/9654"
+      ],
+      "note": "「NEW OPEN」の表示のみでオープン日の記載なし"
     }
   ]
 }
