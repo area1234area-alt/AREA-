@@ -3794,6 +3794,21 @@
         "https://www.caba2.net/s/9654"
       ],
       "note": "「NEW OPEN」の表示のみでオープン日の記載なし"
+    },
+    {
+      "name": "Mrs.Fruits SPA（ミセスフルーツスパ）",
+      "site": "review",
+      "area": "堺筋本町・新大阪・北新地・梅田",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-12-19",
+      "page": "review/shop.html?id=mrsfruitsspa-osaka",
+      "source": [
+        "https://osaka.refle.info/newopen.html"
+      ],
+      "drafted": "2026-12-19",
+      "memo": "新店一覧にNEW OPEN表示あり、オープン日の記載なし。店舗詳細ページは取得できず一覧の掲載情報のみで作成、女子給・待遇は未確認"
     }
   ]
 }
