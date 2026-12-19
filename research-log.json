@@ -3809,6 +3809,21 @@
       ],
       "drafted": "2026-12-19",
       "memo": "新店一覧にNEW OPEN表示あり、オープン日の記載なし。店舗詳細ページは取得できず一覧の掲載情報のみで作成、女子給・待遇は未確認"
+    },
+    {
+      "name": "かりそめ 別館（かりそめべっかん）",
+      "site": "review",
+      "area": "大阪府内（出張）",
+      "genre": "出張マッサージ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-12-19",
+      "page": "review/shop.html?id=karisome-bekkan-osaka",
+      "source": [
+        "https://osaka.refle.info/newshop.html"
+      ],
+      "drafted": "2026-12-19",
+      "memo": "新店一覧に「OPEN NEW」表示あり、オープン日の記載なし。詳細ページは取得できず一覧カードの情報のみで作成、女子給・待遇は未確認"
     }
   ]
 }
