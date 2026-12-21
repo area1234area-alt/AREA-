@@ -2981,7 +2981,8 @@
         "https://kobe.refle.info/shop/anotherlove/"
       ],
       "drafted": "2026-12-10",
-      "official": "https://another-love.net/"
+      "official": "https://another-love.net/",
+      "note": "12/21確認：別の新店一覧では「12/15オープン」と記載。12/1と食い違いあり、要確認"
     },
     {
       "name": "Quartz（クォーツ）",
@@ -3038,7 +3039,7 @@
       "site": "review",
       "area": "姫路",
       "genre": "メンズエステ",
-      "open": "2026-12",
+      "open": "",
       "address": "兵庫県姫路市南畝町（JR姫路駅 徒歩5分）",
       "status": "drafted",
       "found": "2026-12-13",
@@ -3046,9 +3047,10 @@
       "source": [
         "https://kobe.refle.info/newshop.html",
         "https://kobe.refle.info/shop/white-strawberry/",
-        "https://white-strawberry.com/"
+        "https://white-strawberry.com/",
+        "https://mens-mg.com/newshop.php?p=1&pref=28"
       ],
-      "note": "「新規オープン」の告知あり（12/12〜）。オープン日の明記なし。12/18確認：新店一覧ページではオープン日が「7/1」と表示されており、12月オープンかは要確認"
+      "note": "12/21確認：別の新店一覧では「7/6オープン」（7/8掲載）と記載。12月オープンではない可能性が高いため、カードの「2026年12月オープン」の記載を外した"
     },
     {
       "name": "Starlight.Mrs 兵庫（スターライトミセス）",
@@ -3592,7 +3594,7 @@
         "https://baito.concafe-ranking.jp/detail/5068"
       ],
       "drafted": "2026-12-18",
-      "note": "一覧ページの記載をもとに作成。「12/1 NEW OPEN」に年の記載なし（2026年と判断）。番地・電話番号・待遇は未確認"
+      "note": "オープンは「2026年12月1日」と確認。住所は宗右衛門町2-31。応募は18歳以上・高校生不可だが、12/21の確認で出典の店舗区分に18歳未満を想起させるもの（学園系・女子高生風など）があると判明。掲載しないほうが安全、ユーザー判断待ち"
     },
     {
       "name": "miniscafe 道頓堀店（ミニスカフェ）",
@@ -3852,6 +3854,250 @@
         "https://www.pokepara-tainew.jp/tokyo/tg_19/"
       ],
       "note": "東京のニューオープン求人一覧に掲載。オープン日・住所は未確認（詳細ページを取得できず）。次回以降に公式情報で確認できれば作成"
+    },
+    {
+      "name": "君に夢中（キミニムチュウ）",
+      "site": "bar",
+      "area": "難波（心斎橋筋）",
+      "genre": "スナック",
+      "open": "2026-11",
+      "status": "drafted",
+      "found": "2026-12-21",
+      "page": "minami-s03.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/m300/tg_60/",
+        "https://www.pokepara-tainew.jp/osaka/m300/a311/g23/"
+      ],
+      "drafted": "2026-12-21",
+      "note": "「2026年11月にオープン」と記載。別の箇所に「11/11オープン」（年なし）もあるが日付は未確定。番地・定休日・バックは未確認"
+    },
+    {
+      "name": "Guild Tear（ギルティア）",
+      "site": "bar",
+      "area": "天満",
+      "genre": "ガールズバー",
+      "open": "2026-10-23",
+      "address": "大阪府大阪市北区天神橋4-8-6 天神橋サンプラザビル5階",
+      "status": "drafted",
+      "found": "2026-12-21",
+      "page": "tenma-g03.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/m300/a302/",
+        "https://con-ca-job.jp/osaka/a_757/shop/005703/"
+      ],
+      "drafted": "2026-12-21",
+      "note": "応募資格は20歳以上（喫煙可能店）で作成。出典のタグに「高校生可」もあり矛盾しているため店への確認が必要。営業開始は20時と19時の2通りの記載あり。別の求人ページ1件は掲載終了"
+    },
+    {
+      "name": "BAR PURIPURI 東心斎橋店（プリプリ）",
+      "site": "bar",
+      "area": "ミナミ（東心斎橋）",
+      "genre": "バー",
+      "open": "2026-10",
+      "address": "大阪府大阪市中央区東心斎橋2-5-23 ファミーユ笠屋町6F",
+      "status": "drafted",
+      "found": "2026-12-21",
+      "page": "minami-g01.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/m300/tg_60/",
+        "https://con-ca-job.jp/osaka/a_719/shop/005876/"
+      ],
+      "drafted": "2026-12-21",
+      "note": "オープンは「2026年10月」のみで日付なし。カードの業種は一覧の区分に合わせガールズバー扱い。応募資格は20歳以上（喫煙可能店）で作成。出典のタグに「高校生可」もあり矛盾しているため店への確認が必要。営業開始は20時と19時、時給は1,600円〜と1,500円〜の2通りの記載あり"
+    },
+    {
+      "name": "ギャル居酒屋 八百伊（ヤオイ）",
+      "site": "bar",
+      "area": "天満",
+      "genre": "ガールズ居酒屋",
+      "open": "2026-11",
+      "status": "drafted",
+      "found": "2026-12-21",
+      "page": "tenma-g04.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/m300/a302/",
+        "https://www.pokepara-tainew.jp/osaka/m300/tg_60/"
+      ],
+      "drafted": "2026-12-21",
+      "note": "オープンは「2026年11月」のみで日付なし。カードの業種は一覧の区分に合わせガールズバー扱い。番地・応募資格の年齢・体入時給・定休日は未確認"
+    },
+    {
+      "name": "リリックスパ 調布",
+      "site": "review",
+      "area": "調布",
+      "genre": "メンズエステ",
+      "open": "2026-12-19",
+      "address": "東京都調布市布田1丁目17-2（詳細は予約時に案内）",
+      "status": "drafted",
+      "found": "2026-12-21",
+      "page": "review/shop.html?id=lyricspa-chofu",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&pref=26",
+        "https://lyric-spa-chofu.com/",
+        "https://lyric-spa-chofu.com/recruit/"
+      ],
+      "drafted": "2026-12-21",
+      "official": "https://lyric-spa-chofu.com/"
+    },
+    {
+      "name": "私たちは、踊りたい♪",
+      "site": "bar",
+      "area": "梅田（堂山町）",
+      "genre": "コンカフェ",
+      "open": "2026-12",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://town-night.jp/osaka/a_728/shop/008864/",
+        "https://www.pokepara-tainew.jp/osaka/m300/tg_60/"
+      ],
+      "note": "「2026年12月中 GRAND NEW OPEN」と記載。店のタグに「学園・制服」「若い・年下系」があり、18歳未満を想起させるおそれがあるため作成保留。掲載するかはユーザー判断",
+      "address": "大阪府大阪市北区堂山町16-11 久栄第二レジャービル1階"
+    },
+    {
+      "name": "超もぎ娘",
+      "site": "review",
+      "area": "新宿（東新宿ほか）",
+      "genre": "メンズエステ",
+      "open": "2026-12-18",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&pref=26",
+        "https://chomogi.net/"
+      ],
+      "note": "公式サイトで12/18オープンを確認。店名やコース名が若さを強調する表現で、18歳未満を想起させるおそれがあるため作成保留。掲載するかはユーザー判断",
+      "official": "https://chomogi.net/"
+    },
+    {
+      "name": "武装乙女NOX:01（ブソウオトメノックスゼロワン）",
+      "site": "bar",
+      "area": "難波（日本橋オタロード）",
+      "genre": "コンカフェ",
+      "open": "2026-12中旬（予定）",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://baito.concafe-ranking.jp/detail/5097"
+      ],
+      "note": "応募資格が「16歳以上・高校生可」のため作成見送り（サイトは18歳未満・高校生不可）",
+      "address": "大阪府大阪市浪速区難波中2丁目4-2 スペースなんば705号室"
+    },
+    {
+      "name": "Lazuberry（ラズベリー）",
+      "site": "bar",
+      "area": "日本橋",
+      "genre": "コンカフェ",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://baito.concafe-ranking.jp/detail/5011"
+      ],
+      "note": "応募資格が「16歳〜・高校生可」のため作成見送り。オープン日の記載もなし"
+    },
+    {
+      "name": "nyan mew-にゃんみゅう-",
+      "site": "bar",
+      "area": "難波（千日前）",
+      "genre": "コンカフェ",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://baito.concafe-ranking.jp/detail/4948"
+      ],
+      "note": "応募資格が「16歳〜・高校生可」のため作成見送り。オープン日の記載もなし"
+    },
+    {
+      "name": "MINTY MONSTER堺（ミンティモンスター）",
+      "site": "bar",
+      "area": "堺東",
+      "genre": "コンカフェ",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://baito.concafe-ranking.jp/detail/4990"
+      ],
+      "note": "オープン日の記載なし。「未成年も歓迎」との記載があるため作成見送り"
+    },
+    {
+      "name": "Period.（ピリオド）",
+      "site": "bar",
+      "area": "梅田（堂山町）",
+      "genre": "スナック",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/m300/tg_60/"
+      ],
+      "note": "ニューオープン表示のみでオープン日・住所の記載なし。確認できれば作成"
+    },
+    {
+      "name": "PURE+（ピュアプラス）",
+      "site": "bar",
+      "area": "寺田町",
+      "genre": "スナック",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/m300/tg_60/"
+      ],
+      "note": "ニューオープン表示のみでオープン日の記載なし。以前から掲載のある店の可能性あり"
+    },
+    {
+      "name": "Mキュン（エムキュン）",
+      "site": "bar",
+      "area": "福島",
+      "genre": "スナック",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/osaka/m300/tg_60/"
+      ],
+      "note": "新店一覧に掲載されているがオープン日の記載なし"
+    },
+    {
+      "name": "OLコンセプトカフェ ○○会社",
+      "site": "bar",
+      "area": "久米川（東村山市）",
+      "genre": "コンカフェ",
+      "open": "2026-12-01",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/"
+      ],
+      "note": "12/1オープンの記載あり。住所は未確認で、対象エリアの中心から離れているためリスト化のみ"
+    },
+    {
+      "name": "楽園 Paradise Lounge（ラクエンパラダイスラウンジ）",
+      "site": "bar",
+      "area": "池袋",
+      "genre": "ガールズバー",
+      "open": "",
+      "status": "listed",
+      "found": "2026-12-21",
+      "page": null,
+      "source": [
+        "https://www.caba2.net/tokyo/_list"
+      ],
+      "note": "「新規オープン」表示のみでオープン日の記載なし。詳細ページは取得できず",
+      "address": "東京都豊島区東池袋1-22-5 サンケエビルディング2F"
     }
   ]
 }
