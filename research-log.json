@@ -2512,15 +2512,17 @@
       "area": "新橋",
       "genre": "キャバクラ",
       "open": "2026-11-26",
-      "status": "listed",
+      "status": "drafted",
       "found": "2026-12-03",
-      "page": null,
+      "page": "shinbashi-c01.html",
       "source": [
         "https://www.lounge-baito.com/job/tag/newly-opened-store/",
-        "https://www.lounge-baito.com/job/tokyo/%e9%8a%80%e5%ba%a7/%e6%96%b0%e6%a9%8b-%e3%83%8f%e3%83%bc%e3%83%90%e3%83%bc/"
+        "https://www.lounge-baito.com/job/tokyo/%e9%8a%80%e5%ba%a7/%e6%96%b0%e6%a9%8b-%e3%83%8f%e3%83%bc%e3%83%90%e3%83%bc/",
+        "https://www.connect-jobs.info/job/area/shinbashi/"
       ],
-      "memo": "新店一覧の要約で発見（新橋3丁目・新橋駅烏森口徒歩3分・20時〜・11/26オープン予定）。詳細ページを読めず条件未確認のためリスト化のみ",
-      "address": "東京都港区新橋3-14-4 ル・グラシエルBLDG.49 5階"
+      "address": "東京都港区新橋3-14-4 ル・グラシエルBLDG.49 5階",
+      "drafted": "2026-12-22",
+      "note": "12/22に一覧2か所の情報で作成（詳細ページは読めず）。時給は「体入5,000〜10,000円・本入6,000〜20,000円」と「体入6,000〜10,000円・本入8,000円以上」の2通り。バック・日払い・ノルマ・定休日・年齢条件・電話番号は未確認"
     },
     {
       "name": "銀座 らどんな",
@@ -2528,15 +2530,17 @@
       "area": "銀座",
       "genre": "キャバクラ",
       "open": "2026-11-02",
-      "status": "listed",
+      "status": "drafted",
       "found": "2026-12-03",
-      "page": null,
+      "page": "ginza-c04.html",
       "source": [
         "https://www.lounge-baito.com/job/tag/newly-opened-store/",
-        "https://www.lounge-baito.com/job/tokyo/%e9%8a%80%e5%ba%a7/radonna/"
+        "https://www.lounge-baito.com/job/tokyo/%e9%8a%80%e5%ba%a7/radonna/",
+        "https://www.connect-jobs.info/job/ginza/25889/"
       ],
-      "memo": "新店一覧の要約で発見（銀座7丁目・20時〜・11/2オープン）。詳細ページを読めず条件未確認のためリスト化のみ",
-      "address": "東京都中央区銀座7-7-12 ZX GINZA 4F"
+      "address": "東京都中央区銀座7-7-12 ZX GINZA7 4F",
+      "drafted": "2026-12-22",
+      "note": "12/22に詳細を確認して作成。11/2オープンは一覧と詳細の2か所で一致（詳細ページは「予定」の表記）。全額日払いは「不可」と「体入当日は全額日払い」の両方の記載あり。店の電話番号は未確認"
     },
     {
       "name": "上野 OVER The Moon（オーバー・ザ・ムーン）",
@@ -2635,17 +2639,22 @@
     },
     {
       "name": "上野 Lounge Silk（ラウンジシルク）",
-      "site": "jobs",
+      "site": "bar",
       "area": "上野",
       "genre": "ラウンジ",
       "open": "2026-10-09",
-      "status": "listed",
+      "status": "drafted",
       "found": "2026-12-06",
-      "page": null,
+      "page": "ueno-l01.html",
       "source": [
-        "https://www.lounge-baito.com/job/tokyo/%e4%b8%8a%e9%87%8e/lounge-silk/"
+        "https://www.lounge-baito.com/job/tokyo/%e4%b8%8a%e9%87%8e/lounge-silk/",
+        "https://www.connect-jobs.info/job/ueno/22713/",
+        "https://www.pokepara-tainew.jp/tokyo/m7/a10038/shop24686/",
+        "https://yorumachi.jp/tokyo/job/tokyo/bunkyo/202609141735.html"
       ],
-      "memo": "一覧の要約で「2026年10月9日オープン」とあるが、詳細ページを取得できず原文未確認のためリスト化のみ"
+      "drafted": "2026-12-22",
+      "address": "東京都文京区湯島3-41-12 ウエノイレブンビル 5F",
+      "note": "12/22に詳細を確認して作成。オープン日は10/9と10/13の2通りあるためページは「2026年10月」と表記。喫煙可の店のため、20歳未満の応募条件は店への確認が必要。服装の決まり・送りの料金は出典ごとに違う"
     },
     {
       "name": "LAPIN（ラパン）",
@@ -3296,15 +3305,17 @@
       "site": "bar",
       "area": "田町",
       "genre": "キャバクラ",
-      "open": "",
+      "open": "2026-10-15",
       "status": "listed",
       "found": "2026-12-17",
       "page": null,
       "source": [
         "https://www.pokepara-tainew.jp/z_g1/tg_21/",
-        "https://www.pokepara-tainew.jp/tokyo/m16/a10057/shop24729/"
+        "https://www.pokepara-tainew.jp/tokyo/m16/a10057/shop24729/",
+        "https://www.lounge-baito.com/job/tag/newly-opened-store/"
       ],
-      "note": "ニューオープン一覧に掲載。オープン日の記載なし"
+      "note": "12/22、一覧で10/15オープン・住所を確認。詳細ページは未確認のためリスト化のみ",
+      "address": "東京都港区芝5-15-4 フォーラム三田3階"
     },
     {
       "name": "Mrs.Opal（ミセスオパール）",
@@ -4098,6 +4109,48 @@
       ],
       "note": "「新規オープン」表示のみでオープン日の記載なし。詳細ページは取得できず",
       "address": "東京都豊島区東池袋1-22-5 サンケエビルディング2F"
+    },
+    {
+      "name": "GirlsBar OCEAN（オーシャン）",
+      "site": "bar",
+      "area": "祖師ヶ谷大蔵",
+      "genre": "ガールズバー",
+      "open": "2026-12上旬",
+      "status": "listed",
+      "found": "2026-12-22",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/"
+      ],
+      "note": "一覧の要約で「2026年12月上旬にグランドオープン」。詳細ページを読めず住所など未確認。中心エリア外のためリスト化のみ"
+    },
+    {
+      "name": "Ruana",
+      "site": "bar",
+      "area": "駒沢大学",
+      "genre": "ガールズバー",
+      "open": "10/16（年の記載なし）",
+      "status": "listed",
+      "found": "2026-12-22",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/"
+      ],
+      "note": "一覧の要約のみ。詳細ページを読めず住所など未確認。中心エリア外のためリスト化のみ"
+    },
+    {
+      "name": "IBIZA（イビザ）",
+      "site": "bar",
+      "area": "久米川（東村山市）",
+      "genre": "ラウンジ",
+      "open": "2026-11-01",
+      "status": "listed",
+      "found": "2026-12-22",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/"
+      ],
+      "note": "一覧の要約のみ。住所未確認で、対象エリアの中心から離れているためリスト化のみ"
     }
   ]
 }
