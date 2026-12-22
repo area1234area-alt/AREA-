@@ -4166,6 +4166,61 @@
         "https://mens-mg.com/newshop.php?p=1&pref=13"
       ],
       "note": "12/25オープン予定の掲載のみ。公式サイトが取得できず住所・求人条件が未確認のためリスト化のみ。オープン後に確認できれば作成"
+    },
+    {
+      "name": "もふる道頓堀店",
+      "site": "bar",
+      "area": "難波（宗右衛門町）",
+      "genre": "コンカフェ",
+      "open": "不明",
+      "address": "大阪府大阪市中央区宗右衛門町1-7 辻極ビル2階",
+      "status": "listed",
+      "found": "2026-12-23",
+      "source": [
+        "https://www.gb-walker.jp/recruit/kansai/shop/mofrudoton/"
+      ],
+      "note": "新店一覧に掲載されているがオープン日の記載なし・情報が古い可能性ありのため作成見送り"
+    },
+    {
+      "name": "焼肉とバニーガール 難波店",
+      "site": "bar",
+      "area": "難波",
+      "genre": "ガールズバー",
+      "open": "2025-04-17",
+      "address": "大阪府大阪市中央区難波2-3-3 寿ビル1・2階",
+      "status": "listed",
+      "found": "2026-12-23",
+      "source": [
+        "https://www.gb-walker.jp/recruit/kansai/shop/yakiniku/"
+      ],
+      "note": "2025年4月オープンで新店ではないため作成見送り"
+    },
+    {
+      "name": "Cross Lounge Re:Base（リベース）",
+      "site": "bar",
+      "area": "塚口（尼崎）",
+      "genre": "ラウンジ",
+      "open": "不明",
+      "address": "兵庫県尼崎市塚口町2-10-1 エナブル塚口3F",
+      "status": "listed",
+      "found": "2026-12-23",
+      "source": [
+        "https://www.gb-walker.jp/recruit/kansai/shop/rebase1101/"
+      ],
+      "note": "オープン日の記載なし・対象エリア外のため作成見送り"
+    },
+    {
+      "name": "上野 ヴィヴィアラウンジ",
+      "site": "bar",
+      "area": "上野",
+      "genre": "ラウンジ",
+      "open": "2026-10頃",
+      "status": "listed",
+      "found": "2026-12-23",
+      "source": [
+        "https://www.lounge-baito.com/job/tag/newly-opened-store/"
+      ],
+      "note": "一覧で「2026年10月頃オープン」と確認。詳細ページを取得できず住所・給与等が未確認のため作成見送り"
     }
   ]
 }
