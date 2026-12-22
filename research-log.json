@@ -4151,6 +4151,21 @@
         "https://www.pokepara-tainew.jp/tokyo/tg_19/"
       ],
       "note": "一覧の要約のみ。住所未確認で、対象エリアの中心から離れているためリスト化のみ"
+    },
+    {
+      "name": "GOD HAND（ゴッドハンド）",
+      "site": "review",
+      "area": "国分寺",
+      "genre": "メンズエステ",
+      "open": "2026-12-25",
+      "address": "",
+      "status": "listed",
+      "found": "2026-12-22",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&pref=13"
+      ],
+      "note": "12/25オープン予定の掲載のみ。公式サイトが取得できず住所・求人条件が未確認のためリスト化のみ。オープン後に確認できれば作成"
     }
   ]
 }
