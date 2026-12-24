@@ -4221,6 +4221,21 @@
         "https://www.lounge-baito.com/job/tag/newly-opened-store/"
       ],
       "note": "一覧で「2026年10月頃オープン」と確認。詳細ページを取得できず住所・給与等が未確認のため作成見送り"
+    },
+    {
+      "name": "ベルベット",
+      "site": "bar",
+      "area": "上野",
+      "genre": "ガールズバー（ガールズラウンジ）",
+      "open": "2026-12-05",
+      "status": "drafted",
+      "found": "2026-12-24",
+      "source": [
+        "https://www.lounge-baito.com/job/tag/newly-opened-store/",
+        "https://www.lounge-baito.com/job/tokyo/%e4%b8%8a%e9%87%8e/%e3%83%99%e3%83%ab%e3%83%99%e3%83%83%e3%83%88/"
+      ],
+      "page": "ueno-g02.html",
+      "note": "一覧ページの情報で作成（詳細ページは取得失敗）。英字表記・電話・定休日・バックは未確認"
     }
   ]
 }
