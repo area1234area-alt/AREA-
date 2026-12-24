@@ -2737,14 +2737,18 @@
       "area": "錦糸町",
       "genre": "ガールズバー",
       "open": "2026-11-27",
-      "status": "listed",
+      "status": "drafted",
       "found": "2026-12-06",
-      "page": null,
+      "page": "kinshicho-g01.html",
       "source": [
         "https://www.caba2.net/tokyo/_list",
-        "https://www.caba2.net/tokyo/kinshichou-kameido/kinshichou/lotus"
+        "https://www.caba2.net/tokyo/kinshichou-kameido/kinshichou/lotus",
+        "https://gb-walker.jp/recruit/kanto/list-shop/kodawari/newopen/"
       ],
-      "memo": "東京の店舗一覧の要約で発見（11/27グランドオープン・20:00〜LAST）。詳細ページを読めず住所・給与など未確認のためリスト化のみ"
+      "memo": "東京の店舗一覧の要約で発見（11/27グランドオープン・20:00〜LAST）。詳細ページを読めず住所・給与など未確認のためリスト化のみ",
+      "drafted": "2026-12-25",
+      "address": "東京都墨田区江東橋3-3-10 新ICプラザビル3F",
+      "note": "新店一覧ページの情報（住所・20:00〜LAST・体入時給3,000円〜・1日3時間〜・週1〜）で作成。詳細ページは取得できず、通常時給・バック・定休日・電話は未確認"
     },
     {
       "name": "Loki（ロキ）",
@@ -4236,6 +4240,49 @@
       ],
       "page": "ueno-g02.html",
       "note": "一覧ページの情報で作成（詳細ページは取得失敗）。英字表記・電話・定休日・バックは未確認"
+    },
+    {
+      "name": "Essence（エッセンス）",
+      "site": "review",
+      "area": "和歌山・紀和",
+      "genre": "メンズエステ",
+      "open": "2026-12-20",
+      "status": "listed",
+      "found": "2026-12-25",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kansai",
+        "https://essence-esthe.com/"
+      ],
+      "memo": "12/20オープン（JR紀和駅・ルーム型）。和歌山県で対象エリア外のためリスト化のみ"
+    },
+    {
+      "name": "Girls Bar gigi（ジジ）",
+      "site": "bar",
+      "area": "練馬",
+      "genre": "ガールズバー",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-25",
+      "page": null,
+      "source": [
+        "https://gb-walker.jp/recruit/kanto/list-shop/kodawari/newopen/"
+      ],
+      "memo": "新店一覧に掲載（練馬区豊玉北5-21-2 1F・体入時給1,800円〜2,500円）。オープン日の記載なし・詳細ページ取得できずのためリスト化のみ"
+    },
+    {
+      "name": "立川LoungeU2（ラウンジユーツー）",
+      "site": "bar",
+      "area": "立川",
+      "genre": "スナック（カラオケラウンジ）",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-25",
+      "page": null,
+      "source": [
+        "https://gb-walker.jp/recruit/kanto/list-shop/kodawari/newopen/"
+      ],
+      "memo": "新店一覧に掲載（立川市曙町2-16-7・体入時給1,500円）。オープン日の記載なし・業種がスナックのためリスト化のみ"
     }
   ]
 }
