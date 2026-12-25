@@ -4373,6 +4373,21 @@
         "https://www.caba2.net/osaka/minami/minami/chaussure"
       ],
       "memo": "大阪キャバクラ一覧の紹介文にNEW表記ありとの読み取り（バッジ未確認）。詳細ページ取得できず、オープン日・住所未確認のためリスト化のみ"
+    },
+    {
+      "name": "成功率85%",
+      "site": "review",
+      "area": "茨木",
+      "genre": "メンズエステ",
+      "open": "2026-12-23",
+      "status": "listed",
+      "found": "2026-12-26",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kansai",
+        "https://seikouritu85.com/"
+      ],
+      "memo": "12/23オープン（JR茨木駅・ルーム／出張）と一覧に記載。公式サイトを取得できず詳細未確認。店名の意味も不明で表現上の懸念があり得るため作成保留（リスト化のみ）"
     }
   ]
 }
