@@ -4283,6 +4283,96 @@
         "https://gb-walker.jp/recruit/kanto/list-shop/kodawari/newopen/"
       ],
       "memo": "新店一覧に掲載（立川市曙町2-16-7・体入時給1,500円）。オープン日の記載なし・業種がスナックのためリスト化のみ"
+    },
+    {
+      "name": "canon（カノン）",
+      "site": "bar",
+      "area": "吉祥寺",
+      "genre": "ラウンジ",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-25",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m102/a10106/shop24897/"
+      ],
+      "memo": "ニューオープン一覧に新店表示（吉祥寺北口・20:00〜LAST・時給4,000円〜）。オープン日・住所未確認（詳細ページ取得できず）のためリスト化のみ"
+    },
+    {
+      "name": "GIRLS LOUNGE La' bar（ラ・バー）",
+      "site": "bar",
+      "area": "聖蹟桜ヶ丘",
+      "genre": "ガールズラウンジ",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-25",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m109/a10135/shop25169/"
+      ],
+      "memo": "ニューオープン一覧に新店表示（19:30〜LAST・体入3,000円〜/入店1,800円〜）。オープン日・住所未確認のためリスト化のみ"
+    },
+    {
+      "name": "gratia（グラティア）",
+      "site": "bar",
+      "area": "錦糸町",
+      "genre": "ガールズバー",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-25",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m14/a10044/shop24924/"
+      ],
+      "memo": "ニューオープン一覧に掲載（21:00〜LAST・時給4,000円〜）。一覧の読み取りが要約のみでオープン日・住所未確認のためリスト化のみ"
+    },
+    {
+      "name": "REVERIE（レヴェリー）",
+      "site": "bar",
+      "area": "日暮里",
+      "genre": "ガールズスナック",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-25",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m7/a10042/shop25158/"
+      ],
+      "memo": "ニューオープン一覧に掲載（20:00〜LAST・時給5,000円〜）。オープン日・住所未確認のためリスト化のみ"
+    },
+    {
+      "name": "GIRLS BAR Lilac（ライラック）",
+      "site": "bar",
+      "area": "阿佐ヶ谷",
+      "genre": "ガールズバー",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-25",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m101/a10103/shop25021/"
+      ],
+      "memo": "ニューオープン一覧に掲載（20:00〜LAST・時給3,000円〜）。オープン日・住所未確認のためリスト化のみ"
+    },
+    {
+      "name": "chaussure",
+      "site": "bar",
+      "area": "ミナミ",
+      "genre": "キャバクラ",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-25",
+      "page": null,
+      "source": [
+        "https://www.caba2.net/osaka/_list?industry%5B%5D=1",
+        "https://www.caba2.net/osaka/minami/minami/chaussure"
+      ],
+      "memo": "大阪キャバクラ一覧の紹介文にNEW表記ありとの読み取り（バッジ未確認）。詳細ページ取得できず、オープン日・住所未確認のためリスト化のみ"
     }
   ]
 }
