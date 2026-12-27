@@ -4403,6 +4403,23 @@
         "https://x.com/BAR_TimTam"
       ],
       "memo": "大阪市ニューオープン一覧に掲載（オープン日記載なし）。X上で2025年9月頃からキャスト募集の投稿があり、直近1〜2ヶ月の新店か確認できず。店舗詳細ページも取得できなかったため作成保留（リスト化のみ）"
+    },
+    {
+      "name": "YOIN（ヨイン）",
+      "site": "review",
+      "area": "新大阪・西中島",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2026-12-27",
+      "page": "review/shop.html?id=yoin-shinosaka",
+      "source": [
+        "https://osaka.refle.info/newshop.html",
+        "https://osaka.refle.info/GS002/0009/",
+        "https://osaka.refle.info/shop/yoin/"
+      ],
+      "drafted": "2026-12-27",
+      "memo": "新規掲載一覧（更新日12/24）とエリア一覧にOPEN NEW表記。オープン日の記載なし。詳細ページ・公式サイトは未取得、女子給は未確認"
     }
   ]
 }
