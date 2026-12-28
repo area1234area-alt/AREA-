@@ -4435,6 +4435,107 @@
         "https://www.pokepara-tainew.jp/tokyo/m3/a10007/shop25174/"
       ],
       "memo": "新宿ニューオープン一覧の近隣エリア欄に掲載（2027年1月5日オープン予定・20:00～1:00・体入/入店時給2,000円～）。詳細ページを取得できず住所・待遇・応募資格が未確認のためリスト化のみ。次回、詳細が読めれば作成"
+    },
+    {
+      "name": "Mrs. MELNA SPA 京都ルーム（ミセスメルナスパ）",
+      "site": "review",
+      "area": "京都駅",
+      "genre": "メンズエステ",
+      "open": "2026-12-28",
+      "status": "drafted",
+      "found": "2026-12-28",
+      "page": "review/shop.html?id=melnaspa-kyoto",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kansai",
+        "https://melna-spa.com/",
+        "https://melna-spa.com/access",
+        "https://melna-spa.com/rec"
+      ],
+      "drafted": "2026-12-28",
+      "memo": "新規オープン一覧に12/28本日OPEN。公式サイトでルーム住所・営業時間・求人（コース報酬・待遇）を確認。保証額は記載なし"
+    },
+    {
+      "name": "Mrs. MELNA SPA 新大阪ルーム（ミセスメルナスパ）",
+      "site": "review",
+      "area": "新大阪",
+      "genre": "メンズエステ",
+      "open": "2026-12-28",
+      "status": "drafted",
+      "found": "2026-12-28",
+      "page": "review/shop.html?id=melnaspa-shinosaka",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kansai",
+        "https://melna-spa.com/",
+        "https://melna-spa.com/access",
+        "https://melna-spa.com/rec"
+      ],
+      "drafted": "2026-12-28",
+      "memo": "新規オープン一覧に12/28本日OPEN。公式サイトでルーム住所・営業時間・求人（コース報酬・待遇）を確認。保証額は記載なし"
+    },
+    {
+      "name": "Mrs. MELNA SPA 高槻ルーム（ミセスメルナスパ）",
+      "site": "review",
+      "area": "高槻",
+      "genre": "メンズエステ",
+      "open": "2026-12-28",
+      "status": "drafted",
+      "found": "2026-12-28",
+      "page": "review/shop.html?id=melnaspa-takatsuki",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kansai",
+        "https://melna-spa.com/",
+        "https://melna-spa.com/access",
+        "https://melna-spa.com/rec"
+      ],
+      "drafted": "2026-12-28",
+      "memo": "新規オープン一覧に12/28本日OPEN。公式サイトでルーム住所・営業時間・求人（コース報酬・待遇）を確認。保証額は記載なし"
+    },
+    {
+      "name": "インカローズ 堺筋本町ルーム（Inca Rose）",
+      "site": "review",
+      "area": "堺筋本町",
+      "genre": "メンズエステ",
+      "open": "2026-12-08",
+      "status": "drafted",
+      "found": "2026-12-28",
+      "page": "review/shop.html?id=incarose-sakaisuji",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kansai",
+        "https://osaka-incarose.com/news/",
+        "https://osaka-incarose.com/recruit/"
+      ],
+      "drafted": "2026-12-28",
+      "memo": "堺東の既存店の新ルーム（公式ニュース12/8 OPEN）。堺筋本町ルームの住所・最寄出口は記載なし。求人は公式の求人ページで確認"
+    },
+    {
+      "name": "Emilia（エミリア）",
+      "site": "review",
+      "area": "赤羽",
+      "genre": "メンズエステ",
+      "open": "2026-12-28",
+      "status": "listed",
+      "found": "2026-12-28",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://esthe-emilia.com/"
+      ],
+      "memo": "新規オープン一覧に12/28本日OPEN（JR赤羽駅東口・ルーム型）。公式サイトを取得できず詳細未確認のためリスト化のみ"
+    },
+    {
+      "name": "es（エス）",
+      "site": "review",
+      "area": "東新宿",
+      "genre": "メンズエステ",
+      "open": "2026-12-28",
+      "status": "listed",
+      "found": "2026-12-28",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://es-tokyo.net/"
+      ],
+      "memo": "新規オープン一覧に12/28本日OPEN（東新宿駅・ルーム型）。公式サイトを取得できず詳細未確認のためリスト化のみ"
     }
   ]
 }
