@@ -4536,6 +4536,126 @@
         "https://es-tokyo.net/"
       ],
       "memo": "新規オープン一覧に12/28本日OPEN（東新宿駅・ルーム型）。公式サイトを取得できず詳細未確認のためリスト化のみ"
+    },
+    {
+      "name": "MEDI CODE byR's EMOTION（メディコード）",
+      "site": "bar",
+      "area": "北千住",
+      "genre": "コンカフェ",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-29",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m106/a10125/shop24790/"
+      ],
+      "memo": "ニューオープン一覧に掲載（一覧の要約のみ）。オープン日・住所の記載なし。中心エリア外のためリスト化のみ"
+    },
+    {
+      "name": "グッドスナック順子 立川店",
+      "site": "bar",
+      "area": "立川",
+      "genre": "スナック",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-29",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m110/a10143/shop24707/"
+      ],
+      "memo": "ニューオープン一覧に掲載（一覧の要約のみ）。オープン日・住所の記載なし。中心エリア外のためリスト化のみ"
+    },
+    {
+      "name": "PLATINUM（プラチナ）",
+      "site": "bar",
+      "area": "立川",
+      "genre": "ガールズラウンジ",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-29",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m110/a10143/shop24958/"
+      ],
+      "memo": "「新規店舗」の表記のみでオープン日・住所の記載なし。中心エリア外のためリスト化のみ"
+    },
+    {
+      "name": "RERAISE（リレイズ）",
+      "site": "bar",
+      "area": "新橋",
+      "genre": "ガールズバー",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-29",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/m2/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m2/a10023/shop18402/"
+      ],
+      "memo": "ニューオープン表示だが本文は「リニューアル」で新店ではない可能性。オープン日の記載なしのためリスト化のみ"
+    },
+    {
+      "name": "ELLE（エル）",
+      "site": "bar",
+      "area": "新橋",
+      "genre": "ガールズバー",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-29",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/m2/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m2/a10023/shop17983/"
+      ],
+      "memo": "ニューオープン表示のみでオープン日・住所の記載なし（店舗IDが古く以前からの店の可能性）。リスト化のみ"
+    },
+    {
+      "name": "Club BABEL（クラブバベル）",
+      "site": "bar",
+      "area": "北新地",
+      "genre": "キャバクラ",
+      "open": "2024-06",
+      "status": "listed",
+      "found": "2026-12-29",
+      "page": null,
+      "source": [
+        "https://castwalker.jp/kansai/newopen/",
+        "https://castwalker.jp/kansai/kitasinchi/0493/"
+      ],
+      "memo": "NEW OPEN一覧に掲載されているが2024年6月オープンで新店ではないため作成見送り"
+    },
+    {
+      "name": "Club Atenna（クラブアテナ）",
+      "site": "bar",
+      "area": "北新地",
+      "genre": "キャバクラ",
+      "open": "2025-10",
+      "status": "listed",
+      "found": "2026-12-29",
+      "page": null,
+      "source": [
+        "https://castwalker.jp/kansai/newopen/",
+        "https://castwalker.jp/kansai/kitasinchi/0533/"
+      ],
+      "memo": "NEW OPEN一覧に掲載されているが2025年10月オープンで直近の新店ではないため作成見送り"
+    },
+    {
+      "name": "Vell Spa（ベルスパ）",
+      "site": "review",
+      "area": "勝山町駅（関西・東京以外）",
+      "genre": "メンズエステ",
+      "open": "1/3 OPEN予定（年の記載なし）",
+      "status": "listed",
+      "found": "2026-12-29",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://vellspa.com/"
+      ],
+      "memo": "新規オープン一覧に1/3オープン予定で掲載。対象エリア外のためリスト化のみ"
     }
   ]
 }
