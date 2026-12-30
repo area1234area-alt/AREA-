@@ -4656,6 +4656,97 @@
         "https://vellspa.com/"
       ],
       "memo": "新規オープン一覧に1/3オープン予定で掲載。対象エリア外のためリスト化のみ"
+    },
+    {
+      "name": "モー娘。ジャナイ 平塚ルーム",
+      "site": "review",
+      "area": "平塚（神奈川）",
+      "genre": "メンズエステ",
+      "open": "2026-12-26",
+      "status": "listed",
+      "found": "2026-12-30",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto"
+      ],
+      "note": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "moshimo…（もしも）",
+      "site": "review",
+      "area": "茂原（千葉）",
+      "genre": "メンズエステ",
+      "open": "2026-12-24",
+      "status": "listed",
+      "found": "2026-12-30",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto"
+      ],
+      "note": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "愛人の部屋（あいじんのへや）",
+      "site": "review",
+      "area": "二子新地（神奈川）",
+      "genre": "メンズエステ",
+      "open": "2026-12-23",
+      "status": "listed",
+      "found": "2026-12-30",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto"
+      ],
+      "note": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "Melt（メルト）",
+      "site": "review",
+      "area": "西川口（埼玉・出張）",
+      "genre": "メンズエステ",
+      "open": "2026-12-22",
+      "status": "listed",
+      "found": "2026-12-30",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto"
+      ],
+      "note": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "大和イベリス（やまとイベリス）",
+      "site": "review",
+      "area": "大和（神奈川）",
+      "genre": "メンズエステ",
+      "open": "2026-12-21",
+      "status": "listed",
+      "found": "2026-12-30",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto"
+      ],
+      "note": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "姉MODE（あねモード）",
+      "site": "review",
+      "area": "浦安（千葉）",
+      "genre": "メンズエステ",
+      "open": "2026-12-21",
+      "status": "listed",
+      "found": "2026-12-30",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto"
+      ],
+      "note": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "AROMA ELUNE 西川口ルーム（アロマエルネ）",
+      "site": "review",
+      "area": "西川口（埼玉）",
+      "genre": "メンズエステ",
+      "open": "2026-12-20",
+      "status": "listed",
+      "found": "2026-12-30",
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1&region=kanto"
+      ],
+      "note": "関西・東京以外（対象エリア外）のため作成見送り"
     }
   ]
 }
