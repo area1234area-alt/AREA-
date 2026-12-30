@@ -4747,6 +4747,216 @@
         "https://mens-mg.com/newshop.php?p=1&region=kanto"
       ],
       "note": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "Maitreya（マイトレーヤ）",
+      "site": "bar",
+      "area": "秋葉原",
+      "genre": "コンカフェ",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m9/a10034/shop25002/"
+      ],
+      "memo": "ニューオープン一覧にアイコン表示のみ。オープン日・詳細未確認のためリスト化のみ"
+    },
+    {
+      "name": "Pretty Princess（プリティプリンセス）",
+      "site": "bar",
+      "area": "秋葉原",
+      "genre": "コンカフェ",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m9/a10034/shop24793/"
+      ],
+      "memo": "ニューオープン一覧にアイコン表示のみ。オープン日・詳細未確認のためリスト化のみ"
+    },
+    {
+      "name": "推しの天使が舞い降りた",
+      "site": "bar",
+      "area": "上野",
+      "genre": "コンカフェ",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m7/a10038/shop17240/"
+      ],
+      "memo": "ニューオープン一覧にアイコン表示のみ。オープン日・詳細未確認のためリスト化のみ（店舗IDが古く以前からの店の可能性）"
+    },
+    {
+      "name": "ON RINE（オンライン）",
+      "site": "bar",
+      "area": "秋葉原",
+      "genre": "コンカフェ",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m9/a10034/shop16060/"
+      ],
+      "memo": "ニューオープン一覧にアイコン表示のみ。オープン日・詳細未確認のためリスト化のみ（店舗IDが古く以前からの店の可能性）"
+    },
+    {
+      "name": "EXCITINGBAR WONDER STADIUM（ワンダースタジアム）",
+      "site": "bar",
+      "area": "成増",
+      "genre": "ガールズバー",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m104/a10117/shop25049/"
+      ],
+      "memo": "ニューオープン一覧にアイコン表示のみ。オープン日・詳細未確認のためリスト化のみ。中心エリア外"
+    },
+    {
+      "name": "LOUNGE EINS（アインス）",
+      "site": "bar",
+      "area": "池袋",
+      "genre": "キャバクラ",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m3/a10007/shop19481/"
+      ],
+      "memo": "ニューオープン一覧にアイコン表示のみ。オープン日・詳細未確認のためリスト化のみ（店舗IDが古く以前からの店の可能性）"
+    },
+    {
+      "name": "Bar OKAERI（オカエリ）",
+      "site": "bar",
+      "area": "上野",
+      "genre": "ガールズバー",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m7/a10038/shop18772/"
+      ],
+      "memo": "ニューオープン一覧にアイコン表示のみ。オープン日・詳細未確認のためリスト化のみ（店舗IDが古く以前からの店の可能性）"
+    },
+    {
+      "name": "GIRLS BAR RIRI（夜）（リリ）",
+      "site": "bar",
+      "area": "立川",
+      "genre": "ガールズバー",
+      "open": "不明",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m110/a10143/shop24978/"
+      ],
+      "memo": "ニューオープン一覧にアイコン表示のみ。オープン日・詳細未確認のためリスト化のみ。中心エリア外"
+    },
+    {
+      "name": "kawaii.（カワイイ）",
+      "site": "review",
+      "area": "金山（愛知）",
+      "genre": "メンズエステ",
+      "open": "2026-12-25",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://kanayama-kawaii.com/"
+      ],
+      "memo": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "noir（ノワール）",
+      "site": "review",
+      "area": "矢場町（愛知）",
+      "genre": "メンズエステ",
+      "open": "2026-12-28",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://noir-esthe.net/"
+      ],
+      "memo": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "Cellage（セラージュ）",
+      "site": "review",
+      "area": "平針（愛知）",
+      "genre": "メンズエステ",
+      "open": "1/2 OPEN予定",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://www.sellage-esthe.com/"
+      ],
+      "memo": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "clear（クリア）",
+      "site": "review",
+      "area": "前橋（群馬）",
+      "genre": "メンズエステ",
+      "open": "2026-12-23",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://clear-esthe.com/"
+      ],
+      "memo": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "primo（プリモ）",
+      "site": "review",
+      "area": "水戸（茨城）",
+      "genre": "メンズエステ",
+      "open": "2026-12-21",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://primo-mito.com/"
+      ],
+      "memo": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "豪華絢爛 太田ルーム",
+      "site": "review",
+      "area": "太田（群馬）",
+      "genre": "メンズエステ",
+      "open": "2026-12-18",
+      "status": "listed",
+      "found": "2026-12-31",
+      "page": null,
+      "source": [
+        "https://mens-mg.com/newshop.php?p=1",
+        "https://goukakenran.com/"
+      ],
+      "memo": "関西・東京以外（対象エリア外）のため作成見送り"
     }
   ]
 }
