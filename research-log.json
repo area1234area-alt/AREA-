@@ -5062,6 +5062,39 @@
         "https://gift.esthe-hp.com/"
       ],
       "memo": "関西・東京以外（対象エリア外）のため作成見送り"
+    },
+    {
+      "name": "THE SALON TOKYO（ザ・サロン・トウキョウ）",
+      "site": "bar",
+      "area": "新橋",
+      "genre": "キャバクラ",
+      "open": "2027-01中旬（予定）",
+      "address": "東京都港区新橋2-15-11 橘ビル 3F A号室",
+      "status": "drafted",
+      "found": "2027-01-02",
+      "drafted": "2027-01-02",
+      "page": "shinbashi-c02.html",
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/g1/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m2/a10023/shop25194/"
+      ],
+      "memo": "求人ページに「2027年1月中旬グランドオープン」。正確なオープン日・電話番号・公式サイト・SNSは未確認"
+    },
+    {
+      "name": "CYGNUS（シグナス）",
+      "site": "bar",
+      "area": "葛西",
+      "genre": "キャバクラ",
+      "open": "12/4（年の記載なし。2026年と思われる）",
+      "address": "東京都江戸川区東葛西6-2-6 第二須三ビル4F",
+      "status": "listed",
+      "found": "2027-01-02",
+      "page": null,
+      "source": [
+        "https://www.pokepara-tainew.jp/tokyo/g1/tg_19/",
+        "https://www.pokepara-tainew.jp/tokyo/m15/a10053/shop24968/"
+      ],
+      "memo": "「12/1〜12/3プレオープン＆12/4GRAND OPEN」の記載だが年が未記載。対象エリア（都心の主要繁華街）外のためリスト化のみ"
     }
   ]
 }
