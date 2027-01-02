@@ -5095,6 +5095,78 @@
         "https://www.pokepara-tainew.jp/tokyo/m15/a10053/shop24968/"
       ],
       "memo": "「12/1〜12/3プレオープン＆12/4GRAND OPEN」の記載だが年が未記載。対象エリア（都心の主要繁華街）外のためリスト化のみ"
+    },
+    {
+      "name": "Love Stretch（ラブストレッチ）",
+      "site": "review",
+      "area": "日本橋",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2027-01-02",
+      "drafted": "2027-01-02",
+      "page": "review/shop.html?id=lovestretch-nipponbashi",
+      "source": [
+        "https://eslove.jp/kansai/osaka/newshop",
+        "https://eslove.jp/shop/39817",
+        "https://job.eslove.jp/detail/39817",
+        "https://love-stretch.com/"
+      ],
+      "memo": "新規掲載一覧（12/28掲載）。店舗ページに「新規OPEN記念」と新店オープンのタグ。オープン日の記載なし。日給は求人欄の掲載"
+    },
+    {
+      "name": "SWEET TUNE（スウィートチューン）",
+      "site": "review",
+      "area": "梅田（ほか複数ルーム）",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2027-01-02",
+      "drafted": "2027-01-02",
+      "page": "review/shop.html?id=sweettune-osaka",
+      "source": [
+        "https://eslove.jp/kansai/osaka/newshop",
+        "https://eslove.jp/shop/39797",
+        "https://job.eslove.jp/detail/39797",
+        "https://sweettune-osaka.com/"
+      ],
+      "memo": "新規掲載一覧（12/22掲載）。新店オープンのタグのみでオープン日の記載なし。読み（カナ）は店の表記なし・推定"
+    },
+    {
+      "name": "HEROINE（ヒロイン）",
+      "site": "review",
+      "area": "高槻",
+      "genre": "メンズエステ",
+      "open": "2027-02（予定）",
+      "status": "drafted",
+      "found": "2027-01-02",
+      "drafted": "2027-01-02",
+      "page": "review/shop.html?id=heroine-takatsuki",
+      "source": [
+        "https://eslove.jp/kansai/osaka/newshop",
+        "https://eslove.jp/shop/39672",
+        "https://job.eslove.jp/detail/39672",
+        "https://heroine-osaka.com/"
+      ],
+      "memo": "求人欄に「2027年2月 高槻にGRAND OPEN」。最寄り駅の表記が阪神/阪急で食い違い（高槻市駅は阪急）"
+    },
+    {
+      "name": "大阪エンパイア",
+      "site": "review",
+      "area": "大阪府内（出張）",
+      "genre": "メンズエステ",
+      "open": "",
+      "status": "drafted",
+      "found": "2027-01-02",
+      "drafted": "2027-01-02",
+      "page": "review/shop.html?id=osakaempire",
+      "source": [
+        "https://eslove.jp/kansai/osaka/newshop",
+        "https://eslove.jp/shop/39587",
+        "https://job.eslove.jp/detail/39587",
+        "https://osaka-enpaia.com/"
+      ],
+      "memo": "新規掲載一覧（12/21掲載）。新店オープンのタグのみでオープン日の記載なし。出張専門"
     }
   ]
 }
